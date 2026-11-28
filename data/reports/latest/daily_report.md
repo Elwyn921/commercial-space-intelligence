@@ -1,14 +1,14 @@
 # 每日新闻情报日报 - 2026-11-28
 
-- Report ID: daily-2026-11-28-77b2aa0d
-- Source run: 2e9efdb6-c860-420f-84d3-438bf2888780
+- Report ID: daily-2026-11-29-8d1807fe
+- Source run: 6e7501b3-7562-489d-8837-b30d4268e520
 - Generation status: skipped_no_secret
 - Companies covered: 1
-- Total items: 5
+- Total items: 2
 
 ## Executive Summary
 
-2026-11-28 共收录 5 条新闻，覆盖 1 家公司。新闻量靠前的公司包括 SpaceX。
+2026-11-29 共收录 2 条新闻，覆盖 1 家公司。新闻量靠前的公司包括 SpaceX。
 
 ## Industry Chain Sections
 
@@ -31,15 +31,13 @@ No LLM summary.
 
 No LLM summary.
 
-- [Live coverage: SpaceX to launch satellites for U.S. Space Force’s data network](https://spaceflightnow.com/2026/11/28/live-coverage-spacex-to-launch-satellites-for-u-s-space-forces-data-network) SpaceX
-- [How to track SpaceX's next rocket launch today at Vandenberg](http://www.bing.com/news/apiclick.aspx?aid=&tid=6b0ae7218d854a60b33b62705404b325&url=https%3A%2F%2Fwww.yahoo.com%2Fnews%2Fscience%2Farticles%2Ftrack-spacexs-next-rocket-launch-140026087.html&c=7496698314673913193&mkt=en-us) SpaceX
-- [SpaceX Falcon 9 launches Starlink satellites, nails rocket landing](http://www.bing.com/news/apiclick.aspx?aid=&tid=6b0ae7218c194a4b8a36a9c51f4b3d7b&url=https%3A%2F%2Fwww.msn.com%2Fen-gb%2Ftechnology%2Fspace-exploration%2Fspacex-falcon-9-launches-starlink-satellites-nails-rocket-landing%2Fvi-AA2ipnL4&c=5245503733661116201&mkt=en-us) SpaceX
+- [Falcon 9 set to launch Cygnus XL to ISS on CRS NG-25 mission](https://www.nasaspaceflight.com/2026/11/crs-ng-25-launch) SpaceX
+- [Live coverage: NASA, SpaceX to launch Northrop Grumman Cygnus spacecraft to the International Space Station](https://spaceflightnow.com/2026/11/28/live-coverage-nasa-spacex-to-launch-northrop-grumman-cygnus-spacecraft-to-the-international-space-station) SpaceX
 
 ## Top News
 
-- [Live coverage: SpaceX to launch satellites for U.S. Space Force’s data network](https://spaceflightnow.com/2026/11/28/live-coverage-spacex-to-launch-satellites-for-u-s-space-forces-data-network) SpaceX
-- [How to track SpaceX's next rocket launch today at Vandenberg](http://www.bing.com/news/apiclick.aspx?aid=&tid=6b0ae7218d854a60b33b62705404b325&url=https%3A%2F%2Fwww.yahoo.com%2Fnews%2Fscience%2Farticles%2Ftrack-spacexs-next-rocket-launch-140026087.html&c=7496698314673913193&mkt=en-us) SpaceX
-- [SpaceX Falcon 9 launches Starlink satellites, nails rocket landing](http://www.bing.com/news/apiclick.aspx?aid=&tid=6b0ae7218c194a4b8a36a9c51f4b3d7b&url=https%3A%2F%2Fwww.msn.com%2Fen-gb%2Ftechnology%2Fspace-exploration%2Fspacex-falcon-9-launches-starlink-satellites-nails-rocket-landing%2Fvi-AA2ipnL4&c=5245503733661116201&mkt=en-us) SpaceX
+- [Falcon 9 set to launch Cygnus XL to ISS on CRS NG-25 mission](https://www.nasaspaceflight.com/2026/11/crs-ng-25-launch) SpaceX
+- [Live coverage: NASA, SpaceX to launch Northrop Grumman Cygnus spacecraft to the International Space Station](https://spaceflightnow.com/2026/11/28/live-coverage-nasa-spacex-to-launch-northrop-grumman-cygnus-spacecraft-to-the-international-space-station) SpaceX
 
 ## Risks And Watchpoints
 
