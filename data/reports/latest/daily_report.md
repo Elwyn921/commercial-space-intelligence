@@ -1,7 +1,7 @@
-# 每日新闻情报日报 - 2026-11-28
+# 每日新闻情报日报 - 2026-11-29
 
-- Report ID: daily-2026-11-29-8d1807fe
-- Source run: 6e7501b3-7562-489d-8837-b30d4268e520
+- Report ID: daily-2026-11-29-a24e13f6
+- Source run: 9bdcfc70-477e-4353-bc66-9b256cd8df5d
 - Generation status: skipped_no_secret
 - Companies covered: 1
 - Total items: 2
