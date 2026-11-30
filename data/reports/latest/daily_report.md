@@ -1,7 +1,7 @@
 # 每日新闻情报日报 - 2026-11-30
 
-- Report ID: daily-2026-11-30-09be8d24
-- Source run: c074df62-d13a-4200-9b8c-d8e6386d44fe
+- Report ID: daily-2026-11-30-64daf789
+- Source run: bca7e5b8-6258-4e30-84cd-c8f551705e9e
 - Generation status: skipped_no_secret
 - Companies covered: 2
 - Total items: 3
@@ -49,4 +49,4 @@ No LLM summary.
 
 ## Source Health
 
-degraded: 15/26 sources succeeded.
+degraded: 0/37 sources succeeded.
