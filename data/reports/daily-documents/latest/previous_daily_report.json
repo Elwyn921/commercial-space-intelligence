@@ -1,163 +1,189 @@
 {
-  "as_of_date": "2026-11-30",
+  "as_of_date": "2026-12-01",
   "companies": [
     {
       "company_id": "spacex",
       "company_name": "SpaceX",
       "event_types": {
-        "launch": 6,
-        "other": 9,
-        "regulation": 1
+        "launch": 5,
+        "order": 1,
+        "other": 18
       },
-      "item_count": 16,
-      "latest_title": "Falcon 9 set to launch Cygnus XL to ISS on CRS NG-25 mission"
+      "item_count": 24,
+      "latest_title": "SpaceX Denies Starlink Was Used by Iran to Strike US Military"
+    },
+    {
+      "company_id": "cas_space",
+      "company_name": "中科宇航",
+      "event_types": {
+        "launch": 3
+      },
+      "item_count": 3,
+      "latest_title": "CAS Space conducts first successful sea launch of Kinetica-1 carrier rocket"
+    },
+    {
+      "company_id": "blue_origin",
+      "company_name": "Blue Origin",
+      "event_types": {
+        "launch": 1
+      },
+      "item_count": 1,
+      "latest_title": "New Glenn’s seven-engine debut put Blue Origin into orbit"
+    },
+    {
+      "company_id": "yuanxin_satellite",
+      "company_name": "垣信卫星",
+      "event_types": {
+        "other": 1
+      },
+      "item_count": 1,
+      "latest_title": "垣信卫星“千帆星座”将于明年获准进入哈萨克斯坦市场 - 新浪网"
     },
     {
       "company_id": "galaxyspace",
       "company_name": "银河航天",
       "event_types": {
-        "launch": 11
+        "market": 1
       },
-      "item_count": 11,
-      "latest_title": "银河航天两颗遥感卫星成功入轨，其SAR卫星累计发射20颗 - 新浪财经"
+      "item_count": 1,
+      "latest_title": "影响市场重大事件：北京要把“算力”搬上天！北京太空数据中心建设取得突破进展；马斯克抛出“百万倍市值”设想，SpaceX与特斯拉合并提速，特斯拉有望明年底内置星链；银河航天两颗智能SAR卫星发射成功 - 东方财富"
     }
   ],
-  "company_count": 2,
+  "company_count": 5,
   "document_type": "previous_day_daily_report",
   "event_type_counts": {
-    "launch": 17,
-    "other": 9,
-    "regulation": 1
+    "launch": 9,
+    "market": 1,
+    "order": 1,
+    "other": 19
   },
-  "generated_at": "2026-11-30T09:52:33.350323Z",
-  "period_end": "2026-11-29",
-  "period_start": "2026-11-29",
-  "report_date": "2026-11-29",
+  "generated_at": "2026-12-01T17:24:26.578839Z",
+  "period_end": "2026-11-30",
+  "period_start": "2026-11-30",
+  "report_date": "2026-11-30",
   "schema_version": "daily_document.v1",
-  "source_count": 19,
+  "source_count": 7,
   "source_counts": {
-    "21财经": 1,
-    "AeroTime": 1,
-    "Jiemian.com": 1,
-    "KeepTrack": 1,
-    "Kurdistan24": 1,
-    "NASASpaceflight": 1,
-    "Spaceflight Now": 1,
-    "The Business Times": 1,
-    "The Times of Israel": 1,
-    "ThePaper.cn": 1,
-    "bing.com": 6,
-    "i24NEWS": 1,
-    "satnews.com": 1,
-    "space.com": 1,
-    "东方财富": 3,
-    "新浪财经": 2,
-    "第一财经": 1,
-    "经济观察网": 1,
-    "财联社": 1
+    "Al Jazeera": 1,
+    "Honolulu Star-Advertiser": 1,
+    "TechCentral.ie": 1,
+    "bing.com": 24,
+    "东方财富": 1,
+    "新浪网": 1,
+    "第一财经": 1
   },
-  "summary": "2026-11-29 共归档 27 条新闻，覆盖 2 家公司、19 个信息来源。 新闻量较多的公司包括 SpaceX、银河航天。",
+  "summary": "2026-11-30 共归档 30 条新闻，覆盖 5 家公司、7 个信息来源。 新闻量较多的公司包括 SpaceX、中科宇航、Blue Origin、垣信卫星。",
   "top_items": [
     {
-      "company_id": "spacex",
-      "company_name": "SpaceX",
+      "company_id": "blue_origin",
+      "company_name": "Blue Origin",
       "event_type": "launch",
-      "item_id": "0aadd88bce514a17",
-      "published_at": "2026-11-28T21:44:33Z",
-      "source_name": "NASASpaceflight",
-      "title": "Falcon 9 set to launch Cygnus XL to ISS on CRS NG-25 mission",
-      "url": "https://www.nasaspaceflight.com/2026/11/crs-ng-25-launch"
-    },
-    {
-      "company_id": "spacex",
-      "company_name": "SpaceX",
-      "event_type": "launch",
-      "item_id": "41a4da42df5702ff",
-      "published_at": "2026-11-28T19:17:04Z",
-      "source_name": "Spaceflight Now",
-      "title": "Live coverage: NASA, SpaceX to launch Northrop Grumman Cygnus spacecraft to the International Space Station",
-      "url": "https://spaceflightnow.com/2026/11/28/live-coverage-nasa-spacex-to-launch-northrop-grumman-cygnus-spacecraft-to-the-international-space-station"
-    },
-    {
-      "company_id": "spacex",
-      "company_name": "SpaceX",
-      "event_type": "launch",
-      "item_id": "e6626431823b88cd",
-      "published_at": "2026-11-29T15:33:30Z",
-      "source_name": "satnews.com",
-      "title": "FCC Authorizes SpaceX Starmind Constellation of Up to One Million Orbital Data Centers",
-      "url": "https://satnews.com/2026/11/29/fcc-authorizes-spacex-starmind-constellation-of-up-to-one-million-orbital-data-centers"
-    },
-    {
-      "company_id": "spacex",
-      "company_name": "SpaceX",
-      "event_type": "launch",
-      "item_id": "c40999437cad9b4d",
-      "published_at": "2026-11-29T13:18:05Z",
-      "source_name": "AeroTime",
-      "title": "Iran used SpaceX’s Starlink to launch attacks against US forces: Washington Post - AeroTime",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9mSk1jS1RzYzZ2a1FVWjlrNDFZdk1CdDBYcnJleXZ6R1lFeXJ0anBTRkExRFRpZkNtY2VzWVppRS1idXBqRzRwZWdlLTFEQWFPUjZKN19vXzdYYi1pdTE5d1B0U0tsM3M1ek5raE5RWnFyeXJDZ0h5a0dIcnNKNDDSAYQBQVVfeXFMTmljTXAwOWFEbXpZUERnaXlLWWk2Ym14T1hGVHFQemFlUFI5cXBSUG1Rc2l5cnBXUGYzQ29pTkcyRENFMHpQdWZCdWJhUTNmT3BNUWNVaFFzRlA2b2Z6bmtPeFFkMnV0RXNzdnVCRm1IbUJTbnNrZXBfcXNkRDBRRDUtM3pN?oc=5"
-    },
-    {
-      "company_id": "spacex",
-      "company_name": "SpaceX",
-      "event_type": "launch",
-      "item_id": "e2ca7759ad851df1",
-      "published_at": "2026-11-29T12:59:00Z",
+      "item_id": "e51facac3d421020",
+      "published_at": "2026-11-30T13:39:59Z",
       "source_name": "bing.com",
-      "title": "‘Grossly Inaccurate!’ SpaceX Posts Furious Denial of Blockbuster WaPo Report That Iran Used Starlink to ‘Help Wage Attacks Against U.S.’",
-      "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b0cfdcd7d33485abbe71bccd845f6ab&url=https%3A%2F%2Fwww.aol.com%2Farticles%2Fgrossly-inaccurate-spacex-posts-furious-205833000.html&c=6150157905524201998&mkt=en-us"
+      "title": "New Glenn’s seven-engine debut put Blue Origin into orbit",
+      "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b0e7e15b1ef4ae3a115666deb1b65bc&url=https%3A%2F%2Fwww.msn.com%2Fen-us%2Fnews%2Fother%2Fnew-glenn-s-seven-engine-debut-put-blue-origin-into-orbit%2Fvi-AA2izKMv&c=16196738613586998437&mkt=en-us"
+    },
+    {
+      "company_id": "cas_space",
+      "company_name": "中科宇航",
+      "event_type": "launch",
+      "item_id": "debe8636d4579c19",
+      "published_at": "2026-11-30T11:14:00Z",
+      "source_name": "bing.com",
+      "title": "CAS Space conducts first successful sea launch of Kinetica-1 carrier rocket",
+      "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b0e7e35c80c43cf9e439e50e090e29e&url=https%3A%2F%2Freport.az%2Fen%2Fother-countries%2Fcas-space-conducts-first-successful-sea-launch-of-kinetica-1-carrier-rocket&c=3744411590104085290&mkt=en-us"
+    },
+    {
+      "company_id": "cas_space",
+      "company_name": "中科宇航",
+      "event_type": "launch",
+      "item_id": "f5e86bf8dbeaa1be",
+      "published_at": "2026-11-30T10:24:00Z",
+      "source_name": "bing.com",
+      "title": "China's CAS Space Completes First Sea Launch of Kinetica-1 Rocket",
+      "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b0e7e35c80c43cf9e439e50e090e29e&url=https%3A%2F%2Fshiftdelete.net%2Fen%2Fcas-space-kinetica-1-first-sea-launch&c=14852901171468499845&mkt=en-us"
+    },
+    {
+      "company_id": "spacex",
+      "company_name": "SpaceX",
+      "event_type": "other",
+      "item_id": "093fadf8c4f985b4",
+      "published_at": "2026-11-30T07:45:00Z",
+      "source_name": "bing.com",
+      "title": "SpaceX Denies Starlink Was Used by Iran to Strike US Military",
+      "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b0db2fbe45b4af79d29e2b1db62c521&url=https%3A%2F%2Fwww.yahoo.com%2Fnews%2Fpolitics%2Farticles%2Fspacex-denies-starlink-used-iran-154525520.html&c=8275174445321095462&mkt=en-us"
+    },
+    {
+      "company_id": "spacex",
+      "company_name": "SpaceX",
+      "event_type": "launch",
+      "item_id": "132cfe6c1ab9c28a",
+      "published_at": "2026-11-30T06:48:24Z",
+      "source_name": "TechCentral.ie",
+      "title": "US clears SpaceX to launch up to 1m orbital data-center satellites - TechCentral.ie",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYzlBOFh3OU8zM3BHRjVDU1kyUENyTEJhU2VuWEtpYjhmSWJ2R1IzTE1fLVhlaVdRelM3ZUFYS1dEdDBheTM3eGFaZXRZenJXd2hRalhoeTNEY3g0STkzc1RYejFvNnhrNGNDT0VaSzNRckVMLXdwdExuR012djVhTFVhLWM5Sk0xZWNKQ1BjQUNJWkpEcFB4akx4WnU?oc=5"
+    },
+    {
+      "company_id": "spacex",
+      "company_name": "SpaceX",
+      "event_type": "launch",
+      "item_id": "f60005948abdeda4",
+      "published_at": "2026-11-30T04:47:00Z",
+      "source_name": "bing.com",
+      "title": "SpaceX launches another group of Starlink satellites",
+      "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b0e7e1020a84e1aba9c8f5d66aed686&url=https%3A%2F%2Fmynews13.com%2Ffl%2Forlando%2Fspace%2F2026%2F03%2F20%2Fspacex-starlink-10-62&c=15497693569753740975&mkt=en-us"
+    },
+    {
+      "company_id": "spacex",
+      "company_name": "SpaceX",
+      "event_type": "launch",
+      "item_id": "0b8ae50e4d2e81f2",
+      "published_at": "2026-11-30T04:47:00Z",
+      "source_name": "bing.com",
+      "title": "SpaceX launches another group of Starlink satellites",
+      "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b0db2fbce8e433da534b9a5f400afa9&url=https%3A%2F%2Fmynews13.com%2Ffl%2Forlando%2Fspace%2F2026%2F03%2F20%2Fspacex-starlink-10-62&c=15497693569753740975&mkt=en-us"
+    },
+    {
+      "company_id": "yuanxin_satellite",
+      "company_name": "垣信卫星",
+      "event_type": "other",
+      "item_id": "dc978a923326f762",
+      "published_at": "2026-11-30T04:37:00Z",
+      "source_name": "新浪网",
+      "title": "垣信卫星“千帆星座”将于明年获准进入哈萨克斯坦市场 - 新浪网",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5BckhzSDdHY3daRFBGNFByWFpqd3lTRHBiVW1kTnNlaGphMXB3SHBmZWNuX1UzNmhxY2kxbFRDMTJQaHJ1NE1xLUJhOUdaMlFRcC0xMVVLNEpmRG9wSmotZlBRYw?oc=5"
+    },
+    {
+      "company_id": "cas_space",
+      "company_name": "中科宇航",
+      "event_type": "launch",
+      "item_id": "773517ceb1d198bd",
+      "published_at": "2026-11-30T02:45:36Z",
+      "source_name": "第一财经",
+      "title": "“广东造”火箭海上发射成功，力箭一号构建陆海协同发射格局 - 第一财经",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBDUWJRSFpVX1FOSHI3WlNWci1TZ3hQVlhyVTZmbzhGd05oVFUyYkRRV29pd1Z2SUROMUcyUWRULWdBSlFDNk1RMnk4YXk1RnBCa2JJ?oc=5"
+    },
+    {
+      "company_id": "spacex",
+      "company_name": "SpaceX",
+      "event_type": "launch",
+      "item_id": "bdd0b3307a14d9e7",
+      "published_at": "2026-11-30T00:16:05Z",
+      "source_name": "bing.com",
+      "title": "SpaceX’s Falcon 9 shift could strand satellites, Deutsche Bank warns — RKLB and FLY could cash in on a 3-year gap",
+      "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b0db2fbce8e433da534b9a5f400afa9&url=https%3A%2F%2Fwww.msn.com%2Fen-us%2Fnews%2Fother%2Fspacex-s-falcon-9-shift-could-strand-satellites-deutsche-bank-warns-rklb-and-fly-could-cash-in-on-a-3-year-gap%2Far-AA2iw8Jy&c=7564151682259094941&mkt=en-us"
     },
     {
       "company_id": "galaxyspace",
       "company_name": "银河航天",
-      "event_type": "launch",
-      "item_id": "45dda188275f1bd5",
-      "published_at": "2026-11-29T08:50:32Z",
-      "source_name": "新浪财经",
-      "title": "银河航天两颗遥感卫星成功入轨，其SAR卫星累计发射20颗 - 新浪财经",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQM2NFaHlublZQeldpdFVKX1dmSTh3WEQ2TjRYWXBlSFlOS3ZseXJEQ2E2X0oydTZtckVpVktjVzJnQWJ0Q09mZkJETHlKVmpkcmdWRGo0bGI5aWwzNlJhLU1ocFNhLUNOZG1OdWhHaXBGM2M0c21xZnZoVzhOUzhDZE50VFJTOFE?oc=5"
-    },
-    {
-      "company_id": "galaxyspace",
-      "company_name": "银河航天",
-      "event_type": "launch",
-      "item_id": "f9a67a0e1e7773b9",
-      "published_at": "2026-11-29T08:50:00Z",
-      "source_name": "21财经",
-      "title": "银河航天两颗遥感卫星成功入轨，其SAR卫星累计发射20颗 - 21财经",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPaDMxWVlQWVJUVHBUZU9ENlU5T1V2bU5HMVR0cVJXaEhtZmZNTlZDLUYzQU5YX2QxMlZnSzBtMWh0OU9aX09CeVNPdHB1T2xOTkpNVHo2eGhRQ2FtWk5Qc3oyZVlxbmNRTlNTTlZEUXVETGMxampXMUZvYkwyUTNkUzQxZWhvV3l4ZW85VkozMA?oc=5"
-    },
-    {
-      "company_id": "galaxyspace",
-      "company_name": "银河航天",
-      "event_type": "launch",
-      "item_id": "19681359e9a82cd9",
-      "published_at": "2026-11-29T08:10:00Z",
-      "source_name": "经济观察网",
-      "title": "一箭四星 长征六号丙遥三运载火箭发射成功 银河航天SAR卫星累计发射20颗 - 经济观察网",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1sNktqYV92U0xWcnU3Q19RWnpUSGxEamVaMUhyOXVER3VlSmJZQVNsRWJiWUNVelpkSjM4S3RFNUVHSTBOMnQzbWpZbmFlbEZ2NkVVV1Y4MFo?oc=5"
-    },
-    {
-      "company_id": "galaxyspace",
-      "company_name": "银河航天",
-      "event_type": "launch",
-      "item_id": "44b4726be8f9da9a",
-      "published_at": "2026-11-29T06:26:39Z",
-      "source_name": "新浪财经",
-      "title": "银河航天两颗智能 SAR 卫星发射成功，单星算力超 200TOPS - 新浪财经",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9JWVNnV3poMkF6NTllU3ZOTjgyd1VxUk9rUDNxMHdVT2NaSTRRd3U5UXRacjJKc3p2ZzEtZkJfR0dQbUxpbkJiRUszbmtuV0NGRXF0MUhISmNfcncyTl9vOE5Pbl9oOV9vVzZ0amN1MndKSDRFSWRiZkVvSDhVazQ?oc=5"
-    },
-    {
-      "company_id": "galaxyspace",
-      "company_name": "银河航天",
-      "event_type": "launch",
-      "item_id": "40e3ca6d96c3b60f",
-      "published_at": "2026-11-29T05:37:49Z",
-      "source_name": "ThePaper.cn",
-      "title": "长征六号丙遥三运载火箭发射成功，银河航天两颗智能SAR卫星入轨 - ThePaper.cn",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBuRzFCclU4S0ZwbVphN3ZzV3hMMjhtdi1pSTZaWDJVX21weF9EZFRvYTMwSDlJdkhIV0hMWEt4N09EY08tUjJ2Z3A1dkNuLWxpRUVFME1yaElwUFZNLVNWTg?oc=5"
+      "event_type": "market",
+      "item_id": "229dd29b5661e92a",
+      "published_at": "2026-11-30T00:19:50Z",
+      "source_name": "东方财富",
+      "title": "影响市场重大事件：北京要把“算力”搬上天！北京太空数据中心建设取得突破进展；马斯克抛出“百万倍市值”设想，SpaceX与特斯拉合并提速，特斯拉有望明年底内置星链；银河航天两颗智能SAR卫星发射成功 - 东方财富",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5BRDAyZHU5TXlvdjhEeFd1SEI1ZnktcldCT3F1X0E0ZDJCcjZ4TUsxbHNTbk83enoxR2ptd1NZaF81TV85dXdqMmFyYm1zZmpJbEdpN1Jqa1pUNW9GeEM4c1hUcGtXQQ?oc=5"
     }
   ],
-  "total_items": 27
+  "total_items": 30
 }
