@@ -3,7 +3,7 @@
   "count": 26,
   "fetch_statuses": [
     {
-      "article_count": 73,
+      "article_count": 72,
       "company_id": "spacex",
       "company_name": "SpaceX",
       "error_message": null,
@@ -28,8 +28,8 @@
         "https://www.space.com/feeds.xml"
       ],
       "final_status": "success",
-      "finished_at": "2026-12-01T07:58:10.880421Z",
-      "item_count": 73,
+      "finished_at": "2026-12-02T09:34:18.680772Z",
+      "item_count": 72,
       "max_gdelt_queries": null,
       "merge_policy": "A5_stale_latest_merge",
       "metadata": {
@@ -57,14 +57,14 @@
         ],
         "max_gdelt_queries": null,
         "merge_policy": "A5_stale_latest_merge",
-        "network_feed_count": 14,
+        "network_feed_count": 15,
         "partial_run": true,
         "per_feed_limit": 8,
         "provider_id": "rss_provider,spaceflight_news_provider",
-        "scheduled_slot": "open-sources-2026-12-01T07",
-        "source_count": 25,
+        "scheduled_slot": "open-sources-2026-12-02T09",
+        "source_count": 27,
         "stale_fallback_available": false,
-        "warning_count": 2
+        "warning_count": 1
       },
       "partial_run": true,
       "provider_id": "rss_provider",
@@ -79,7 +79,7 @@
       "retry_count": 0,
       "scheduled_company_id": null,
       "scheduled_provider_id": "rss_provider,spaceflight_news_provider",
-      "scheduled_slot": "open-sources-2026-12-01T07",
+      "scheduled_slot": "open-sources-2026-12-02T09",
       "should_fallback": false,
       "source_id": "rss_provider",
       "source_type": "rss",
@@ -87,8 +87,7 @@
       "status": "success",
       "successful_query_count": 0,
       "warnings": [
-        "https://www.esa.int/rssfeed/Our_Activities/Space_News: HTTPError: HTTP Error 404: Not Found",
-        "https://www.spaceintelreport.com/feed/: HTTPError: HTTP Error 504: Gateway Timeout"
+        "https://www.esa.int/rssfeed/Our_Activities/Space_News: HTTPError: HTTP Error 404: Not Found"
       ]
     },
     {
@@ -98,7 +97,7 @@
       "error_message": null,
       "error_type": null,
       "final_status": "success",
-      "finished_at": "2026-12-01T07:58:11.459393Z",
+      "finished_at": "2026-12-02T09:34:19.170434Z",
       "item_count": 15,
       "max_gdelt_queries": null,
       "merge_policy": "A5_stale_latest_merge",
@@ -114,7 +113,7 @@
         ],
         "query_count": 1,
         "rate_limit_seconds": 6.2,
-        "scheduled_slot": "open-sources-2026-12-01T07",
+        "scheduled_slot": "open-sources-2026-12-02T09",
         "stale_fallback_available": false,
         "successful_query_count": 1,
         "warning_count": 0
@@ -135,7 +134,7 @@
       "retry_count": 0,
       "scheduled_company_id": null,
       "scheduled_provider_id": "rss_provider,spaceflight_news_provider",
-      "scheduled_slot": "open-sources-2026-12-01T07",
+      "scheduled_slot": "open-sources-2026-12-02T09",
       "should_fallback": false,
       "source_id": "spaceflight_news_provider",
       "source_type": "search_api",
@@ -172,12 +171,12 @@
         "https://www.space.com/feeds.xml"
       ],
       "final_status": "success",
-      "finished_at": "2026-12-01T07:58:15.168061Z",
+      "finished_at": "2026-12-02T09:34:22.112070Z",
       "item_count": 100,
       "max_gdelt_queries": null,
       "merge_policy": "A5_stale_latest_merge",
       "metadata": {
-        "cache_hit_count": 7,
+        "cache_hit_count": 8,
         "cache_status": "not_implemented",
         "company_id": null,
         "feed_count": 18,
@@ -207,10 +206,10 @@
         "partial_run": true,
         "per_feed_limit": 8,
         "provider_id": "rss_provider,spaceflight_news_provider",
-        "scheduled_slot": "open-sources-2026-12-01T07",
-        "source_count": 37,
+        "scheduled_slot": "open-sources-2026-12-02T09",
+        "source_count": 30,
         "stale_fallback_available": false,
-        "warning_count": 2
+        "warning_count": 1
       },
       "partial_run": true,
       "provider_id": "rss_provider",
@@ -225,7 +224,7 @@
       "retry_count": 0,
       "scheduled_company_id": null,
       "scheduled_provider_id": "rss_provider,spaceflight_news_provider",
-      "scheduled_slot": "open-sources-2026-12-01T07",
+      "scheduled_slot": "open-sources-2026-12-02T09",
       "should_fallback": false,
       "source_id": "rss_provider",
       "source_type": "rss",
@@ -233,8 +232,7 @@
       "status": "success",
       "successful_query_count": 0,
       "warnings": [
-        "https://www.esa.int/rssfeed/Our_Activities/Space_News: HTTPError: HTTP Error 404: Not Found",
-        "https://www.spaceintelreport.com/feed/: HTTPError: HTTP Error 504: Gateway Timeout"
+        "https://www.esa.int/rssfeed/Our_Activities/Space_News: HTTPError: HTTP Error 404: Not Found"
       ]
     },
     {
@@ -244,7 +242,7 @@
       "error_message": null,
       "error_type": null,
       "final_status": "success",
-      "finished_at": "2026-12-01T07:58:17.352172Z",
+      "finished_at": "2026-12-02T09:34:25.167546Z",
       "item_count": 15,
       "max_gdelt_queries": null,
       "merge_policy": "A5_stale_latest_merge",
@@ -260,7 +258,7 @@
         ],
         "query_count": 1,
         "rate_limit_seconds": 6.2,
-        "scheduled_slot": "open-sources-2026-12-01T07",
+        "scheduled_slot": "open-sources-2026-12-02T09",
         "stale_fallback_available": false,
         "successful_query_count": 1,
         "warning_count": 0
@@ -281,7 +279,7 @@
       "retry_count": 0,
       "scheduled_company_id": null,
       "scheduled_provider_id": "rss_provider,spaceflight_news_provider",
-      "scheduled_slot": "open-sources-2026-12-01T07",
+      "scheduled_slot": "open-sources-2026-12-02T09",
       "should_fallback": false,
       "source_id": "spaceflight_news_provider",
       "source_type": "search_api",
@@ -342,12 +340,12 @@
         "https://www.space.com/feeds.xml"
       ],
       "final_status": "success",
-      "finished_at": "2026-12-01T07:58:26.173789Z",
+      "finished_at": "2026-12-02T09:34:33.203361Z",
       "item_count": 100,
       "max_gdelt_queries": null,
       "merge_policy": "A5_stale_latest_merge",
       "metadata": {
-        "cache_hit_count": 7,
+        "cache_hit_count": 8,
         "cache_status": "not_implemented",
         "company_id": null,
         "feed_count": 42,
@@ -401,10 +399,10 @@
         "partial_run": true,
         "per_feed_limit": 8,
         "provider_id": "rss_provider,spaceflight_news_provider",
-        "scheduled_slot": "open-sources-2026-12-01T07",
+        "scheduled_slot": "open-sources-2026-12-02T09",
         "source_count": 50,
         "stale_fallback_available": false,
-        "warning_count": 3
+        "warning_count": 2
       },
       "partial_run": true,
       "provider_id": "rss_provider",
@@ -419,7 +417,7 @@
       "retry_count": 0,
       "scheduled_company_id": null,
       "scheduled_provider_id": "rss_provider,spaceflight_news_provider",
-      "scheduled_slot": "open-sources-2026-12-01T07",
+      "scheduled_slot": "open-sources-2026-12-02T09",
       "should_fallback": false,
       "source_id": "rss_provider",
       "source_type": "rss",
@@ -428,8 +426,7 @@
       "successful_query_count": 0,
       "warnings": [
         "https://www.fierce-network.com/rss/xml: HTTPError: HTTP Error 403: Forbidden",
-        "https://www.esa.int/rssfeed/Our_Activities/Space_News: HTTPError: HTTP Error 404: Not Found",
-        "https://www.spaceintelreport.com/feed/: HTTPError: HTTP Error 504: Gateway Timeout"
+        "https://www.esa.int/rssfeed/Our_Activities/Space_News: HTTPError: HTTP Error 404: Not Found"
       ]
     },
     {
@@ -439,7 +436,7 @@
       "error_message": null,
       "error_type": null,
       "final_status": "no_results",
-      "finished_at": "2026-12-01T07:58:26.364038Z",
+      "finished_at": "2026-12-02T09:34:33.333048Z",
       "item_count": 0,
       "max_gdelt_queries": null,
       "merge_policy": "A5_stale_latest_merge",
@@ -455,7 +452,7 @@
         ],
         "query_count": 1,
         "rate_limit_seconds": 6.2,
-        "scheduled_slot": "open-sources-2026-12-01T07",
+        "scheduled_slot": "open-sources-2026-12-02T09",
         "stale_fallback_available": false,
         "successful_query_count": 1,
         "warning_count": 0
@@ -476,7 +473,7 @@
       "retry_count": 0,
       "scheduled_company_id": null,
       "scheduled_provider_id": "rss_provider,spaceflight_news_provider",
-      "scheduled_slot": "open-sources-2026-12-01T07",
+      "scheduled_slot": "open-sources-2026-12-02T09",
       "should_fallback": true,
       "source_id": "spaceflight_news_provider",
       "source_type": "search_api",
@@ -486,7 +483,7 @@
       "warnings": []
     },
     {
-      "article_count": 68,
+      "article_count": 58,
       "company_id": "china_satnet",
       "company_name": "中国星网",
       "error_message": null,
@@ -536,12 +533,12 @@
         "https://www.space.com/feeds.xml"
       ],
       "final_status": "success",
-      "finished_at": "2026-12-01T07:58:37.094514Z",
-      "item_count": 68,
+      "finished_at": "2026-12-02T09:34:42.135503Z",
+      "item_count": 58,
       "max_gdelt_queries": null,
       "merge_policy": "A5_stale_latest_merge",
       "metadata": {
-        "cache_hit_count": 11,
+        "cache_hit_count": 12,
         "cache_status": "not_implemented",
         "company_id": null,
         "feed_count": 41,
@@ -594,10 +591,10 @@
         "partial_run": true,
         "per_feed_limit": 8,
         "provider_id": "rss_provider,spaceflight_news_provider",
-        "scheduled_slot": "open-sources-2026-12-01T07",
-        "source_count": 36,
+        "scheduled_slot": "open-sources-2026-12-02T09",
+        "source_count": 34,
         "stale_fallback_available": false,
-        "warning_count": 3
+        "warning_count": 2
       },
       "partial_run": true,
       "provider_id": "rss_provider",
@@ -612,7 +609,7 @@
       "retry_count": 0,
       "scheduled_company_id": null,
       "scheduled_provider_id": "rss_provider,spaceflight_news_provider",
-      "scheduled_slot": "open-sources-2026-12-01T07",
+      "scheduled_slot": "open-sources-2026-12-02T09",
       "should_fallback": false,
       "source_id": "rss_provider",
       "source_type": "rss",
@@ -621,8 +618,7 @@
       "successful_query_count": 0,
       "warnings": [
         "https://www.fierce-network.com/rss/xml: HTTPError: HTTP Error 403: Forbidden",
-        "https://www.esa.int/rssfeed/Our_Activities/Space_News: HTTPError: HTTP Error 404: Not Found",
-        "https://www.spaceintelreport.com/feed/: HTTPError: HTTP Error 504: Gateway Timeout"
+        "https://www.esa.int/rssfeed/Our_Activities/Space_News: HTTPError: HTTP Error 404: Not Found"
       ]
     },
     {
@@ -632,7 +628,7 @@
       "error_message": null,
       "error_type": null,
       "final_status": "no_results",
-      "finished_at": "2026-12-01T07:58:37.394519Z",
+      "finished_at": "2026-12-02T09:34:42.380263Z",
       "item_count": 0,
       "max_gdelt_queries": null,
       "merge_policy": "A5_stale_latest_merge",
@@ -648,7 +644,7 @@
         ],
         "query_count": 1,
         "rate_limit_seconds": 6.2,
-        "scheduled_slot": "open-sources-2026-12-01T07",
+        "scheduled_slot": "open-sources-2026-12-02T09",
         "stale_fallback_available": false,
         "successful_query_count": 1,
         "warning_count": 0
@@ -669,7 +665,7 @@
       "retry_count": 0,
       "scheduled_company_id": null,
       "scheduled_provider_id": "rss_provider,spaceflight_news_provider",
-      "scheduled_slot": "open-sources-2026-12-01T07",
+      "scheduled_slot": "open-sources-2026-12-02T09",
       "should_fallback": true,
       "source_id": "spaceflight_news_provider",
       "source_type": "search_api",
@@ -679,7 +675,7 @@
       "warnings": []
     },
     {
-      "article_count": 82,
+      "article_count": 86,
       "company_id": "landspace",
       "company_name": "蓝箭航天",
       "error_message": null,
@@ -719,12 +715,12 @@
         "https://www.space.com/feeds.xml"
       ],
       "final_status": "success",
-      "finished_at": "2026-12-01T07:58:44.288302Z",
-      "item_count": 82,
+      "finished_at": "2026-12-02T09:34:48.634961Z",
+      "item_count": 86,
       "max_gdelt_queries": null,
       "merge_policy": "A5_stale_latest_merge",
       "metadata": {
-        "cache_hit_count": 11,
+        "cache_hit_count": 12,
         "cache_status": "not_implemented",
         "company_id": null,
         "feed_count": 31,
@@ -767,10 +763,10 @@
         "partial_run": true,
         "per_feed_limit": 8,
         "provider_id": "rss_provider,spaceflight_news_provider",
-        "scheduled_slot": "open-sources-2026-12-01T07",
+        "scheduled_slot": "open-sources-2026-12-02T09",
         "source_count": 36,
         "stale_fallback_available": false,
-        "warning_count": 3
+        "warning_count": 2
       },
       "partial_run": true,
       "provider_id": "rss_provider",
@@ -785,7 +781,7 @@
       "retry_count": 0,
       "scheduled_company_id": null,
       "scheduled_provider_id": "rss_provider,spaceflight_news_provider",
-      "scheduled_slot": "open-sources-2026-12-01T07",
+      "scheduled_slot": "open-sources-2026-12-02T09",
       "should_fallback": false,
       "source_id": "rss_provider",
       "source_type": "rss",
@@ -794,8 +790,7 @@
       "successful_query_count": 0,
       "warnings": [
         "https://www.fierce-network.com/rss/xml: HTTPError: HTTP Error 403: Forbidden",
-        "https://www.esa.int/rssfeed/Our_Activities/Space_News: HTTPError: HTTP Error 404: Not Found",
-        "https://www.spaceintelreport.com/feed/: HTTPError: HTTP Error 504: Gateway Timeout"
+        "https://www.esa.int/rssfeed/Our_Activities/Space_News: HTTPError: HTTP Error 404: Not Found"
       ]
     },
     {
@@ -805,7 +800,7 @@
       "error_message": null,
       "error_type": null,
       "final_status": "no_results",
-      "finished_at": "2026-12-01T07:58:44.568599Z",
+      "finished_at": "2026-12-02T09:34:48.910744Z",
       "item_count": 0,
       "max_gdelt_queries": null,
       "merge_policy": "A5_stale_latest_merge",
@@ -821,7 +816,7 @@
         ],
         "query_count": 1,
         "rate_limit_seconds": 6.2,
-        "scheduled_slot": "open-sources-2026-12-01T07",
+        "scheduled_slot": "open-sources-2026-12-02T09",
         "stale_fallback_available": false,
         "successful_query_count": 1,
         "warning_count": 0
@@ -842,7 +837,7 @@
       "retry_count": 0,
       "scheduled_company_id": null,
       "scheduled_provider_id": "rss_provider,spaceflight_news_provider",
-      "scheduled_slot": "open-sources-2026-12-01T07",
+      "scheduled_slot": "open-sources-2026-12-02T09",
       "should_fallback": true,
       "source_id": "spaceflight_news_provider",
       "source_type": "search_api",
@@ -852,7 +847,7 @@
       "warnings": []
     },
     {
-      "article_count": 71,
+      "article_count": 77,
       "company_id": "cas_space",
       "company_name": "中科宇航",
       "error_message": null,
@@ -892,12 +887,12 @@
         "https://www.space.com/feeds.xml"
       ],
       "final_status": "success",
-      "finished_at": "2026-12-01T07:58:51.068531Z",
-      "item_count": 71,
+      "finished_at": "2026-12-02T09:34:54.151246Z",
+      "item_count": 77,
       "max_gdelt_queries": null,
       "merge_policy": "A5_stale_latest_merge",
       "metadata": {
-        "cache_hit_count": 12,
+        "cache_hit_count": 13,
         "cache_status": "not_implemented",
         "company_id": null,
         "feed_count": 31,
@@ -940,10 +935,10 @@
         "partial_run": true,
         "per_feed_limit": 8,
         "provider_id": "rss_provider,spaceflight_news_provider",
-        "scheduled_slot": "open-sources-2026-12-01T07",
-        "source_count": 40,
+        "scheduled_slot": "open-sources-2026-12-02T09",
+        "source_count": 45,
         "stale_fallback_available": false,
-        "warning_count": 3
+        "warning_count": 2
       },
       "partial_run": true,
       "provider_id": "rss_provider",
@@ -958,7 +953,7 @@
       "retry_count": 0,
       "scheduled_company_id": null,
       "scheduled_provider_id": "rss_provider,spaceflight_news_provider",
-      "scheduled_slot": "open-sources-2026-12-01T07",
+      "scheduled_slot": "open-sources-2026-12-02T09",
       "should_fallback": false,
       "source_id": "rss_provider",
       "source_type": "rss",
@@ -967,8 +962,7 @@
       "successful_query_count": 0,
       "warnings": [
         "https://www.fierce-network.com/rss/xml: HTTPError: HTTP Error 403: Forbidden",
-        "https://www.esa.int/rssfeed/Our_Activities/Space_News: HTTPError: HTTP Error 404: Not Found",
-        "https://www.spaceintelreport.com/feed/: HTTPError: HTTP Error 504: Gateway Timeout"
+        "https://www.esa.int/rssfeed/Our_Activities/Space_News: HTTPError: HTTP Error 404: Not Found"
       ]
     },
     {
@@ -978,7 +972,7 @@
       "error_message": null,
       "error_type": null,
       "final_status": "no_results",
-      "finished_at": "2026-12-01T07:58:51.209326Z",
+      "finished_at": "2026-12-02T09:34:54.964819Z",
       "item_count": 0,
       "max_gdelt_queries": null,
       "merge_policy": "A5_stale_latest_merge",
@@ -994,7 +988,7 @@
         ],
         "query_count": 1,
         "rate_limit_seconds": 6.2,
-        "scheduled_slot": "open-sources-2026-12-01T07",
+        "scheduled_slot": "open-sources-2026-12-02T09",
         "stale_fallback_available": false,
         "successful_query_count": 1,
         "warning_count": 0
@@ -1015,7 +1009,7 @@
       "retry_count": 0,
       "scheduled_company_id": null,
       "scheduled_provider_id": "rss_provider,spaceflight_news_provider",
-      "scheduled_slot": "open-sources-2026-12-01T07",
+      "scheduled_slot": "open-sources-2026-12-02T09",
       "should_fallback": true,
       "source_id": "spaceflight_news_provider",
       "source_type": "search_api",
@@ -1025,7 +1019,7 @@
       "warnings": []
     },
     {
-      "article_count": 49,
+      "article_count": 50,
       "company_id": "space_pioneer",
       "company_name": "天兵科技",
       "error_message": null,
@@ -1065,12 +1059,12 @@
         "https://www.space.com/feeds.xml"
       ],
       "final_status": "success",
-      "finished_at": "2026-12-01T07:58:56.120169Z",
-      "item_count": 49,
+      "finished_at": "2026-12-02T09:35:00.041686Z",
+      "item_count": 50,
       "max_gdelt_queries": null,
       "merge_policy": "A5_stale_latest_merge",
       "metadata": {
-        "cache_hit_count": 12,
+        "cache_hit_count": 13,
         "cache_status": "not_implemented",
         "company_id": null,
         "feed_count": 31,
@@ -1113,10 +1107,10 @@
         "partial_run": true,
         "per_feed_limit": 8,
         "provider_id": "rss_provider,spaceflight_news_provider",
-        "scheduled_slot": "open-sources-2026-12-01T07",
-        "source_count": 28,
+        "scheduled_slot": "open-sources-2026-12-02T09",
+        "source_count": 26,
         "stale_fallback_available": false,
-        "warning_count": 3
+        "warning_count": 2
       },
       "partial_run": true,
       "provider_id": "rss_provider",
@@ -1131,7 +1125,7 @@
       "retry_count": 0,
       "scheduled_company_id": null,
       "scheduled_provider_id": "rss_provider,spaceflight_news_provider",
-      "scheduled_slot": "open-sources-2026-12-01T07",
+      "scheduled_slot": "open-sources-2026-12-02T09",
       "should_fallback": false,
       "source_id": "rss_provider",
       "source_type": "rss",
@@ -1140,8 +1134,7 @@
       "successful_query_count": 0,
       "warnings": [
         "https://www.fierce-network.com/rss/xml: HTTPError: HTTP Error 403: Forbidden",
-        "https://www.esa.int/rssfeed/Our_Activities/Space_News: HTTPError: HTTP Error 404: Not Found",
-        "https://www.spaceintelreport.com/feed/: HTTPError: HTTP Error 504: Gateway Timeout"
+        "https://www.esa.int/rssfeed/Our_Activities/Space_News: HTTPError: HTTP Error 404: Not Found"
       ]
     },
     {
@@ -1151,7 +1144,7 @@
       "error_message": null,
       "error_type": null,
       "final_status": "no_results",
-      "finished_at": "2026-12-01T07:58:57.485013Z",
+      "finished_at": "2026-12-02T09:35:01.207002Z",
       "item_count": 0,
       "max_gdelt_queries": null,
       "merge_policy": "A5_stale_latest_merge",
@@ -1167,7 +1160,7 @@
         ],
         "query_count": 1,
         "rate_limit_seconds": 6.2,
-        "scheduled_slot": "open-sources-2026-12-01T07",
+        "scheduled_slot": "open-sources-2026-12-02T09",
         "stale_fallback_available": false,
         "successful_query_count": 1,
         "warning_count": 0
@@ -1188,7 +1181,7 @@
       "retry_count": 0,
       "scheduled_company_id": null,
       "scheduled_provider_id": "rss_provider,spaceflight_news_provider",
-      "scheduled_slot": "open-sources-2026-12-01T07",
+      "scheduled_slot": "open-sources-2026-12-02T09",
       "should_fallback": true,
       "source_id": "spaceflight_news_provider",
       "source_type": "search_api",
@@ -1238,12 +1231,12 @@
         "https://www.space.com/feeds.xml"
       ],
       "final_status": "success",
-      "finished_at": "2026-12-01T07:59:23.907131Z",
+      "finished_at": "2026-12-02T09:35:06.373329Z",
       "item_count": 52,
       "max_gdelt_queries": null,
       "merge_policy": "A5_stale_latest_merge",
       "metadata": {
-        "cache_hit_count": 12,
+        "cache_hit_count": 13,
         "cache_status": "not_implemented",
         "company_id": null,
         "feed_count": 31,
@@ -1286,10 +1279,10 @@
         "partial_run": true,
         "per_feed_limit": 8,
         "provider_id": "rss_provider,spaceflight_news_provider",
-        "scheduled_slot": "open-sources-2026-12-01T07",
-        "source_count": 30,
+        "scheduled_slot": "open-sources-2026-12-02T09",
+        "source_count": 32,
         "stale_fallback_available": false,
-        "warning_count": 3
+        "warning_count": 2
       },
       "partial_run": true,
       "provider_id": "rss_provider",
@@ -1304,7 +1297,7 @@
       "retry_count": 0,
       "scheduled_company_id": null,
       "scheduled_provider_id": "rss_provider,spaceflight_news_provider",
-      "scheduled_slot": "open-sources-2026-12-01T07",
+      "scheduled_slot": "open-sources-2026-12-02T09",
       "should_fallback": false,
       "source_id": "rss_provider",
       "source_type": "rss",
@@ -1313,8 +1306,7 @@
       "successful_query_count": 0,
       "warnings": [
         "https://www.fierce-network.com/rss/xml: HTTPError: HTTP Error 403: Forbidden",
-        "https://www.esa.int/rssfeed/Our_Activities/Space_News: HTTPError: HTTP Error 404: Not Found",
-        "https://www.spaceintelreport.com/feed/: TimeoutError: The read operation timed out"
+        "https://www.esa.int/rssfeed/Our_Activities/Space_News: HTTPError: HTTP Error 404: Not Found"
       ]
     },
     {
@@ -1324,7 +1316,7 @@
       "error_message": null,
       "error_type": null,
       "final_status": "no_results",
-      "finished_at": "2026-12-01T07:59:24.158997Z",
+      "finished_at": "2026-12-02T09:35:07.554551Z",
       "item_count": 0,
       "max_gdelt_queries": null,
       "merge_policy": "A5_stale_latest_merge",
@@ -1340,7 +1332,7 @@
         ],
         "query_count": 1,
         "rate_limit_seconds": 6.2,
-        "scheduled_slot": "open-sources-2026-12-01T07",
+        "scheduled_slot": "open-sources-2026-12-02T09",
         "stale_fallback_available": false,
         "successful_query_count": 1,
         "warning_count": 0
@@ -1361,7 +1353,7 @@
       "retry_count": 0,
       "scheduled_company_id": null,
       "scheduled_provider_id": "rss_provider,spaceflight_news_provider",
-      "scheduled_slot": "open-sources-2026-12-01T07",
+      "scheduled_slot": "open-sources-2026-12-02T09",
       "should_fallback": true,
       "source_id": "spaceflight_news_provider",
       "source_type": "search_api",
@@ -1371,7 +1363,7 @@
       "warnings": []
     },
     {
-      "article_count": 68,
+      "article_count": 72,
       "company_id": "galactic_energy",
       "company_name": "星河动力",
       "error_message": null,
@@ -1411,12 +1403,12 @@
         "https://www.space.com/feeds.xml"
       ],
       "final_status": "success",
-      "finished_at": "2026-12-01T07:59:49.636154Z",
-      "item_count": 68,
+      "finished_at": "2026-12-02T09:35:12.383077Z",
+      "item_count": 72,
       "max_gdelt_queries": null,
       "merge_policy": "A5_stale_latest_merge",
       "metadata": {
-        "cache_hit_count": 12,
+        "cache_hit_count": 13,
         "cache_status": "not_implemented",
         "company_id": null,
         "feed_count": 31,
@@ -1459,10 +1451,10 @@
         "partial_run": true,
         "per_feed_limit": 8,
         "provider_id": "rss_provider,spaceflight_news_provider",
-        "scheduled_slot": "open-sources-2026-12-01T07",
-        "source_count": 37,
+        "scheduled_slot": "open-sources-2026-12-02T09",
+        "source_count": 39,
         "stale_fallback_available": false,
-        "warning_count": 3
+        "warning_count": 2
       },
       "partial_run": true,
       "provider_id": "rss_provider",
@@ -1477,7 +1469,7 @@
       "retry_count": 0,
       "scheduled_company_id": null,
       "scheduled_provider_id": "rss_provider,spaceflight_news_provider",
-      "scheduled_slot": "open-sources-2026-12-01T07",
+      "scheduled_slot": "open-sources-2026-12-02T09",
       "should_fallback": false,
       "source_id": "rss_provider",
       "source_type": "rss",
@@ -1486,8 +1478,7 @@
       "successful_query_count": 0,
       "warnings": [
         "https://www.fierce-network.com/rss/xml: HTTPError: HTTP Error 403: Forbidden",
-        "https://www.esa.int/rssfeed/Our_Activities/Space_News: HTTPError: HTTP Error 404: Not Found",
-        "https://www.spaceintelreport.com/feed/: TimeoutError: The read operation timed out"
+        "https://www.esa.int/rssfeed/Our_Activities/Space_News: HTTPError: HTTP Error 404: Not Found"
       ]
     },
     {
@@ -1497,7 +1488,7 @@
       "error_message": null,
       "error_type": null,
       "final_status": "no_results",
-      "finished_at": "2026-12-01T07:59:49.860838Z",
+      "finished_at": "2026-12-02T09:35:13.913426Z",
       "item_count": 0,
       "max_gdelt_queries": null,
       "merge_policy": "A5_stale_latest_merge",
@@ -1513,7 +1504,7 @@
         ],
         "query_count": 1,
         "rate_limit_seconds": 6.2,
-        "scheduled_slot": "open-sources-2026-12-01T07",
+        "scheduled_slot": "open-sources-2026-12-02T09",
         "stale_fallback_available": false,
         "successful_query_count": 1,
         "warning_count": 0
@@ -1534,7 +1525,7 @@
       "retry_count": 0,
       "scheduled_company_id": null,
       "scheduled_provider_id": "rss_provider,spaceflight_news_provider",
-      "scheduled_slot": "open-sources-2026-12-01T07",
+      "scheduled_slot": "open-sources-2026-12-02T09",
       "should_fallback": true,
       "source_id": "spaceflight_news_provider",
       "source_type": "search_api",
@@ -1544,7 +1535,7 @@
       "warnings": []
     },
     {
-      "article_count": 26,
+      "article_count": 25,
       "company_id": "yushi_space",
       "company_name": "宇石空间",
       "error_message": null,
@@ -1587,12 +1578,12 @@
         "https://www.space.com/feeds.xml"
       ],
       "final_status": "success",
-      "finished_at": "2026-12-01T07:59:57.882427Z",
-      "item_count": 26,
+      "finished_at": "2026-12-02T09:35:20.334176Z",
+      "item_count": 25,
       "max_gdelt_queries": null,
       "merge_policy": "A5_stale_latest_merge",
       "metadata": {
-        "cache_hit_count": 12,
+        "cache_hit_count": 13,
         "cache_status": "not_implemented",
         "company_id": null,
         "feed_count": 34,
@@ -1638,10 +1629,10 @@
         "partial_run": true,
         "per_feed_limit": 8,
         "provider_id": "rss_provider,spaceflight_news_provider",
-        "scheduled_slot": "open-sources-2026-12-01T07",
-        "source_count": 16,
+        "scheduled_slot": "open-sources-2026-12-02T09",
+        "source_count": 15,
         "stale_fallback_available": false,
-        "warning_count": 3
+        "warning_count": 2
       },
       "partial_run": true,
       "provider_id": "rss_provider",
@@ -1656,7 +1647,7 @@
       "retry_count": 0,
       "scheduled_company_id": null,
       "scheduled_provider_id": "rss_provider,spaceflight_news_provider",
-      "scheduled_slot": "open-sources-2026-12-01T07",
+      "scheduled_slot": "open-sources-2026-12-02T09",
       "should_fallback": false,
       "source_id": "rss_provider",
       "source_type": "rss",
@@ -1665,8 +1656,7 @@
       "successful_query_count": 0,
       "warnings": [
         "https://www.fierce-network.com/rss/xml: HTTPError: HTTP Error 403: Forbidden",
-        "https://www.esa.int/rssfeed/Our_Activities/Space_News: HTTPError: HTTP Error 404: Not Found",
-        "https://www.spaceintelreport.com/feed/: HTTPError: HTTP Error 504: Gateway Timeout"
+        "https://www.esa.int/rssfeed/Our_Activities/Space_News: HTTPError: HTTP Error 404: Not Found"
       ]
     },
     {
@@ -1676,7 +1666,7 @@
       "error_message": null,
       "error_type": null,
       "final_status": "no_results",
-      "finished_at": "2026-12-01T07:59:58.232720Z",
+      "finished_at": "2026-12-02T09:35:20.483902Z",
       "item_count": 0,
       "max_gdelt_queries": null,
       "merge_policy": "A5_stale_latest_merge",
@@ -1692,7 +1682,7 @@
         ],
         "query_count": 1,
         "rate_limit_seconds": 6.2,
-        "scheduled_slot": "open-sources-2026-12-01T07",
+        "scheduled_slot": "open-sources-2026-12-02T09",
         "stale_fallback_available": false,
         "successful_query_count": 1,
         "warning_count": 0
@@ -1713,7 +1703,7 @@
       "retry_count": 0,
       "scheduled_company_id": null,
       "scheduled_provider_id": "rss_provider,spaceflight_news_provider",
-      "scheduled_slot": "open-sources-2026-12-01T07",
+      "scheduled_slot": "open-sources-2026-12-02T09",
       "should_fallback": true,
       "source_id": "spaceflight_news_provider",
       "source_type": "search_api",
@@ -1723,7 +1713,7 @@
       "warnings": []
     },
     {
-      "article_count": 38,
+      "article_count": 40,
       "company_id": "hongqing_technology",
       "company_name": "蓝箭鸿擎",
       "error_message": null,
@@ -1768,12 +1758,12 @@
         "https://www.space.com/feeds.xml"
       ],
       "final_status": "success",
-      "finished_at": "2026-12-01T08:00:04.651538Z",
-      "item_count": 38,
+      "finished_at": "2026-12-02T09:35:26.313461Z",
+      "item_count": 40,
       "max_gdelt_queries": null,
       "merge_policy": "A5_stale_latest_merge",
       "metadata": {
-        "cache_hit_count": 12,
+        "cache_hit_count": 13,
         "cache_status": "not_implemented",
         "company_id": null,
         "feed_count": 36,
@@ -1817,14 +1807,14 @@
         ],
         "max_gdelt_queries": null,
         "merge_policy": "A5_stale_latest_merge",
-        "network_feed_count": 20,
+        "network_feed_count": 21,
         "partial_run": true,
         "per_feed_limit": 8,
         "provider_id": "rss_provider,spaceflight_news_provider",
-        "scheduled_slot": "open-sources-2026-12-01T07",
-        "source_count": 19,
+        "scheduled_slot": "open-sources-2026-12-02T09",
+        "source_count": 21,
         "stale_fallback_available": false,
-        "warning_count": 4
+        "warning_count": 2
       },
       "partial_run": true,
       "provider_id": "rss_provider",
@@ -1839,7 +1829,7 @@
       "retry_count": 0,
       "scheduled_company_id": null,
       "scheduled_provider_id": "rss_provider,spaceflight_news_provider",
-      "scheduled_slot": "open-sources-2026-12-01T07",
+      "scheduled_slot": "open-sources-2026-12-02T09",
       "should_fallback": false,
       "source_id": "rss_provider",
       "source_type": "rss",
@@ -1848,9 +1838,7 @@
       "successful_query_count": 0,
       "warnings": [
         "https://www.fierce-network.com/rss/xml: HTTPError: HTTP Error 403: Forbidden",
-        "https://news.google.com/rss/search?q=%E8%93%9D%E7%AE%AD%E9%B8%BF%E6%93%8E+%28site%3Aspacechina.com+OR+site%3Acnsa.gov.cn+OR+site%3Acmse.gov.cn%29&hl=zh-CN&gl=CN&ceid=CN%3Azh-Hans: HTTPError: HTTP Error 429: Too Many Requests",
-        "https://www.esa.int/rssfeed/Our_Activities/Space_News: HTTPError: HTTP Error 404: Not Found",
-        "https://www.spaceintelreport.com/feed/: HTTPError: HTTP Error 504: Gateway Timeout"
+        "https://www.esa.int/rssfeed/Our_Activities/Space_News: HTTPError: HTTP Error 404: Not Found"
       ]
     },
     {
@@ -1860,7 +1848,7 @@
       "error_message": null,
       "error_type": null,
       "final_status": "no_results",
-      "finished_at": "2026-12-01T08:00:10.296400Z",
+      "finished_at": "2026-12-02T09:35:26.616860Z",
       "item_count": 0,
       "max_gdelt_queries": null,
       "merge_policy": "A5_stale_latest_merge",
@@ -1876,7 +1864,7 @@
         ],
         "query_count": 1,
         "rate_limit_seconds": 6.2,
-        "scheduled_slot": "open-sources-2026-12-01T07",
+        "scheduled_slot": "open-sources-2026-12-02T09",
         "stale_fallback_available": false,
         "successful_query_count": 1,
         "warning_count": 0
@@ -1897,7 +1885,7 @@
       "retry_count": 0,
       "scheduled_company_id": null,
       "scheduled_provider_id": "rss_provider,spaceflight_news_provider",
-      "scheduled_slot": "open-sources-2026-12-01T07",
+      "scheduled_slot": "open-sources-2026-12-02T09",
       "should_fallback": true,
       "source_id": "spaceflight_news_provider",
       "source_type": "search_api",
@@ -1907,7 +1895,7 @@
       "warnings": []
     },
     {
-      "article_count": 81,
+      "article_count": 84,
       "company_id": "galaxyspace",
       "company_name": "银河航天",
       "error_message": null,
@@ -1952,12 +1940,12 @@
         "https://www.space.com/feeds.xml"
       ],
       "final_status": "success",
-      "finished_at": "2026-12-01T08:00:17.256545Z",
-      "item_count": 81,
+      "finished_at": "2026-12-02T09:35:32.747903Z",
+      "item_count": 84,
       "max_gdelt_queries": null,
       "merge_policy": "A5_stale_latest_merge",
       "metadata": {
-        "cache_hit_count": 12,
+        "cache_hit_count": 13,
         "cache_status": "not_implemented",
         "company_id": null,
         "feed_count": 36,
@@ -2005,10 +1993,10 @@
         "partial_run": true,
         "per_feed_limit": 8,
         "provider_id": "rss_provider,spaceflight_news_provider",
-        "scheduled_slot": "open-sources-2026-12-01T07",
-        "source_count": 40,
+        "scheduled_slot": "open-sources-2026-12-02T09",
+        "source_count": 38,
         "stale_fallback_available": false,
-        "warning_count": 3
+        "warning_count": 2
       },
       "partial_run": true,
       "provider_id": "rss_provider",
@@ -2023,7 +2011,7 @@
       "retry_count": 0,
       "scheduled_company_id": null,
       "scheduled_provider_id": "rss_provider,spaceflight_news_provider",
-      "scheduled_slot": "open-sources-2026-12-01T07",
+      "scheduled_slot": "open-sources-2026-12-02T09",
       "should_fallback": false,
       "source_id": "rss_provider",
       "source_type": "rss",
@@ -2032,8 +2020,7 @@
       "successful_query_count": 0,
       "warnings": [
         "https://www.fierce-network.com/rss/xml: HTTPError: HTTP Error 403: Forbidden",
-        "https://www.esa.int/rssfeed/Our_Activities/Space_News: HTTPError: HTTP Error 404: Not Found",
-        "https://www.spaceintelreport.com/feed/: HTTPError: HTTP Error 504: Gateway Timeout"
+        "https://www.esa.int/rssfeed/Our_Activities/Space_News: HTTPError: HTTP Error 404: Not Found"
       ]
     },
     {
@@ -2043,7 +2030,7 @@
       "error_message": null,
       "error_type": null,
       "final_status": "no_results",
-      "finished_at": "2026-12-01T08:00:17.675148Z",
+      "finished_at": "2026-12-02T09:35:33.439040Z",
       "item_count": 0,
       "max_gdelt_queries": null,
       "merge_policy": "A5_stale_latest_merge",
@@ -2059,7 +2046,7 @@
         ],
         "query_count": 1,
         "rate_limit_seconds": 6.2,
-        "scheduled_slot": "open-sources-2026-12-01T07",
+        "scheduled_slot": "open-sources-2026-12-02T09",
         "stale_fallback_available": false,
         "successful_query_count": 1,
         "warning_count": 0
@@ -2080,7 +2067,7 @@
       "retry_count": 0,
       "scheduled_company_id": null,
       "scheduled_provider_id": "rss_provider,spaceflight_news_provider",
-      "scheduled_slot": "open-sources-2026-12-01T07",
+      "scheduled_slot": "open-sources-2026-12-02T09",
       "should_fallback": true,
       "source_id": "spaceflight_news_provider",
       "source_type": "search_api",
@@ -2130,12 +2117,12 @@
         "https://www.space.com/feeds.xml"
       ],
       "final_status": "success",
-      "finished_at": "2026-12-01T08:00:40.521476Z",
+      "finished_at": "2026-12-02T09:35:38.144802Z",
       "item_count": 54,
       "max_gdelt_queries": null,
       "merge_policy": "A5_stale_latest_merge",
       "metadata": {
-        "cache_hit_count": 12,
+        "cache_hit_count": 13,
         "cache_status": "not_implemented",
         "company_id": null,
         "feed_count": 31,
@@ -2174,12 +2161,12 @@
         ],
         "max_gdelt_queries": null,
         "merge_policy": "A5_stale_latest_merge",
-        "network_feed_count": 17,
+        "network_feed_count": 16,
         "partial_run": true,
         "per_feed_limit": 8,
         "provider_id": "rss_provider,spaceflight_news_provider",
-        "scheduled_slot": "open-sources-2026-12-01T07",
-        "source_count": 32,
+        "scheduled_slot": "open-sources-2026-12-02T09",
+        "source_count": 29,
         "stale_fallback_available": false,
         "warning_count": 2
       },
@@ -2196,7 +2183,7 @@
       "retry_count": 0,
       "scheduled_company_id": null,
       "scheduled_provider_id": "rss_provider,spaceflight_news_provider",
-      "scheduled_slot": "open-sources-2026-12-01T07",
+      "scheduled_slot": "open-sources-2026-12-02T09",
       "should_fallback": false,
       "source_id": "rss_provider",
       "source_type": "rss",
@@ -2215,7 +2202,7 @@
       "error_message": null,
       "error_type": null,
       "final_status": "no_results",
-      "finished_at": "2026-12-01T08:00:40.829044Z",
+      "finished_at": "2026-12-02T09:35:39.194372Z",
       "item_count": 0,
       "max_gdelt_queries": null,
       "merge_policy": "A5_stale_latest_merge",
@@ -2231,7 +2218,7 @@
         ],
         "query_count": 1,
         "rate_limit_seconds": 6.2,
-        "scheduled_slot": "open-sources-2026-12-01T07",
+        "scheduled_slot": "open-sources-2026-12-02T09",
         "stale_fallback_available": false,
         "successful_query_count": 1,
         "warning_count": 0
@@ -2252,7 +2239,7 @@
       "retry_count": 0,
       "scheduled_company_id": null,
       "scheduled_provider_id": "rss_provider,spaceflight_news_provider",
-      "scheduled_slot": "open-sources-2026-12-01T07",
+      "scheduled_slot": "open-sources-2026-12-02T09",
       "should_fallback": true,
       "source_id": "spaceflight_news_provider",
       "source_type": "search_api",
@@ -2262,7 +2249,7 @@
       "warnings": []
     }
   ],
-  "generated_at": "2026-12-01T08:00:41.592662Z",
-  "run_id": "3d328f87-2bb6-42a5-985e-58393edc1ac5",
+  "generated_at": "2026-12-02T09:35:39.931267Z",
+  "run_id": "bd9072fe-7abe-4e26-afa8-3c0478f2d62b",
   "schema_version": "satellite_news.v1"
 }
