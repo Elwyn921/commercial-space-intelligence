@@ -1,220 +1,224 @@
 {
-  "as_of_date": "2026-12-02",
+  "as_of_date": "2026-12-03",
   "companies": [
     {
       "company_id": "cas_space",
       "company_name": "中科宇航",
       "event_types": {
-        "launch": 25
+        "launch": 10,
+        "other": 1
       },
-      "item_count": 25,
-      "latest_title": "力箭一号运载火箭首次海上发射成功 商业火箭海基发射密集落地 - 证券之星"
+      "item_count": 11,
+      "latest_title": "12:22 全球民商火箭位次出炉：SpaceX第一、中科宇航第二 国内头部梯队成型 - 财联社"
     },
     {
       "company_id": "spacex",
       "company_name": "SpaceX",
       "event_types": {
         "launch": 4,
-        "other": 5,
-        "product": 1,
-        "regulation": 1
+        "market": 1,
+        "order": 1,
+        "other": 2,
+        "product": 1
       },
-      "item_count": 11,
-      "latest_title": "SpaceX Denies Starlink Use by Iran as Dispute Escalates Over Terminals and Military Plans"
+      "item_count": 9,
+      "latest_title": "Is SpaceX's Starlink at Risk From China's New Space Weapon?"
     },
     {
-      "company_id": "landspace",
-      "company_name": "蓝箭航天",
+      "company_id": "blue_origin",
+      "company_name": "Blue Origin",
       "event_types": {
-        "launch": 1,
         "other": 1
       },
-      "item_count": 2,
-      "latest_title": "我国首次实现火箭陆地回收 - 蓝箭航天"
+      "item_count": 1,
+      "latest_title": "This German rocket company is building the SpaceX version of New Glenn - Space Explored"
     },
     {
-      "company_id": "blue_origin",
-      "company_name": "Blue Origin",
+      "company_id": "china_satnet",
+      "company_name": "中国星网",
       "event_types": {
-        "launch": 1
+        "other": 1
       },
       "item_count": 1,
-      "latest_title": "EnduroSat signs Multi-Launch agreement with Blue Origin for dedicated New Glenn Missions for its customers - Cyprus Shipping News"
+      "latest_title": "China’s LEO Satellite Constellations: Guowang, Qianfan and the Role of CASC - Envanter Medya"
+    },
+    {
+      "company_id": "landspace",
+      "company_name": "蓝箭航天",
+      "event_types": {
+        "other": 1
+      },
+      "item_count": 1,
+      "latest_title": "2025年亏损17亿，预计2029年盈利！蓝箭航天冲刺“商业航天第一股” - 文轩新闻"
     }
   ],
-  "company_count": 4,
+  "company_count": 5,
   "document_type": "previous_day_daily_report",
   "event_type_counts": {
-    "launch": 31,
+    "launch": 14,
+    "market": 1,
+    "order": 1,
     "other": 6,
-    "product": 1,
-    "regulation": 1
+    "product": 1
   },
-  "generated_at": "2026-12-02T22:44:01.584327Z",
-  "period_end": "2026-12-01",
-  "period_start": "2026-12-01",
-  "report_date": "2026-12-01",
+  "generated_at": "2026-12-04T02:00:15.769641Z",
+  "period_end": "2026-12-02",
+  "period_start": "2026-12-02",
+  "report_date": "2026-12-02",
   "schema_version": "daily_document.v1",
-  "source_count": 25,
+  "source_count": 18,
   "source_counts": {
-    "21财经": 1,
-    "Cyprus Shipping News": 1,
-    "Fierce Network": 1,
-    "Jiemian.com": 3,
-    "NASASpaceflight": 1,
-    "Starlust.org": 1,
-    "ThePaper.cn": 1,
-    "bing.com": 6,
-    "satnews.com": 1,
-    "space.com": 3,
-    "上观新闻": 1,
-    "中国新闻网": 1,
-    "中国科技网": 1,
-    "京报网": 1,
-    "人民网财经": 1,
-    "国际金融报": 1,
-    "央视网": 1,
-    "投资界": 1,
-    "新京报": 3,
+    "BigGo Finance": 1,
+    "Demokratis.co.id": 1,
+    "Envanter Medya": 1,
+    "KeepTrack": 1,
+    "MLQ.ai": 1,
+    "Sohu": 1,
+    "Space Explored": 1,
+    "bing.com": 4,
+    "http://www.jingjiribao.cn/": 1,
+    "satellitetoday.com": 1,
+    "space.com": 1,
+    "spaceq.ca": 1,
+    "中山网": 1,
+    "广东省科学技术厅": 1,
+    "文轩新闻": 1,
+    "新华网": 2,
     "新浪财经": 1,
-    "第一财经": 1,
-    "蓝箭航天": 2,
-    "观察者网": 1,
-    "证券之星": 1,
-    "财联社": 3
+    "财联社": 2
   },
-  "summary": "2026-12-01 共归档 39 条新闻，覆盖 4 家公司、25 个信息来源。 新闻量较多的公司包括 中科宇航、SpaceX、蓝箭航天、Blue Origin。",
+  "summary": "2026-12-02 共归档 23 条新闻，覆盖 5 家公司、18 个信息来源。 新闻量较多的公司包括 中科宇航、SpaceX、Blue Origin、中国星网。",
   "top_items": [
     {
-      "company_id": "cas_space",
-      "company_name": "中科宇航",
-      "event_type": "launch",
-      "item_id": "14b2daa6c261d9e4",
-      "published_at": "2026-12-01T03:10:35Z",
-      "source_name": "证券之星",
-      "title": "力箭一号运载火箭首次海上发射成功 商业火箭海基发射密集落地 - 证券之星",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBpeDVkNUxWUVh2X21NOHFnUndIUmM2MG13MlgtTTlBOGx4MmFrREppUS1FRmtQMnVtck9aVzEyZW53ZE9SeV9sZUliX3B6UGZmMHBfVzgteXdRNkgwTUU3emtn?oc=5"
-    },
-    {
       "company_id": "spacex",
       "company_name": "SpaceX",
-      "event_type": "other",
-      "item_id": "d8ea3931048e28c2",
-      "published_at": "2026-12-01T15:23:43Z",
-      "source_name": "satnews.com",
-      "title": "SpaceX Denies Starlink Use by Iran as Dispute Escalates Over Terminals and Military Plans",
-      "url": "https://satnews.com/2026/12/01/spacex-denies-starlink-use-by-iran-as-dispute-escalates-over-terminals-and-military-plans"
-    },
-    {
-      "company_id": "cas_space",
-      "company_name": "中科宇航",
-      "event_type": "launch",
-      "item_id": "bab2752a7b932c80",
-      "published_at": "2026-12-01T13:39:00Z",
-      "source_name": "上观新闻",
-      "title": "一箭三星！力箭一号完成首次海上发射，沿海多地竞速商业航天“海上航班” - 上观新闻",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAxV0R3ZGRPeVNFbnJ4bUMzdzctbnlLZ01WclNENnFLWUlnbTctMHdEUGxGUFJWd0VJdXZMdlpWSFdHMmRLcFM1d3dPTW9idzQ5SDVmTzAtN3I1QmVkSEE?oc=5"
-    },
-    {
-      "company_id": "spacex",
-      "company_name": "SpaceX",
-      "event_type": "other",
-      "item_id": "ba33261ba552720d",
-      "published_at": "2026-12-01T13:02:30Z",
+      "event_type": "market",
+      "item_id": "90946de1db162ada",
+      "published_at": "2026-12-01T23:12:00Z",
       "source_name": "bing.com",
-      "title": "SpaceX Starlink satellites deployed in stunning view from space",
-      "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b0fe61847ea4b3ebd3f4a9f77a64236&url=https%3A%2F%2Fwww.msn.com%2Fen-us%2Fscience%2Fgeneral%2Fspacex-starlink-satellites-deployed-in-stunning-view-from-space%2Fvi-AA2iEsU9&c=7601795655276769346&mkt=en-us"
+      "title": "Is SpaceX's Starlink at Risk From China's New Space Weapon?",
+      "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b0fe61856534ca883f3fd65490d049f&url=https%3A%2F%2Ffinance.yahoo.com%2Ftechnology%2Farticles%2Fspacexs-starlink-risk-chinas-space-071209123.html&c=6923990543233153694&mkt=en-us"
+    },
+    {
+      "company_id": "cas_space",
+      "company_name": "中科宇航",
+      "event_type": "other",
+      "item_id": "b55f21b35e30f43d",
+      "published_at": "2026-12-02T14:06:57Z",
+      "source_name": "财联社",
+      "title": "12:22 全球民商火箭位次出炉：SpaceX第一、中科宇航第二 国内头部梯队成型 - 财联社",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE82X296NVBiZFluLV9TVEJaOC1HUHNOOHBDeVF2RVRTREM1ZUJUNEs0b0FnQUZHSDEyNnJkbFBTQ0VuTmRNSnVOb3FfWUlWa3J2UHRqZ0RGYlptS0xiRjdqYnhWemhFUzczN2JRYWd3OVprQQ?oc=5"
     },
     {
       "company_id": "spacex",
       "company_name": "SpaceX",
       "event_type": "launch",
-      "item_id": "e5b648151e874184",
-      "published_at": "2026-12-01T13:00:00Z",
-      "source_name": "space.com",
-      "title": "A vision of the future: SpaceX goes a full month without a Falcon 9 Starlink launch",
-      "url": "https://www.space.com/space-exploration/launches-spacecraft/a-vision-of-the-future-spacex-goes-a-full-month-without-a-falcon-9-starlink-launch"
-    },
-    {
-      "company_id": "spacex",
-      "company_name": "SpaceX",
-      "event_type": "launch",
-      "item_id": "872ba968237cdca9",
-      "published_at": "2026-12-01T10:52:00Z",
-      "source_name": "bing.com",
-      "title": "SpaceX pauses Falcon 9 Starlink launches, hints at strategy shift",
-      "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b0fe61847ea4b3ebd3f4a9f77a64236&url=https%3A%2F%2Fwww.newsbytesapp.com%2Fnews%2Fscience%2Fspacex-pauses-falcon-9-starlink-launches-hints-at-strategy-shift%2Ftldr&c=241595153735170423&mkt=en-us"
-    },
-    {
-      "company_id": "cas_space",
-      "company_name": "中科宇航",
-      "event_type": "launch",
-      "item_id": "966ee12e5ded904b",
-      "published_at": "2026-12-01T10:04:41Z",
-      "source_name": "新浪财经",
-      "title": "力箭一号运载火箭首次海上发射任务圆满成功 - 新浪财经",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBuY1d1ZmtlbWJDaXBROFVwdnUtRk5JOEVJdDhoYWV2SkEwdGRKN094M2xjbjFINFFjaE9VcFREY3NteUhzY2paRjVhWk1rTVV5NExaQjRjajB0emlEckZac1N6V0VhN3cwanV4LVN0VGJaOFJrV1hqd2ZfSm4zcm8?oc=5"
-    },
-    {
-      "company_id": "spacex",
-      "company_name": "SpaceX",
-      "event_type": "launch",
-      "item_id": "ca326a761f8de59f",
-      "published_at": "2026-12-01T07:51:38Z",
-      "source_name": "Starlust.org",
-      "title": "SpaceX Falcon 9 to launch Earth observation mission for Canadian company on December 4: All you need to know - Starlust.org",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSGpWRlBpUExXT19lLXJLRG1vT0xYNDdtZ3pkODNURzhkRXI4ckN0dU9jcEx6TTE2bUlMTHlOd0pwZ01ab1h0WnlZd3VNMFppZ281ajlUNlFYSVdZRG15TjBqR0RNelBmdkJBelZZR0Fuc2RiRWFIOXM2aHk2dkp0ajBrRHpBNFJuLWNkUDNHWmoyWTNYY0gtYzJGbTNsMTR2UHQzakxvZkxFbWhh?oc=5"
-    },
-    {
-      "company_id": "cas_space",
-      "company_name": "中科宇航",
-      "event_type": "launch",
-      "item_id": "ea52d7de1b38d34a",
-      "published_at": "2026-12-01T06:38:51Z",
-      "source_name": "京报网",
-      "title": "视频丨力箭一号首次海上发射，多项技术创新应对复杂海洋环境 - 京报网",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1rcWhVM2tLZ3lEMnE1bUlBZGJGTU5pN0hOTXRuSG5DanFLQzhrX25wVGFQa05xVFIwM3BHWUQ4ZWJNc2U0T3hUdU55SnIxcENQdEZicW43NFcwZXNBdVE?oc=5"
-    },
-    {
-      "company_id": "cas_space",
-      "company_name": "中科宇航",
-      "event_type": "launch",
-      "item_id": "1ee879658d19bb2a",
-      "published_at": "2026-12-01T06:31:00Z",
-      "source_name": "投资界",
-      "title": "一箭3星，力箭一号运载火箭首次海上发射任务取得圆满成功 - 投资界",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBUcEN3TExyUmhKdXVsdk9sOXVuaWNLWlM2VHRLclFMMkRGM19hcDAxSFBYRHM3N0ktTzJWaW9xQ3ZJVnh5X016UEtfUlRkTEI3d0hfNERn?oc=5"
+      "item_id": "15928fbd2beaad56",
+      "published_at": "2026-12-02T12:04:00Z",
+      "source_name": "spaceq.ca",
+      "title": "Nvidia unveils Kyber Galaxy rack for SpaceX orbital data centres",
+      "url": "https://spaceq.ca/nvidia-spacex-kyber-galaxy-orbital-data-centres"
     },
     {
       "company_id": "blue_origin",
       "company_name": "Blue Origin",
+      "event_type": "other",
+      "item_id": "ed549ca2973df3ae",
+      "published_at": "2026-12-02T07:41:00Z",
+      "source_name": "Space Explored",
+      "title": "This German rocket company is building the SpaceX version of New Glenn - Space Explored",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQXy1nem9HYVF6QkRMaVFCU1ZtVmN2ZW05R2VQSWZlRWE1c3ZwNjg5VGlIV1VRUnZzWWZveWRnN1FEaDZral96XzZsemNvdVAtRjAwWFRtY0l3UDZrUTVIcGVKN3FwMHR2R0RReWhib2ZpSk9tb0hla1dfVUlXZmNpdGg5TzBscDdadS1OTTJ5OFA3UUNhLTcwcl94WGl4bEdhN01hbndsMm8zUnRy?oc=5"
+    },
+    {
+      "company_id": "cas_space",
+      "company_name": "中科宇航",
       "event_type": "launch",
-      "item_id": "b3cbe507e2dcd845",
-      "published_at": "2026-12-01T03:17:47Z",
-      "source_name": "Cyprus Shipping News",
-      "title": "EnduroSat signs Multi-Launch agreement with Blue Origin for dedicated New Glenn Missions for its customers - Cyprus Shipping News",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOQ2V1Nk1xLS1tNzV4QXVybEpwMzJYT3pPTllkckhwd1VzTGNLSWZXNG4tWjFSMXZZWXJFQkJrb3g5WjRiWmpiWHdXSVNMOEFuejdLQWkwVmdMeG1haWdFMnFxMU5NUTN5SHh4ZHROaXFXQXY1SllubXR3Z3NQX29rUnJBQ0g4QVNMM1VyRG03b3B0TlMxWmJKbnF0RWJiOEVpQld3OHctQUxzckoyM2ZDZC12WV9HUjZNcUFvZWFFeUhRZEMxaVd0aDV5R0dyc09JYVJFNmFSS3YtckwtT0JJUUhNSQ?oc=5"
+      "item_id": "dbc33900dcfd9b4a",
+      "published_at": "2026-12-02T06:22:44Z",
+      "source_name": "广东省科学技术厅",
+      "title": "力箭一号火箭完成首次海上发射 - 广东省科学技术厅",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5hbTZ0ekhVbmEwYmllbHdHZExLUkFULWhMUl85MnQ5MGFPUDdhQVl0WHNQUzIzTmFzNld1NlZYVVUzdGRWakRIUE93VXE1NDVNZzZzZlptZmJadUNZWHcxMmJfZmpSZG5hZ2FNMEVTNmg?oc=5"
+    },
+    {
+      "company_id": "china_satnet",
+      "company_name": "中国星网",
+      "event_type": "other",
+      "item_id": "fa0dfebd6d7661e4",
+      "published_at": "2026-12-02T06:07:00Z",
+      "source_name": "Envanter Medya",
+      "title": "China’s LEO Satellite Constellations: Guowang, Qianfan and the Role of CASC - Envanter Medya",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBGWE04bVFHd0h4WHN3Y1Y4YXFsd3lwMDUzQ0hNbHpESS1hTlhKcmswd1VQc1hYc1dvWm5EU29rY0psYk55N1lEVWZqckxVN3Rtelp0Vzc1N0xMTzYwR3Z6ekFSRlZQQmttTThycVZKdw?oc=5"
+    },
+    {
+      "company_id": "spacex",
+      "company_name": "SpaceX",
+      "event_type": "launch",
+      "item_id": "a4b5439ab59beebb",
+      "published_at": "2026-12-02T05:28:49Z",
+      "source_name": "Demokratis.co.id",
+      "title": "SpaceX Pauses Falcon 9 Starlink Launches as Starship Takes Over - Demokratis.co.id",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0wNzJESWwyT1E3NlhvMFhxeW1ZV1hxaUk5ekttZm93TEN0eTA4ejZNcWVDYUxaYUlQMVpUZENwWEFfOGdBRGVIeFhWVEFfZUN2a1hfaHdSYnR6SkJUbTdlS05qQWI5V244dUktdHVCMzVuZw?oc=5"
+    },
+    {
+      "company_id": "cas_space",
+      "company_name": "中科宇航",
+      "event_type": "launch",
+      "item_id": "f5db7f79bf375e06",
+      "published_at": "2026-12-02T04:10:03Z",
+      "source_name": "新浪财经",
+      "title": "力箭一号火箭完成首次海上发射，年内将再次发射 - 新浪财经",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPajBEd1czMVhRMzQzWTNnblRManlacTFFRmFUM3NFdDZHNmFSSGphSUZZaTUwc1NXRDlxNlBCV0RfU0VVeUhmMkFJOVgwWFU2RHZjVTFHeFFiUjNtcEdybjNfTHlRNHBQSjM2azlscUc0NVNmejFMZ0xrWXM0bFRucmZQVnBSLW16QzRZ?oc=5"
+    },
+    {
+      "company_id": "cas_space",
+      "company_name": "中科宇航",
+      "event_type": "launch",
+      "item_id": "89b4b26267ceabf5",
+      "published_at": "2026-12-02T03:44:12Z",
+      "source_name": "http://www.jingjiribao.cn/",
+      "title": "力箭一号遥十七运载火箭首次海上发射圆满成功 - http://www.jingjiribao.cn/",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5IT3gwWDE4TUd6NlhndGJmeTI1clYzZWRXUHo4WmxZNzFwWmFvSWpDTTVELW9rcEpReXQ3ZFFHVHEzcnNPNlhRZ2pQUHNUMDdnMkJhNnBCQzZlLUJYR0E3RFlSNA?oc=5"
+    },
+    {
+      "company_id": "cas_space",
+      "company_name": "中科宇航",
+      "event_type": "launch",
+      "item_id": "f764ae6d302470eb",
+      "published_at": "2026-12-02T02:32:20Z",
+      "source_name": "中山网",
+      "title": "一箭三星，力箭一号在广东附近海域实现首次海上发射 - 中山网",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9sYUxDUWw0VmtlRnFXaU55blBzUnlBejhtX1RFSm1GUlhCWmQwRVpVV1FlOHYyLV9fTDFpSWNLZnBzc0dWLVh0b0VLVWFPNWtreWdjZnBxSGV5TWtNSUEwendUTFMyY0dlR2VxV1hJNA?oc=5"
+    },
+    {
+      "company_id": "spacex",
+      "company_name": "SpaceX",
+      "event_type": "product",
+      "item_id": "1291123155dfe96a",
+      "published_at": "2026-12-01T22:06:57Z",
+      "source_name": "satellitetoday.com",
+      "title": "Nvidia Debuts Computing Platform for Space, Working With SpaceX",
+      "url": "https://www.satellitetoday.com/technology/2026/12/01/nvidia-debuts-computing-platform-for-space-working-with-spacex"
+    },
+    {
+      "company_id": "spacex",
+      "company_name": "SpaceX",
+      "event_type": "launch",
+      "item_id": "e9c5d1fb2241e908",
+      "published_at": "2026-12-01T21:00:00Z",
+      "source_name": "space.com",
+      "title": "The heart of Starmind: NVIDIA announces new computing platform for SpaceX AI satellites",
+      "url": "https://www.space.com/space-exploration/satellites/the-heart-of-starmind-nvidia-announces-new-computing-platform-for-spacex-ai-satellites"
     },
     {
       "company_id": "landspace",
       "company_name": "蓝箭航天",
       "event_type": "other",
-      "item_id": "0f53a2d3ef9cdd6a",
-      "published_at": "2026-12-01T09:32:28Z",
-      "source_name": "蓝箭航天",
-      "title": "我国首次实现火箭陆地回收 - 蓝箭航天",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE96cG93cUhZUHFYWkJfNEtVUkFiV1IxcVc5eG5PTFVLQTVUR19ydDExcHctWXZVcUwtSGpLeDNNQkVzM3J3cGVvLVB0ZmJyMlN1cHdiT3ZfcFdJUjk5ZlFtdkFB?oc=5"
-    },
-    {
-      "company_id": "landspace",
-      "company_name": "蓝箭航天",
-      "event_type": "launch",
-      "item_id": "a9ed4c1851b8a9a9",
-      "published_at": "2026-12-01T09:27:25Z",
-      "source_name": "蓝箭航天",
-      "title": "朱雀二号改进型遥六运载火箭发射成功 - 蓝箭航天",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9kbnV6X2d1dmRUazduTE1JeFFyN1NlOHA3RUcySDZod3ppeldJZ1ZEdnlobTZUMjlmZERKd3JIb3pTUFc2REF0al9rTXE2U0lKaU82NVVDZVZBU1ZIOW1wVk9n?oc=5"
+      "item_id": "dc2d1222b819e386",
+      "published_at": "2026-12-02T06:04:43Z",
+      "source_name": "文轩新闻",
+      "title": "2025年亏损17亿，预计2029年盈利！蓝箭航天冲刺“商业航天第一股” - 文轩新闻",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Cd3BLQS1ZV29KYzlsamduQ3RTYzh2TGhpcjJqbjFMTERzTENoTDc4VWhZT2RCc2xXdzhWb2NGU2hYYU90cm5nSURXQk1fZHpOaEMyVU4waWRnZ0tjUDBmRA?oc=5"
     }
   ],
-  "total_items": 39
+  "total_items": 23
 }
