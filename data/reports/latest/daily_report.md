@@ -1,14 +1,14 @@
 # 每日新闻情报日报 - 2026-12-05
 
-- Report ID: daily-2026-12-05-af4878dc
-- Source run: 5fe3d8a4-b25d-4be4-a00c-5b763572394b
+- Report ID: daily-2026-12-06-14ba41d2
+- Source run: 22b9378f-779f-45a2-9b41-3849fb39c39c
 - Generation status: skipped_no_secret
-- Companies covered: 4
-- Total items: 10
+- Companies covered: 1
+- Total items: 2
 
 ## Executive Summary
 
-2026-12-05 共收录 10 条新闻，覆盖 4 家公司。新闻量靠前的公司包括 SpaceX、Blue Origin、中科宇航。
+2026-12-06 共收录 2 条新闻，覆盖 1 家公司。新闻量靠前的公司包括 SpaceX。
 
 ## Industry Chain Sections
 
@@ -21,8 +21,6 @@ No LLM summary.
 
 No LLM summary.
 
-- [力箭一号正式打通海陆两条发射通路 广东商业航天政策链三年加密 - 财联社](https://news.google.com/rss/articles/CBMiSEFVX3lxTE9uR0FLa0xWMkpaOVRhYWdpVWcxdkNRcU4zQ3Y4V2NDdXFRX0JVSTlhaHg0OHRhT0FsVWVacHlpaThFajdlaDhCag?oc=5) 中科宇航
-- [我国首次实现火箭陆地回收 - 蓝箭航天](https://news.google.com/rss/articles/CBMiYkFVX3lxTE96cG93cUhZUHFYWkJfNEtVUkFiV1IxcVc5eG5PTFVLQTVUR19ydDExcHctWXZVcUwtSGpLeDNNQkVzM3J3cGVvLVB0ZmJyMlN1cHdiT3ZfcFdJUjk5ZlFtdkFB?oc=5) 蓝箭航天
 
 ### 卫星互联网服务
 
@@ -33,23 +31,13 @@ No LLM summary.
 
 No LLM summary.
 
-- [SpaceX Goes All of November Without a Falcon 9 Starlink Launch - Technology Org](https://news.google.com/rss/articles/CBMilgFBVV95cUxQaDFUVV8zOXF6bk1pbmN5MGRmX2pnNmRtbndmbi1DR1hxX1dyU24xUXgzRThzY3pxMHJoWUd4R2JoUjJiUnIzMWJnWk1tYVhBNkdHM2EwS1FYaFRvY2FPcFZRLVF6bUg2ZE9JNmNTWWkzWXk4V21KcVZfalo2WVYtS1VHU1dfa2ZYWUZGU0lJdnkwZ19xSHc?oc=5) SpaceX
-- [Blue Origin fires up first New Glenn GS2 on historic B-2 stand](https://www.nasaspaceflight.com/2026/12/blue-origin-new-glenn-gs2-historic-b-2-stand) Blue Origin
-- [New Glenn’s Second Stage Completes First Hotfire at Stennis - Blue Origin](https://news.google.com/rss/articles/CBMikwFBVV95cUxPSEFzaUlMd2dVd0VjZkJIWmxiWHNJVzJFdWN0UHZWczhkY1RBNzluSGpkWWNscmRsY2V0VERFeERhcy1OUEtPeklXWGJ1VERrLUZKY2xZQzB5V1RwQVNJN3JJMm5wUXA0WWZsM2NHc1ZHX1YtOWtMNTBfNExpSkp3TVI1TWZrM2d2UjJ2bGlCMEFxRHM?oc=5) Blue Origin
-- [SpaceX launches Canadian radar-imaging satellites from Cape Canaveral](https://spaceflightnow.com/2026/12/04/spacex-launches-canadian-radar-imaging-satellites-from-cape-canaveral) SpaceX
-- [New Glenn’s second stage fires up at Stennis, with more waiting in line - Digg](https://news.google.com/rss/articles/CBMiSEFVX3lxTFB2OEN4aHVhRVB4aE5OSHhURXYwTUk0MFJZLS10dnM0YkNONndBOTdqWWxYNWxOUVRKaEVEb244ekRpaWM2UU5HSw?oc=5) Blue Origin
-- [SpaceX Launches MDA Space’s Chorus SAR Mission](https://www.satellitetoday.com/launch/2026/12/04/spacex-launches-mda-spaces-chorus-sar-mission) SpaceX
+- [SpaceX’s Starlink Nearly Doubled Its Subscribers While Revenue per User Slid 17% - The Motley Fool](https://news.google.com/rss/articles/CBMirgFBVV95cUxOSkJhZ3ZOUnJyVWJ3amhRc2tjUkxYNlgzVWFTYVptalBMYXlyajJfQXRlZGVOV3RHNnBmc3ZaYW5Ka3c1VElKOU1QeE42R1J6aUVhNzBZUXlxS1FianF3YXlzLXFLOW5PMVU5VEdTYmR3aHVLTkpneWRFa3lpNWF4OG5HQlNYUkJuVWZ5NTRqcE5hSmxDRG5MUWFCcGpSU3BDZGtmTXZoZEMtTm5YU2c?oc=5) SpaceX
+- [Live coverage: SpaceX to launch intelligence-gathering satellites for the NRO](https://spaceflightnow.com/2026/12/05/live-coverage-spacex-to-launch-intelligence-gathering-satellites-for-the-nro) SpaceX
 
 ## Top News
 
-- [力箭一号正式打通海陆两条发射通路 广东商业航天政策链三年加密 - 财联社](https://news.google.com/rss/articles/CBMiSEFVX3lxTE9uR0FLa0xWMkpaOVRhYWdpVWcxdkNRcU4zQ3Y4V2NDdXFRX0JVSTlhaHg0OHRhT0FsVWVacHlpaThFajdlaDhCag?oc=5) 中科宇航
-- [SpaceX Goes All of November Without a Falcon 9 Starlink Launch - Technology Org](https://news.google.com/rss/articles/CBMilgFBVV95cUxQaDFUVV8zOXF6bk1pbmN5MGRmX2pnNmRtbndmbi1DR1hxX1dyU24xUXgzRThzY3pxMHJoWUd4R2JoUjJiUnIzMWJnWk1tYVhBNkdHM2EwS1FYaFRvY2FPcFZRLVF6bUg2ZE9JNmNTWWkzWXk4V21KcVZfalo2WVYtS1VHU1dfa2ZYWUZGU0lJdnkwZ19xSHc?oc=5) SpaceX
-- [Blue Origin fires up first New Glenn GS2 on historic B-2 stand](https://www.nasaspaceflight.com/2026/12/blue-origin-new-glenn-gs2-historic-b-2-stand) Blue Origin
-- [我国首次实现火箭陆地回收 - 蓝箭航天](https://news.google.com/rss/articles/CBMiYkFVX3lxTE96cG93cUhZUHFYWkJfNEtVUkFiV1IxcVc5eG5PTFVLQTVUR19ydDExcHctWXZVcUwtSGpLeDNNQkVzM3J3cGVvLVB0ZmJyMlN1cHdiT3ZfcFdJUjk5ZlFtdkFB?oc=5) 蓝箭航天
-- [New Glenn’s Second Stage Completes First Hotfire at Stennis - Blue Origin](https://news.google.com/rss/articles/CBMikwFBVV95cUxPSEFzaUlMd2dVd0VjZkJIWmxiWHNJVzJFdWN0UHZWczhkY1RBNzluSGpkWWNscmRsY2V0VERFeERhcy1OUEtPeklXWGJ1VERrLUZKY2xZQzB5V1RwQVNJN3JJMm5wUXA0WWZsM2NHc1ZHX1YtOWtMNTBfNExpSkp3TVI1TWZrM2d2UjJ2bGlCMEFxRHM?oc=5) Blue Origin
-- [SpaceX launches Canadian radar-imaging satellites from Cape Canaveral](https://spaceflightnow.com/2026/12/04/spacex-launches-canadian-radar-imaging-satellites-from-cape-canaveral) SpaceX
-- [New Glenn’s second stage fires up at Stennis, with more waiting in line - Digg](https://news.google.com/rss/articles/CBMiSEFVX3lxTFB2OEN4aHVhRVB4aE5OSHhURXYwTUk0MFJZLS10dnM0YkNONndBOTdqWWxYNWxOUVRKaEVEb244ekRpaWM2UU5HSw?oc=5) Blue Origin
-- [SpaceX Launches MDA Space’s Chorus SAR Mission](https://www.satellitetoday.com/launch/2026/12/04/spacex-launches-mda-spaces-chorus-sar-mission) SpaceX
+- [SpaceX’s Starlink Nearly Doubled Its Subscribers While Revenue per User Slid 17% - The Motley Fool](https://news.google.com/rss/articles/CBMirgFBVV95cUxOSkJhZ3ZOUnJyVWJ3amhRc2tjUkxYNlgzVWFTYVptalBMYXlyajJfQXRlZGVOV3RHNnBmc3ZaYW5Ka3c1VElKOU1QeE42R1J6aUVhNzBZUXlxS1FianF3YXlzLXFLOW5PMVU5VEdTYmR3aHVLTkpneWRFa3lpNWF4OG5HQlNYUkJuVWZ5NTRqcE5hSmxDRG5MUWFCcGpSU3BDZGtmTXZoZEMtTm5YU2c?oc=5) SpaceX
+- [Live coverage: SpaceX to launch intelligence-gathering satellites for the NRO](https://spaceflightnow.com/2026/12/05/live-coverage-spacex-to-launch-intelligence-gathering-satellites-for-the-nro) SpaceX
 
 ## Risks And Watchpoints
 
