@@ -1,46 +1,34 @@
 {
-  "as_of_date": "2026-12-03",
+  "as_of_date": "2026-12-05",
   "companies": [
-    {
-      "company_id": "cas_space",
-      "company_name": "中科宇航",
-      "event_types": {
-        "launch": 10,
-        "other": 1
-      },
-      "item_count": 11,
-      "latest_title": "12:22 全球民商火箭位次出炉：SpaceX第一、中科宇航第二 国内头部梯队成型 - 财联社"
-    },
     {
       "company_id": "spacex",
       "company_name": "SpaceX",
       "event_types": {
-        "launch": 4,
-        "market": 1,
-        "order": 1,
-        "other": 2,
-        "product": 1
+        "launch": 11,
+        "other": 3,
+        "product": 3
       },
-      "item_count": 9,
-      "latest_title": "Is SpaceX's Starlink at Risk From China's New Space Weapon?"
+      "item_count": 17,
+      "latest_title": "SpaceX Falcon 9 rocket to launch Canadian radar-imaging satellites from Cape Canaveral"
     },
     {
       "company_id": "blue_origin",
       "company_name": "Blue Origin",
       "event_types": {
-        "other": 1
+        "launch": 11
       },
-      "item_count": 1,
-      "latest_title": "This German rocket company is building the SpaceX version of New Glenn - Space Explored"
+      "item_count": 11,
+      "latest_title": "Amazon Books 120 Blue Origin Launches to Deploy 5,000+ Next-Generation Leo Satellites"
     },
     {
-      "company_id": "china_satnet",
-      "company_name": "中国星网",
+      "company_id": "yuanxin_satellite",
+      "company_name": "垣信卫星",
       "event_types": {
-        "other": 1
+        "other": 2
       },
-      "item_count": 1,
-      "latest_title": "China’s LEO Satellite Constellations: Guowang, Qianfan and the Role of CASC - Envanter Medya"
+      "item_count": 2,
+      "latest_title": "松江锚定转型发展目标从城市肌理、产业体系、体制机制三个层面同步重构一条铁路南移千帆星座上天 - 上海市政府"
     },
     {
       "company_id": "landspace",
@@ -49,176 +37,169 @@
         "other": 1
       },
       "item_count": 1,
-      "latest_title": "2025年亏损17亿，预计2029年盈利！蓝箭航天冲刺“商业航天第一股” - 文轩新闻"
+      "latest_title": "我国首次实现火箭陆地回收 - 蓝箭航天"
     }
   ],
-  "company_count": 5,
+  "company_count": 4,
   "document_type": "previous_day_daily_report",
   "event_type_counts": {
-    "launch": 14,
-    "market": 1,
-    "order": 1,
+    "launch": 22,
     "other": 6,
-    "product": 1
+    "product": 3
   },
-  "generated_at": "2026-12-04T02:00:15.769641Z",
-  "period_end": "2026-12-02",
-  "period_start": "2026-12-02",
-  "report_date": "2026-12-02",
+  "generated_at": "2026-12-05T09:02:47.040833Z",
+  "period_end": "2026-12-04",
+  "period_start": "2026-12-04",
+  "report_date": "2026-12-04",
   "schema_version": "daily_document.v1",
-  "source_count": 18,
+  "source_count": 13,
   "source_counts": {
-    "BigGo Finance": 1,
-    "Demokratis.co.id": 1,
-    "Envanter Medya": 1,
-    "KeepTrack": 1,
-    "MLQ.ai": 1,
-    "Sohu": 1,
-    "Space Explored": 1,
-    "bing.com": 4,
-    "http://www.jingjiribao.cn/": 1,
-    "satellitetoday.com": 1,
+    "CNBC": 1,
+    "Indian Television Dot Com": 1,
+    "Smithsonian Magazine": 1,
+    "Space": 2,
+    "Spaceflight Now": 1,
+    "bing.com": 16,
+    "satellitetoday.com": 3,
+    "satnews.com": 1,
     "space.com": 1,
-    "spaceq.ca": 1,
-    "中山网": 1,
-    "广东省科学技术厅": 1,
-    "文轩新闻": 1,
-    "新华网": 2,
-    "新浪财经": 1,
-    "财联社": 2
+    "spacewatch.global": 1,
+    "上海市政府": 1,
+    "人民网-上海频道": 1,
+    "蓝箭航天": 1
   },
-  "summary": "2026-12-02 共归档 23 条新闻，覆盖 5 家公司、18 个信息来源。 新闻量较多的公司包括 中科宇航、SpaceX、Blue Origin、中国星网。",
+  "summary": "2026-12-04 共归档 31 条新闻，覆盖 4 家公司、13 个信息来源。 新闻量较多的公司包括 SpaceX、Blue Origin、垣信卫星、蓝箭航天。",
   "top_items": [
     {
       "company_id": "spacex",
       "company_name": "SpaceX",
-      "event_type": "market",
-      "item_id": "90946de1db162ada",
-      "published_at": "2026-12-01T23:12:00Z",
-      "source_name": "bing.com",
-      "title": "Is SpaceX's Starlink at Risk From China's New Space Weapon?",
-      "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b0fe61856534ca883f3fd65490d049f&url=https%3A%2F%2Ffinance.yahoo.com%2Ftechnology%2Farticles%2Fspacexs-starlink-risk-chinas-space-071209123.html&c=6923990543233153694&mkt=en-us"
-    },
-    {
-      "company_id": "cas_space",
-      "company_name": "中科宇航",
-      "event_type": "other",
-      "item_id": "b55f21b35e30f43d",
-      "published_at": "2026-12-02T14:06:57Z",
-      "source_name": "财联社",
-      "title": "12:22 全球民商火箭位次出炉：SpaceX第一、中科宇航第二 国内头部梯队成型 - 财联社",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE82X296NVBiZFluLV9TVEJaOC1HUHNOOHBDeVF2RVRTREM1ZUJUNEs0b0FnQUZHSDEyNnJkbFBTQ0VuTmRNSnVOb3FfWUlWa3J2UHRqZ0RGYlptS0xiRjdqYnhWemhFUzczN2JRYWd3OVprQQ?oc=5"
+      "event_type": "launch",
+      "item_id": "895698dcff1043ed",
+      "published_at": "2026-12-04T01:38:38Z",
+      "source_name": "Spaceflight Now",
+      "title": "SpaceX Falcon 9 rocket to launch Canadian radar-imaging satellites from Cape Canaveral",
+      "url": "https://spaceflightnow.com/2026/12/04/spacex-falcon-9-rocket-to-launch-canadian-radar-imaging-satellites-from-cape-canaveral"
     },
     {
       "company_id": "spacex",
       "company_name": "SpaceX",
       "event_type": "launch",
-      "item_id": "15928fbd2beaad56",
-      "published_at": "2026-12-02T12:04:00Z",
-      "source_name": "spaceq.ca",
-      "title": "Nvidia unveils Kyber Galaxy rack for SpaceX orbital data centres",
-      "url": "https://spaceq.ca/nvidia-spacex-kyber-galaxy-orbital-data-centres"
-    },
-    {
-      "company_id": "blue_origin",
-      "company_name": "Blue Origin",
-      "event_type": "other",
-      "item_id": "ed549ca2973df3ae",
-      "published_at": "2026-12-02T07:41:00Z",
-      "source_name": "Space Explored",
-      "title": "This German rocket company is building the SpaceX version of New Glenn - Space Explored",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQXy1nem9HYVF6QkRMaVFCU1ZtVmN2ZW05R2VQSWZlRWE1c3ZwNjg5VGlIV1VRUnZzWWZveWRnN1FEaDZral96XzZsemNvdVAtRjAwWFRtY0l3UDZrUTVIcGVKN3FwMHR2R0RReWhib2ZpSk9tb0hla1dfVUlXZmNpdGg5TzBscDdadS1OTTJ5OFA3UUNhLTcwcl94WGl4bEdhN01hbndsMm8zUnRy?oc=5"
-    },
-    {
-      "company_id": "cas_space",
-      "company_name": "中科宇航",
-      "event_type": "launch",
-      "item_id": "dbc33900dcfd9b4a",
-      "published_at": "2026-12-02T06:22:44Z",
-      "source_name": "广东省科学技术厅",
-      "title": "力箭一号火箭完成首次海上发射 - 广东省科学技术厅",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5hbTZ0ekhVbmEwYmllbHdHZExLUkFULWhMUl85MnQ5MGFPUDdhQVl0WHNQUzIzTmFzNld1NlZYVVUzdGRWakRIUE93VXE1NDVNZzZzZlptZmJadUNZWHcxMmJfZmpSZG5hZ2FNMEVTNmg?oc=5"
-    },
-    {
-      "company_id": "china_satnet",
-      "company_name": "中国星网",
-      "event_type": "other",
-      "item_id": "fa0dfebd6d7661e4",
-      "published_at": "2026-12-02T06:07:00Z",
-      "source_name": "Envanter Medya",
-      "title": "China’s LEO Satellite Constellations: Guowang, Qianfan and the Role of CASC - Envanter Medya",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBGWE04bVFHd0h4WHN3Y1Y4YXFsd3lwMDUzQ0hNbHpESS1hTlhKcmswd1VQc1hYc1dvWm5EU29rY0psYk55N1lEVWZqckxVN3Rtelp0Vzc1N0xMTzYwR3Z6ekFSRlZQQmttTThycVZKdw?oc=5"
+      "item_id": "e81637dcb2ad30ee",
+      "published_at": "2026-12-04T15:00:00Z",
+      "source_name": "Smithsonian Magazine",
+      "title": "Government Approves SpaceX's Plan to Launch One Million Satellites to Support Space-Based Data Centers—and Scientists Are Worried - Smithsonian Magazine",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPSG5ydXpKS2FhTlNMajlzLU9IY2g5Z3FZWktVQjdtSzZqeGZ5NGk4SVVqcmxmcGpNMWFld2Y3V0N5QjVCWVI2eVkybjhyY3RNbkJ4a2tpVElTbm1ldFpXSnNDTndxT0hjZS05c0NDOGJuZ09sU1Jkb3BlN2VQV1ZYZXR0dzFNRDdMSmhLeURaMXNKZ2xqb3Q1eWFKXy03dVZIekh1TmdZZjZ6RFEwdVotY1lwN0h6TklzUlhzaHZ3bFlaWFg0R19GdEZlb1pvZmM3dG1VR3ByTjI4cTNoZjRmamJCUDJJYi1MS25FZVFrS1k1VndiSHdzS20tWFd2akNvdWtfLTVoWmVqYkZqYUE?oc=5"
     },
     {
       "company_id": "spacex",
       "company_name": "SpaceX",
       "event_type": "launch",
-      "item_id": "a4b5439ab59beebb",
-      "published_at": "2026-12-02T05:28:49Z",
-      "source_name": "Demokratis.co.id",
-      "title": "SpaceX Pauses Falcon 9 Starlink Launches as Starship Takes Over - Demokratis.co.id",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0wNzJESWwyT1E3NlhvMFhxeW1ZV1hxaUk5ekttZm93TEN0eTA4ejZNcWVDYUxaYUlQMVpUZENwWEFfOGdBRGVIeFhWVEFfZUN2a1hfaHdSYnR6SkJUbTdlS05qQWI5V244dUktdHVCMzVuZw?oc=5"
-    },
-    {
-      "company_id": "cas_space",
-      "company_name": "中科宇航",
-      "event_type": "launch",
-      "item_id": "f5db7f79bf375e06",
-      "published_at": "2026-12-02T04:10:03Z",
-      "source_name": "新浪财经",
-      "title": "力箭一号火箭完成首次海上发射，年内将再次发射 - 新浪财经",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPajBEd1czMVhRMzQzWTNnblRManlacTFFRmFUM3NFdDZHNmFSSGphSUZZaTUwc1NXRDlxNlBCV0RfU0VVeUhmMkFJOVgwWFU2RHZjVTFHeFFiUjNtcEdybjNfTHlRNHBQSjM2azlscUc0NVNmejFMZ0xrWXM0bFRucmZQVnBSLW16QzRZ?oc=5"
-    },
-    {
-      "company_id": "cas_space",
-      "company_name": "中科宇航",
-      "event_type": "launch",
-      "item_id": "89b4b26267ceabf5",
-      "published_at": "2026-12-02T03:44:12Z",
-      "source_name": "http://www.jingjiribao.cn/",
-      "title": "力箭一号遥十七运载火箭首次海上发射圆满成功 - http://www.jingjiribao.cn/",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5IT3gwWDE4TUd6NlhndGJmeTI1clYzZWRXUHo4WmxZNzFwWmFvSWpDTTVELW9rcEpReXQ3ZFFHVHEzcnNPNlhRZ2pQUHNUMDdnMkJhNnBCQzZlLUJYR0E3RFlSNA?oc=5"
-    },
-    {
-      "company_id": "cas_space",
-      "company_name": "中科宇航",
-      "event_type": "launch",
-      "item_id": "f764ae6d302470eb",
-      "published_at": "2026-12-02T02:32:20Z",
-      "source_name": "中山网",
-      "title": "一箭三星，力箭一号在广东附近海域实现首次海上发射 - 中山网",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9sYUxDUWw0VmtlRnFXaU55blBzUnlBejhtX1RFSm1GUlhCWmQwRVpVV1FlOHYyLV9fTDFpSWNLZnBzc0dWLVh0b0VLVWFPNWtreWdjZnBxSGV5TWtNSUEwendUTFMyY0dlR2VxV1hJNA?oc=5"
+      "item_id": "379caae486b7d06a",
+      "published_at": "2026-12-04T13:41:46Z",
+      "source_name": "Space",
+      "title": "SpaceX launches 4 Earth-observing radar satellites, and 1 mystery spacecraft, to orbit from Florida (video) - Space",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOOUMtOHBsWlJZYjVZR3IzRVRRR2c3MjV6a1ZTSlRsNFI3bldBTk1kZTR2NEs5RXNUWGt1MWtqNzUyclR1dHBjY2NvTHlSTFl4V2lydGNiZFg4aHpHZVZHZXVTQTl4eDFfUVhhUm94cXBiUkNJT0ExNC1YNVVjd3FabEtoek5UbjRtUTh0NUFMNXRIZ1lvUXpGZ21ZUlJSdG1PeXpvN21YZkQtZ3A0QkhjZlVld0NLOTBpbWNXbVBiS1BJNnQyTlRaYk1ZTGVrdGxzN0FCT2F5OHZZMVdLQ1JNbEM5Z3dybUxVeW9vMUc2T1Y5dzlOTGc?oc=5"
     },
     {
       "company_id": "spacex",
       "company_name": "SpaceX",
       "event_type": "product",
-      "item_id": "1291123155dfe96a",
-      "published_at": "2026-12-01T22:06:57Z",
-      "source_name": "satellitetoday.com",
-      "title": "Nvidia Debuts Computing Platform for Space, Working With SpaceX",
-      "url": "https://www.satellitetoday.com/technology/2026/12/01/nvidia-debuts-computing-platform-for-space-working-with-spacex"
+      "item_id": "40064d99c85bf16e",
+      "published_at": "2026-12-04T11:51:00Z",
+      "source_name": "bing.com",
+      "title": "SpaceX Taps Vietnam As Global Manufacturing Hub for Starlink Equipment",
+      "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b131b2e1e8843b596cab95c6a273463&url=https%3A%2F%2Fwww.pcmag.com%2Fnews%2Fspacex-taps-vietnam-as-global-manufacturing-hub-for-starlink-equipment&c=11117068990271665645&mkt=en-us"
     },
     {
       "company_id": "spacex",
       "company_name": "SpaceX",
+      "event_type": "product",
+      "item_id": "1c2d33926085b8cf",
+      "published_at": "2026-12-04T11:51:00Z",
+      "source_name": "bing.com",
+      "title": "SpaceX Taps Vietnam As Global Manufacturing Hub for Starlink Equipment",
+      "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b1397fc46a849389dac510b0b87b111&url=https%3A%2F%2Fwww.pcmag.com%2Fnews%2Fspacex-taps-vietnam-as-global-manufacturing-hub-for-starlink-equipment&c=11117068990271665645&mkt=en-us"
+    },
+    {
+      "company_id": "blue_origin",
+      "company_name": "Blue Origin",
       "event_type": "launch",
-      "item_id": "e9c5d1fb2241e908",
-      "published_at": "2026-12-01T21:00:00Z",
-      "source_name": "space.com",
-      "title": "The heart of Starmind: NVIDIA announces new computing platform for SpaceX AI satellites",
-      "url": "https://www.space.com/space-exploration/satellites/the-heart-of-starmind-nvidia-announces-new-computing-platform-for-spacex-ai-satellites"
+      "item_id": "581916672359bf62",
+      "published_at": "2026-12-04T07:00:00Z",
+      "source_name": "spacewatch.global",
+      "title": "Amazon Books 120 Blue Origin Launches to Deploy 5,000+ Next-Generation Leo Satellites",
+      "url": "https://spacewatch.global/2026/12/amazon-books-120-blue-origin-launches-to-deploy-5000-next-generation-leo-satellites"
+    },
+    {
+      "company_id": "blue_origin",
+      "company_name": "Blue Origin",
+      "event_type": "launch",
+      "item_id": "ebb73690a950269b",
+      "published_at": "2026-12-04T06:57:00Z",
+      "source_name": "bing.com",
+      "title": "Amazon Leo books 120 more Blue Origin launches to deliver 5,000 satellites",
+      "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b131b35c4a8424d89f538d7d1841381&url=https%3A%2F%2Fwww.aerotime.aero%2Farticles%2Famazon-leo-blue-origin-launch-5000-satellites&c=5858611068025012425&mkt=en-us"
+    },
+    {
+      "company_id": "blue_origin",
+      "company_name": "Blue Origin",
+      "event_type": "launch",
+      "item_id": "a8cdd3878a4a1dfa",
+      "published_at": "2026-12-04T06:57:00Z",
+      "source_name": "bing.com",
+      "title": "Amazon Leo books 120 more Blue Origin launches to deliver 5,000 satellites",
+      "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b1398054b5341ee8c67d85074a5cf53&url=https%3A%2F%2Fwww.aerotime.aero%2Farticles%2Famazon-leo-blue-origin-launch-5000-satellites&c=5858611068025012425&mkt=en-us"
+    },
+    {
+      "company_id": "blue_origin",
+      "company_name": "Blue Origin",
+      "event_type": "launch",
+      "item_id": "cfefe5844a0f249c",
+      "published_at": "2026-12-04T04:31:14Z",
+      "source_name": "bing.com",
+      "title": "Amazon strikes record launch deal with Blue Origin to rival SpaceX's Starlink",
+      "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b131b35c4a8424d89f538d7d1841381&url=https%3A%2F%2Fwww.msn.com%2Fen-us%2Ftechnology%2Ftech-companies%2Famazon-strikes-record-launch-deal-with-blue-origin-to-rival-spacex-s-starlink%2Fvi-AA2iR1Z6&c=5925496537261518948&mkt=en-us"
+    },
+    {
+      "company_id": "blue_origin",
+      "company_name": "Blue Origin",
+      "event_type": "launch",
+      "item_id": "b08f9557b381c5eb",
+      "published_at": "2026-12-04T04:30:00Z",
+      "source_name": "bing.com",
+      "title": "Amazon strikes record launch deal with Blue Origin to rival SpaceX's Starlink",
+      "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b1398054b5341ee8c67d85074a5cf53&url=https%3A%2F%2Fwww.cnbc.com%2Fvideo%2F2026%2F12%2F04%2Famazon-strikes-record-launch-deal-with-blue-origin-to-rival-spacexs-starlink.html&c=7030581906657959022&mkt=en-us"
+    },
+    {
+      "company_id": "yuanxin_satellite",
+      "company_name": "垣信卫星",
+      "event_type": "other",
+      "item_id": "c657d1002dd1714a",
+      "published_at": "2026-12-04T02:37:30Z",
+      "source_name": "上海市政府",
+      "title": "松江锚定转型发展目标从城市肌理、产业体系、体制机制三个层面同步重构一条铁路南移千帆星座上天 - 上海市政府",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQblBRZW43VnBrQm1NLXZnVi1wUmJMRGI3QzhrZ2FLb1RRY0FERUNtNDQ0SnNFdG9LXzMzRXJfU29EcHFpODVXOHBKRXRUNzFFMmxyc2U1RjdaeVJsTlpMNHBZUHZ6QzFDUnplWXpoZGJGZ3BWUWtxZGxPMURMMEplQzVxTEJYSURQ?oc=5"
+    },
+    {
+      "company_id": "yuanxin_satellite",
+      "company_name": "垣信卫星",
+      "event_type": "other",
+      "item_id": "d63933a4e0e29744",
+      "published_at": "2026-12-04T01:59:00Z",
+      "source_name": "人民网-上海频道",
+      "title": "松江锚定转型发展目标：一条铁路南移 千帆星座上天 - 人民网-上海频道",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBtOXh1eEJKTTVfdFAyaDNNeDVscThNa29LaXpHVnNkTGhObjZWMGRuOU8yUkExM0hsQ2VjVEt6TFBKODg2NVFTRE44MG5pNDBHYmFSaFd0azZ4NnBEWUtLaGw2aXZZZ2ZJTGc?oc=5"
     },
     {
       "company_id": "landspace",
       "company_name": "蓝箭航天",
       "event_type": "other",
-      "item_id": "dc2d1222b819e386",
-      "published_at": "2026-12-02T06:04:43Z",
-      "source_name": "文轩新闻",
-      "title": "2025年亏损17亿，预计2029年盈利！蓝箭航天冲刺“商业航天第一股” - 文轩新闻",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Cd3BLQS1ZV29KYzlsamduQ3RTYzh2TGhpcjJqbjFMTERzTENoTDc4VWhZT2RCc2xXdzhWb2NGU2hYYU90cm5nSURXQk1fZHpOaEMyVU4waWRnZ0tjUDBmRA?oc=5"
+      "item_id": "0f53a2d3ef9cdd6a",
+      "published_at": "2026-12-04T10:51:26Z",
+      "source_name": "蓝箭航天",
+      "title": "我国首次实现火箭陆地回收 - 蓝箭航天",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE96cG93cUhZUHFYWkJfNEtVUkFiV1IxcVc5eG5PTFVLQTVUR19ydDExcHctWXZVcUwtSGpLeDNNQkVzM3J3cGVvLVB0ZmJyMlN1cHdiT3ZfcFdJUjk5ZlFtdkFB?oc=5"
     }
   ],
-  "total_items": 23
+  "total_items": 31
 }
