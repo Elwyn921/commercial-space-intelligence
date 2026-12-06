@@ -1,14 +1,14 @@
 # 每日新闻情报日报 - 2026-12-06
 
-- Report ID: daily-2026-12-06-7d155475
-- Source run: fd909398-0efc-47f4-a4e3-c20e7da3635f
+- Report ID: daily-2026-12-07-8fc3c022
+- Source run: 59875b72-3465-4bf2-9fe4-e5d4d061dd8a
 - Generation status: skipped_no_secret
 - Companies covered: 1
-- Total items: 7
+- Total items: 1
 
 ## Executive Summary
 
-2026-12-06 共收录 7 条新闻，覆盖 1 家公司。新闻量靠前的公司包括 SpaceX。
+2026-12-07 共收录 1 条新闻，覆盖 1 家公司。新闻量靠前的公司包括 中科宇航。
 
 ## Industry Chain Sections
 
@@ -21,6 +21,7 @@ No LLM summary.
 
 No LLM summary.
 
+- [一箭18星！中科宇航力箭二号首担千帆组网任务，火箭批产与可回收同步推进｜现场直击 - 财联社](https://news.google.com/rss/articles/CBMiSEFVX3lxTFB4QXZrUFFzRlBaYV96dHlUSWwtbW1DcXNLelNlR3RDYklCNGRTZEpkLV9CMUxKbjFmOG52WmpIMU5TbkI3Y1FfXw?oc=5) 中科宇航
 
 ### 卫星互联网服务
 
@@ -31,15 +32,10 @@ No LLM summary.
 
 No LLM summary.
 
-- [OneWeb Launch 21 Mission - SpaceX](https://news.google.com/rss/articles/CBMiWkFVX3lxTE4zOU9oRGI0dTFhVkZyMjAxM0JMU2tjUU9fd01NUHFKTW4xSnpGWWpMaEE4b1pkd1ppblBJUUZ5MFpqOXg4eDBWcUppdzFCd1BtcS1FV2hieEJjZw?oc=5) SpaceX
-- [Falcon 9 Launches Classified NRO Spy Satellites - KeepTrack](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1OcmhCbXpaQjBpc1FXTHRtVWJxUzQ4TjdTblZWTEFJUWFzcXBZTHZ2azNPVWVoMThRMFlxYUZJbGtsZG1lZENaSTNjajlyUU51enE1aFpWSWNLRWxTSTZfNmlmR2NzR2M?oc=5) SpaceX
-- [Allowing SpaceX to put 1 million satellites in orbit threatens our environment and our safety, experts say - CBC](https://news.google.com/rss/articles/CBMihwFBVV95cUxONUo3UXR3OEo2QWVRcmZjY1REbU94cEVaeFNJaGUwZXY1SVJ0bzh6V29RRVNYOG5kb2pXR2U1d2hXNE5KVnFJMGV6YmFnSXVCLWVTWmVtWVJ6bGhkWlVYQzctN0t2ZDJNc1NrOU14M205dnJoTW40REsxREtHc2NDOWE4ZWpVQjA?oc=5) SpaceX
 
 ## Top News
 
-- [OneWeb Launch 21 Mission - SpaceX](https://news.google.com/rss/articles/CBMiWkFVX3lxTE4zOU9oRGI0dTFhVkZyMjAxM0JMU2tjUU9fd01NUHFKTW4xSnpGWWpMaEE4b1pkd1ppblBJUUZ5MFpqOXg4eDBWcUppdzFCd1BtcS1FV2hieEJjZw?oc=5) SpaceX
-- [Falcon 9 Launches Classified NRO Spy Satellites - KeepTrack](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1OcmhCbXpaQjBpc1FXTHRtVWJxUzQ4TjdTblZWTEFJUWFzcXBZTHZ2azNPVWVoMThRMFlxYUZJbGtsZG1lZENaSTNjajlyUU51enE1aFpWSWNLRWxTSTZfNmlmR2NzR2M?oc=5) SpaceX
-- [Allowing SpaceX to put 1 million satellites in orbit threatens our environment and our safety, experts say - CBC](https://news.google.com/rss/articles/CBMihwFBVV95cUxONUo3UXR3OEo2QWVRcmZjY1REbU94cEVaeFNJaGUwZXY1SVJ0bzh6V29RRVNYOG5kb2pXR2U1d2hXNE5KVnFJMGV6YmFnSXVCLWVTWmVtWVJ6bGhkWlVYQzctN0t2ZDJNc1NrOU14M205dnJoTW40REsxREtHc2NDOWE4ZWpVQjA?oc=5) SpaceX
+- [一箭18星！中科宇航力箭二号首担千帆组网任务，火箭批产与可回收同步推进｜现场直击 - 财联社](https://news.google.com/rss/articles/CBMiSEFVX3lxTFB4QXZrUFFzRlBaYV96dHlUSWwtbW1DcXNLelNlR3RDYklCNGRTZEpkLV9CMUxKbjFmOG52WmpIMU5TbkI3Y1FfXw?oc=5) 中科宇航
 
 ## Risks And Watchpoints
 
