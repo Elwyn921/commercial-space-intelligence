@@ -1,14 +1,14 @@
 # 每日新闻情报日报 - 2026-12-06
 
-- Report ID: daily-2026-12-06-d5b20c51
-- Source run: 3add3697-5882-4d27-8470-1f078c103ba9
+- Report ID: daily-2026-12-06-7d155475
+- Source run: fd909398-0efc-47f4-a4e3-c20e7da3635f
 - Generation status: skipped_no_secret
 - Companies covered: 1
-- Total items: 5
+- Total items: 7
 
 ## Executive Summary
 
-2026-12-06 共收录 5 条新闻，覆盖 1 家公司。新闻量靠前的公司包括 SpaceX。
+2026-12-06 共收录 7 条新闻，覆盖 1 家公司。新闻量靠前的公司包括 SpaceX。
 
 ## Industry Chain Sections
 
@@ -32,14 +32,14 @@ No LLM summary.
 No LLM summary.
 
 - [OneWeb Launch 21 Mission - SpaceX](https://news.google.com/rss/articles/CBMiWkFVX3lxTE4zOU9oRGI0dTFhVkZyMjAxM0JMU2tjUU9fd01NUHFKTW4xSnpGWWpMaEE4b1pkd1ppblBJUUZ5MFpqOXg4eDBWcUppdzFCd1BtcS1FV2hieEJjZw?oc=5) SpaceX
-- [SpaceX launches classified spy satellites from California for US National Reconnaissance Office (photos) - Space](https://news.google.com/rss/articles/CBMi9AFBVV95cUxORk1lYXVGS0t6U1FFeVhHaEhXSi1ic1MxZ2xWeTlTOFZlQ19jTlNMeGVFZExtYjRGS2VabDV3ZHJpRGVWbEYyamM1Vl9oSU84b0NRcjJVeEU2akN4ZTJBQXdBX0hsanZXRjcxcHI0X3dRRE5uVVJWQWhockg4ckYzdlg1MzNpdzZPOWNVemZieUItTm5CVTBUSFU4ajVMckg2Q2hnX0xhSXBmMHpFck1zN3E4MTN2QXNzaWU1dEFKS3dQMExINEh5Z0hvSmtLRGZkN25UbkFHN3I3YThiOWQ5OTk0MlY5d3RfZEZJLVZmQnpBZVZz?oc=5) SpaceX
-- [SpaceX’s Starlink Nearly Doubled Its Subscribers While Revenue per User Slid 17% - The Motley Fool](https://news.google.com/rss/articles/CBMirgFBVV95cUxOSkJhZ3ZOUnJyVWJ3amhRc2tjUkxYNlgzVWFTYVptalBMYXlyajJfQXRlZGVOV3RHNnBmc3ZaYW5Ka3c1VElKOU1QeE42R1J6aUVhNzBZUXlxS1FianF3YXlzLXFLOW5PMVU5VEdTYmR3aHVLTkpneWRFa3lpNWF4OG5HQlNYUkJuVWZ5NTRqcE5hSmxDRG5MUWFCcGpSU3BDZGtmTXZoZEMtTm5YU2c?oc=5) SpaceX
+- [Falcon 9 Launches Classified NRO Spy Satellites - KeepTrack](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1OcmhCbXpaQjBpc1FXTHRtVWJxUzQ4TjdTblZWTEFJUWFzcXBZTHZ2azNPVWVoMThRMFlxYUZJbGtsZG1lZENaSTNjajlyUU51enE1aFpWSWNLRWxTSTZfNmlmR2NzR2M?oc=5) SpaceX
+- [Allowing SpaceX to put 1 million satellites in orbit threatens our environment and our safety, experts say - CBC](https://news.google.com/rss/articles/CBMihwFBVV95cUxONUo3UXR3OEo2QWVRcmZjY1REbU94cEVaeFNJaGUwZXY1SVJ0bzh6V29RRVNYOG5kb2pXR2U1d2hXNE5KVnFJMGV6YmFnSXVCLWVTWmVtWVJ6bGhkWlVYQzctN0t2ZDJNc1NrOU14M205dnJoTW40REsxREtHc2NDOWE4ZWpVQjA?oc=5) SpaceX
 
 ## Top News
 
 - [OneWeb Launch 21 Mission - SpaceX](https://news.google.com/rss/articles/CBMiWkFVX3lxTE4zOU9oRGI0dTFhVkZyMjAxM0JMU2tjUU9fd01NUHFKTW4xSnpGWWpMaEE4b1pkd1ppblBJUUZ5MFpqOXg4eDBWcUppdzFCd1BtcS1FV2hieEJjZw?oc=5) SpaceX
-- [SpaceX launches classified spy satellites from California for US National Reconnaissance Office (photos) - Space](https://news.google.com/rss/articles/CBMi9AFBVV95cUxORk1lYXVGS0t6U1FFeVhHaEhXSi1ic1MxZ2xWeTlTOFZlQ19jTlNMeGVFZExtYjRGS2VabDV3ZHJpRGVWbEYyamM1Vl9oSU84b0NRcjJVeEU2akN4ZTJBQXdBX0hsanZXRjcxcHI0X3dRRE5uVVJWQWhockg4ckYzdlg1MzNpdzZPOWNVemZieUItTm5CVTBUSFU4ajVMckg2Q2hnX0xhSXBmMHpFck1zN3E4MTN2QXNzaWU1dEFKS3dQMExINEh5Z0hvSmtLRGZkN25UbkFHN3I3YThiOWQ5OTk0MlY5d3RfZEZJLVZmQnpBZVZz?oc=5) SpaceX
-- [SpaceX’s Starlink Nearly Doubled Its Subscribers While Revenue per User Slid 17% - The Motley Fool](https://news.google.com/rss/articles/CBMirgFBVV95cUxOSkJhZ3ZOUnJyVWJ3amhRc2tjUkxYNlgzVWFTYVptalBMYXlyajJfQXRlZGVOV3RHNnBmc3ZaYW5Ka3c1VElKOU1QeE42R1J6aUVhNzBZUXlxS1FianF3YXlzLXFLOW5PMVU5VEdTYmR3aHVLTkpneWRFa3lpNWF4OG5HQlNYUkJuVWZ5NTRqcE5hSmxDRG5MUWFCcGpSU3BDZGtmTXZoZEMtTm5YU2c?oc=5) SpaceX
+- [Falcon 9 Launches Classified NRO Spy Satellites - KeepTrack](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1OcmhCbXpaQjBpc1FXTHRtVWJxUzQ4TjdTblZWTEFJUWFzcXBZTHZ2azNPVWVoMThRMFlxYUZJbGtsZG1lZENaSTNjajlyUU51enE1aFpWSWNLRWxTSTZfNmlmR2NzR2M?oc=5) SpaceX
+- [Allowing SpaceX to put 1 million satellites in orbit threatens our environment and our safety, experts say - CBC](https://news.google.com/rss/articles/CBMihwFBVV95cUxONUo3UXR3OEo2QWVRcmZjY1REbU94cEVaeFNJaGUwZXY1SVJ0bzh6V29RRVNYOG5kb2pXR2U1d2hXNE5KVnFJMGV6YmFnSXVCLWVTWmVtWVJ6bGhkWlVYQzctN0t2ZDJNc1NrOU14M205dnJoTW40REsxREtHc2NDOWE4ZWpVQjA?oc=5) SpaceX
 
 ## Risks And Watchpoints
 
