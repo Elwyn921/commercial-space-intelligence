@@ -1,13 +1,10 @@
 {
   "as_of_date": "2026-12-06",
-  "generated_at": "2026-12-05T23:33:22.327415Z",
+  "generated_at": "2026-12-06T04:27:43.450266Z",
   "market_data_source": {
     "delay_notice": "中国航天航空指数来自东方财富；美国板块为等权篮子。行情可能延迟，不构成投资建议。",
-    "errors": {
-      "industry_index": "HTTPError: HTTP Error 502: Bad Gateway"
-    },
     "expected_instruments": 21,
-    "quoted_instruments": 20,
+    "quoted_instruments": 21,
     "request_count": 2,
     "source_id": "multi_source_market_data",
     "source_name": "新浪财经 + 东方财富",
@@ -20,12 +17,12 @@
       },
       {
         "expected_instruments": 1,
-        "quoted_instruments": 0,
+        "quoted_instruments": 1,
         "source_id": "eastmoney",
         "source_name": "东方财富行情"
       }
     ],
-    "status": "partial"
+    "status": "current"
   },
   "markets": {
     "china": {
@@ -45,7 +42,7 @@
       "index_source_name": "东方财富",
       "index_source_timestamp": "2026-12-04 15:39:57",
       "index_source_url": "https://quote.eastmoney.com/bk/90.BK0480.html",
-      "index_status": "stale_previous",
+      "index_status": "current",
       "index_value": 43559.75,
       "industry_index": {
         "change_amount": -1836.45,
@@ -63,7 +60,7 @@
         "source_name": "航天航空",
         "source_timestamp": "2026-12-04 15:39:57",
         "source_url": "https://quote.eastmoney.com/bk/90.BK0480.html",
-        "status": "stale_previous",
+        "status": "current",
         "symbol": "BK0480",
         "ticker": "BK0480",
         "turnover": 20263987010.0,
@@ -232,10 +229,10 @@
           "volume": 11785989.0
         }
       ],
-      "quoted_instrument_count": 10,
+      "quoted_instrument_count": 11,
       "quoted_member_count": 10,
       "sector_id": "china",
-      "status": "partial",
+      "status": "current",
       "unchanged": 0
     },
     "united_states": {
@@ -438,7 +435,7 @@
   "news_activity": {
     "as_of_date": "2026-12-06",
     "base_value": 100,
-    "baseline_average": 55.8,
+    "baseline_average": 56.7,
     "baseline_days": 30,
     "heat_label": "低热",
     "history": [
@@ -642,232 +639,232 @@
         "baseline_average": 102.3,
         "date": "2026-11-05",
         "heat_label": "高热",
-        "index_value": 236.6,
-        "news_count": 242
+        "index_value": 237.5,
+        "news_count": 243
       },
       {
-        "baseline_average": 108.53,
+        "baseline_average": 108.57,
         "date": "2026-11-06",
         "heat_label": "常态",
-        "index_value": 114.3,
-        "news_count": 124
+        "index_value": 115.1,
+        "news_count": 125
       },
       {
-        "baseline_average": 110.8,
+        "baseline_average": 110.87,
         "date": "2026-11-07",
         "heat_label": "活跃",
         "index_value": 124.5,
         "news_count": 138
       },
       {
-        "baseline_average": 107.83,
+        "baseline_average": 107.9,
         "date": "2026-11-08",
         "heat_label": "低热",
         "index_value": 28.7,
         "news_count": 31
       },
       {
-        "baseline_average": 101.37,
+        "baseline_average": 101.43,
         "date": "2026-11-09",
         "heat_label": "偏低",
-        "index_value": 76.0,
+        "index_value": 75.9,
         "news_count": 77
       },
       {
-        "baseline_average": 103.1,
+        "baseline_average": 103.17,
         "date": "2026-11-10",
         "heat_label": "偏低",
         "index_value": 53.3,
         "news_count": 55
       },
       {
-        "baseline_average": 104.3,
+        "baseline_average": 104.37,
         "date": "2026-11-11",
         "heat_label": "低热",
         "index_value": 21.1,
         "news_count": 22
       },
       {
-        "baseline_average": 103.83,
+        "baseline_average": 103.9,
         "date": "2026-11-12",
         "heat_label": "偏低",
-        "index_value": 79.0,
+        "index_value": 78.9,
         "news_count": 82
       },
       {
-        "baseline_average": 96.17,
+        "baseline_average": 96.23,
         "date": "2026-11-13",
         "heat_label": "常态",
-        "index_value": 90.5,
-        "news_count": 87
+        "index_value": 91.4,
+        "news_count": 88
       },
       {
-        "baseline_average": 94.53,
+        "baseline_average": 94.63,
         "date": "2026-11-14",
         "heat_label": "偏低",
-        "index_value": 73.0,
+        "index_value": 72.9,
         "news_count": 69
       },
       {
-        "baseline_average": 87.9,
+        "baseline_average": 88.0,
         "date": "2026-11-15",
         "heat_label": "偏低",
-        "index_value": 69.4,
-        "news_count": 61
+        "index_value": 71.6,
+        "news_count": 63
       },
       {
-        "baseline_average": 82.2,
+        "baseline_average": 82.37,
         "date": "2026-11-16",
         "heat_label": "低热",
-        "index_value": 29.2,
+        "index_value": 29.1,
         "news_count": 24
       },
       {
-        "baseline_average": 82.13,
+        "baseline_average": 82.3,
         "date": "2026-11-17",
         "heat_label": "偏低",
-        "index_value": 57.2,
-        "news_count": 47
+        "index_value": 58.3,
+        "news_count": 48
       },
       {
-        "baseline_average": 82.3,
+        "baseline_average": 82.5,
         "date": "2026-11-18",
         "heat_label": "活跃",
-        "index_value": 148.2,
-        "news_count": 122
+        "index_value": 149.1,
+        "news_count": 123
       },
       {
-        "baseline_average": 85.0,
+        "baseline_average": 85.23,
         "date": "2026-11-19",
         "heat_label": "常态",
-        "index_value": 98.8,
+        "index_value": 98.6,
         "news_count": 84
       },
       {
-        "baseline_average": 85.97,
+        "baseline_average": 86.2,
         "date": "2026-11-20",
         "heat_label": "常态",
-        "index_value": 91.9,
-        "news_count": 79
+        "index_value": 92.8,
+        "news_count": 80
       },
       {
-        "baseline_average": 85.27,
+        "baseline_average": 85.53,
         "date": "2026-11-21",
         "heat_label": "偏低",
-        "index_value": 52.8,
-        "news_count": 45
+        "index_value": 53.8,
+        "news_count": 46
       },
       {
-        "baseline_average": 85.3,
+        "baseline_average": 85.6,
         "date": "2026-11-22",
         "heat_label": "低热",
         "index_value": 11.7,
         "news_count": 10
       },
       {
-        "baseline_average": 78.4,
+        "baseline_average": 78.7,
         "date": "2026-11-23",
         "heat_label": "偏低",
-        "index_value": 79.1,
+        "index_value": 78.8,
         "news_count": 62
       },
       {
-        "baseline_average": 78.63,
+        "baseline_average": 78.93,
         "date": "2026-11-24",
         "heat_label": "低热",
-        "index_value": 47.1,
-        "news_count": 37
+        "index_value": 48.1,
+        "news_count": 38
       },
       {
-        "baseline_average": 76.73,
+        "baseline_average": 77.07,
         "date": "2026-11-25",
         "heat_label": "偏低",
-        "index_value": 54.7,
+        "index_value": 54.5,
         "news_count": 42
       },
       {
-        "baseline_average": 75.1,
+        "baseline_average": 75.43,
         "date": "2026-11-26",
         "heat_label": "低热",
-        "index_value": 37.3,
+        "index_value": 37.1,
         "news_count": 28
       },
       {
-        "baseline_average": 70.37,
+        "baseline_average": 70.7,
         "date": "2026-11-27",
         "heat_label": "低热",
-        "index_value": 35.5,
+        "index_value": 35.4,
         "news_count": 25
       },
       {
-        "baseline_average": 67.6,
+        "baseline_average": 67.93,
         "date": "2026-11-28",
         "heat_label": "低热",
-        "index_value": 42.9,
+        "index_value": 42.7,
         "news_count": 29
       },
       {
-        "baseline_average": 66.47,
+        "baseline_average": 66.8,
         "date": "2026-11-29",
         "heat_label": "低热",
-        "index_value": 49.6,
+        "index_value": 49.4,
         "news_count": 33
       },
       {
-        "baseline_average": 66.37,
+        "baseline_average": 66.7,
         "date": "2026-11-30",
         "heat_label": "偏低",
-        "index_value": 66.3,
-        "news_count": 44
-      },
-      {
-        "baseline_average": 65.97,
-        "date": "2026-12-01",
-        "heat_label": "常态",
-        "index_value": 107.6,
-        "news_count": 71
-      },
-      {
-        "baseline_average": 66.73,
-        "date": "2026-12-02",
-        "heat_label": "低热",
-        "index_value": 43.5,
-        "news_count": 29
-      },
-      {
-        "baseline_average": 66.77,
-        "date": "2026-12-03",
-        "heat_label": "常态",
-        "index_value": 91.4,
-        "news_count": 61
-      },
-      {
-        "baseline_average": 64.13,
-        "date": "2026-12-04",
-        "heat_label": "偏低",
-        "index_value": 70.2,
+        "index_value": 67.5,
         "news_count": 45
       },
       {
-        "baseline_average": 63.5,
-        "date": "2026-12-05",
-        "heat_label": "低热",
-        "index_value": 17.3,
-        "news_count": 11
+        "baseline_average": 66.33,
+        "date": "2026-12-01",
+        "heat_label": "常态",
+        "index_value": 113.1,
+        "news_count": 75
       },
       {
-        "baseline_average": 55.8,
+        "baseline_average": 67.23,
+        "date": "2026-12-02",
+        "heat_label": "低热",
+        "index_value": 44.6,
+        "news_count": 30
+      },
+      {
+        "baseline_average": 67.3,
+        "date": "2026-12-03",
+        "heat_label": "常态",
+        "index_value": 98.1,
+        "news_count": 66
+      },
+      {
+        "baseline_average": 64.83,
+        "date": "2026-12-04",
+        "heat_label": "偏低",
+        "index_value": 78.7,
+        "news_count": 51
+      },
+      {
+        "baseline_average": 64.4,
+        "date": "2026-12-05",
+        "heat_label": "低热",
+        "index_value": 18.6,
+        "news_count": 12
+      },
+      {
+        "baseline_average": 56.7,
         "date": "2026-12-06",
         "heat_label": "低热",
-        "index_value": 3.6,
-        "news_count": 2
+        "index_value": 8.8,
+        "news_count": 5
       }
     ],
     "index_name": "SDATA 新闻活跃度指数",
-    "index_value": 3.6,
+    "index_value": 8.8,
     "is_partial_day": true,
     "methodology": "当日去重新闻数 ÷ 前 30 个自然日日均新闻数 × 100",
-    "news_count": 2
+    "news_count": 5
   },
   "schema_version": "aerospace_index_snapshot.v4"
 }
