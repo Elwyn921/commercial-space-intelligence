@@ -1,191 +1,94 @@
 {
-  "as_of_date": "2026-12-06",
+  "as_of_date": "2026-12-07",
   "companies": [
-    {
-      "company_id": "blue_origin",
-      "company_name": "Blue Origin",
-      "event_types": {
-        "launch": 2,
-        "other": 3
-      },
-      "item_count": 5,
-      "latest_title": "Blue Origin conducts initial New Glenn hot-fire test at refurbished Stennis facility"
-    },
     {
       "company_id": "spacex",
       "company_name": "SpaceX",
       "event_types": {
-        "launch": 5
+        "launch": 10,
+        "other": 5,
+        "regulation": 2
       },
-      "item_count": 5,
-      "latest_title": "SpaceX launches Canadian radar-imaging satellites from Cape Canaveral"
-    },
-    {
-      "company_id": "cas_space",
-      "company_name": "中科宇航",
-      "event_types": {
-        "launch": 1
-      },
-      "item_count": 1,
-      "latest_title": "力箭一号正式打通海陆两条发射通路 广东商业航天政策链三年加密 - 财联社"
-    },
-    {
-      "company_id": "landspace",
-      "company_name": "蓝箭航天",
-      "event_types": {
-        "other": 1
-      },
-      "item_count": 1,
-      "latest_title": "我国首次实现火箭陆地回收 - 蓝箭航天"
+      "item_count": 17,
+      "latest_title": "Live coverage: SpaceX to launch intelligence-gathering satellites for the NRO"
     }
   ],
-  "company_count": 4,
+  "company_count": 1,
   "document_type": "previous_day_daily_report",
   "event_type_counts": {
-    "launch": 8,
-    "other": 4
+    "launch": 10,
+    "other": 5,
+    "regulation": 2
   },
-  "generated_at": "2026-12-06T08:52:21.047856Z",
-  "period_end": "2026-12-05",
-  "period_start": "2026-12-05",
-  "report_date": "2026-12-05",
+  "generated_at": "2026-12-07T09:50:43.889858Z",
+  "period_end": "2026-12-06",
+  "period_start": "2026-12-06",
+  "report_date": "2026-12-06",
   "schema_version": "daily_document.v1",
-  "source_count": 11,
+  "source_count": 9,
   "source_counts": {
-    "Blue Origin": 1,
-    "Digg": 1,
-    "NASASpaceflight": 1,
-    "Spaceflight Now": 1,
-    "Technology Org": 1,
-    "bing.com": 2,
-    "satellitetoday.com": 1,
+    "CBC": 1,
+    "KeepTrack": 1,
+    "Space": 1,
+    "Spaceflight Now": 2,
+    "The Motley Fool": 1,
+    "bing.com": 8,
+    "kmph.com": 1,
     "satnews.com": 1,
-    "spaceq.ca": 1,
-    "蓝箭航天": 1,
-    "财联社": 1
+    "space.com": 1
   },
-  "summary": "2026-12-05 共归档 12 条新闻，覆盖 4 家公司、11 个信息来源。 新闻量较多的公司包括 Blue Origin、SpaceX、中科宇航、蓝箭航天。",
+  "summary": "2026-12-06 共归档 17 条新闻，覆盖 1 家公司、9 个信息来源。 新闻量较多的公司包括 SpaceX。",
   "top_items": [
     {
       "company_id": "spacex",
       "company_name": "SpaceX",
       "event_type": "launch",
-      "item_id": "e818801cc22cdeb9",
-      "published_at": "2026-12-04T21:48:47Z",
+      "item_id": "d3d6fe14f80b28e8",
+      "published_at": "2026-12-05T18:44:12Z",
       "source_name": "Spaceflight Now",
-      "title": "SpaceX launches Canadian radar-imaging satellites from Cape Canaveral",
-      "url": "https://spaceflightnow.com/2026/12/04/spacex-launches-canadian-radar-imaging-satellites-from-cape-canaveral"
-    },
-    {
-      "company_id": "cas_space",
-      "company_name": "中科宇航",
-      "event_type": "launch",
-      "item_id": "eeac2c77d81daada",
-      "published_at": "2026-12-05T08:04:48Z",
-      "source_name": "财联社",
-      "title": "力箭一号正式打通海陆两条发射通路 广东商业航天政策链三年加密 - 财联社",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9uR0FLa0xWMkpaOVRhYWdpVWcxdkNRcU4zQ3Y4V2NDdXFRX0JVSTlhaHg0OHRhT0FsVWVacHlpaThFajdlaDhCag?oc=5"
+      "title": "Live coverage: SpaceX to launch intelligence-gathering satellites for the NRO",
+      "url": "https://spaceflightnow.com/2026/12/05/live-coverage-spacex-to-launch-intelligence-gathering-satellites-for-the-nro"
     },
     {
       "company_id": "spacex",
       "company_name": "SpaceX",
       "event_type": "launch",
-      "item_id": "f8d37260a73e13d0",
-      "published_at": "2026-12-05T07:07:00Z",
-      "source_name": "Technology Org",
-      "title": "SpaceX Goes All of November Without a Falcon 9 Starlink Launch - Technology Org",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaDFUVV8zOXF6bk1pbmN5MGRmX2pnNmRtbndmbi1DR1hxX1dyU24xUXgzRThzY3pxMHJoWUd4R2JoUjJiUnIzMWJnWk1tYVhBNkdHM2EwS1FYaFRvY2FPcFZRLVF6bUg2ZE9JNmNTWWkzWXk4V21KcVZfalo2WVYtS1VHU1dfa2ZYWUZGU0lJdnkwZ19xSHc?oc=5"
-    },
-    {
-      "company_id": "blue_origin",
-      "company_name": "Blue Origin",
-      "event_type": "launch",
-      "item_id": "e96011ff955409d6",
-      "published_at": "2026-12-05T01:57:00Z",
-      "source_name": "bing.com",
-      "title": "Blue Origin conducts initial New Glenn hot-fire test at refurbished Stennis facility",
-      "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b149ecae4944084acb32d767d9ff8f4&url=https%3A%2F%2Fwww.flightglobal.com%2Fspace%2F2026%2F12%2Fblue-origin-conducts-initial-new-glenn-hot-fire-test-at-refurbished-stennis-facility%2F&c=7769293664105336744&mkt=en-us"
-    },
-    {
-      "company_id": "blue_origin",
-      "company_name": "Blue Origin",
-      "event_type": "launch",
-      "item_id": "e3ae8b4d323cabed",
-      "published_at": "2026-12-05T01:57:00Z",
-      "source_name": "bing.com",
-      "title": "Blue Origin conducts initial New Glenn hot-fire test at refurbished Stennis facility",
-      "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b14e3b438ca410ebc1e3f668a38158a&url=https%3A%2F%2Fwww.flightglobal.com%2Fspace%2F2026%2F12%2Fblue-origin-conducts-initial-new-glenn-hot-fire-test-at-refurbished-stennis-facility%2F&c=7769293664105336744&mkt=en-us"
-    },
-    {
-      "company_id": "spacex",
-      "company_name": "SpaceX",
-      "event_type": "launch",
-      "item_id": "a9e5dbe3f460e70f",
-      "published_at": "2026-12-04T18:17:36Z",
-      "source_name": "satellitetoday.com",
-      "title": "SpaceX Launches MDA Space’s Chorus SAR Mission",
-      "url": "https://www.satellitetoday.com/launch/2026/12/04/spacex-launches-mda-spaces-chorus-sar-mission"
-    },
-    {
-      "company_id": "spacex",
-      "company_name": "SpaceX",
-      "event_type": "launch",
-      "item_id": "8225d17d98ce0cd0",
-      "published_at": "2026-12-04T17:17:33Z",
+      "item_id": "8d1ef76df5e64849",
+      "published_at": "2026-12-06T15:00:00Z",
       "source_name": "satnews.com",
       "title": "Planet Signs Exolaunch Deal for H3 Rideshares to Diversify From SpaceX",
-      "url": "https://satnews.com/2026/12/04/planet-signs-exolaunch-deal-for-h3-rideshares-to-diversify-from-spacex"
+      "url": "https://satnews.com/2026/12/06/planet-signs-exolaunch-deal-for-h3-rideshares-to-diversify-from-spacex"
+    },
+    {
+      "company_id": "spacex",
+      "company_name": "SpaceX",
+      "event_type": "regulation",
+      "item_id": "886429d90f4df696",
+      "published_at": "2026-12-06T14:12:00Z",
+      "source_name": "bing.com",
+      "title": "SpaceX’s blunt message to FAA draws a hard line between Starlink and Starshield",
+      "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b163a4505594445ac495f11cf80eb85&url=https%3A%2F%2Fwww.teslarati.com%2Fspacex-shotwell-starlink-vs-starshield-faa%2F&c=828345024606467251&mkt=en-us"
+    },
+    {
+      "company_id": "spacex",
+      "company_name": "SpaceX",
+      "event_type": "regulation",
+      "item_id": "5053e68ae92a706a",
+      "published_at": "2026-12-06T14:12:00Z",
+      "source_name": "bing.com",
+      "title": "SpaceX’s blunt message to FAA draws a hard line between Starlink and Starshield",
+      "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b15f2936a784549a22f9e4046fe4c65&url=https%3A%2F%2Fwww.teslarati.com%2Fspacex-shotwell-starlink-vs-starshield-faa%2F&c=828345024606467251&mkt=en-us"
     },
     {
       "company_id": "spacex",
       "company_name": "SpaceX",
       "event_type": "launch",
-      "item_id": "45e683fd26a0a635",
-      "published_at": "2026-12-04T16:13:39Z",
-      "source_name": "spaceq.ca",
-      "title": "MDA CHORUS radar satellites launch on SpaceX Falcon 9",
-      "url": "https://spaceq.ca/mda-chorus-radar-satellites-launch-falcon-9"
-    },
-    {
-      "company_id": "blue_origin",
-      "company_name": "Blue Origin",
-      "event_type": "other",
-      "item_id": "32182c8e89d2681d",
-      "published_at": "2026-12-05T04:50:41Z",
-      "source_name": "NASASpaceflight",
-      "title": "Blue Origin fires up first New Glenn GS2 on historic B-2 stand",
-      "url": "https://www.nasaspaceflight.com/2026/12/blue-origin-new-glenn-gs2-historic-b-2-stand"
-    },
-    {
-      "company_id": "blue_origin",
-      "company_name": "Blue Origin",
-      "event_type": "other",
-      "item_id": "352f9ee61fa57fe2",
-      "published_at": "2026-12-04T21:50:39Z",
-      "source_name": "Blue Origin",
-      "title": "New Glenn’s Second Stage Completes First Hotfire at Stennis - Blue Origin",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSEFzaUlMd2dVd0VjZkJIWmxiWHNJVzJFdWN0UHZWczhkY1RBNzluSGpkWWNscmRsY2V0VERFeERhcy1OUEtPeklXWGJ1VERrLUZKY2xZQzB5V1RwQVNJN3JJMm5wUXA0WWZsM2NHc1ZHX1YtOWtMNTBfNExpSkp3TVI1TWZrM2d2UjJ2bGlCMEFxRHM?oc=5"
-    },
-    {
-      "company_id": "blue_origin",
-      "company_name": "Blue Origin",
-      "event_type": "other",
-      "item_id": "4ba6d3b11b81f8b7",
-      "published_at": "2026-12-04T21:28:22Z",
-      "source_name": "Digg",
-      "title": "New Glenn’s second stage fires up at Stennis, with more waiting in line - Digg",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFB2OEN4aHVhRVB4aE5OSHhURXYwTUk0MFJZLS10dnM0YkNONndBOTdqWWxYNWxOUVRKaEVEb244ekRpaWM2UU5HSw?oc=5"
-    },
-    {
-      "company_id": "landspace",
-      "company_name": "蓝箭航天",
-      "event_type": "other",
-      "item_id": "0f53a2d3ef9cdd6a",
-      "published_at": "2026-12-05T15:05:57Z",
-      "source_name": "蓝箭航天",
-      "title": "我国首次实现火箭陆地回收 - 蓝箭航天",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE96cG93cUhZUHFYWkJfNEtVUkFiV1IxcVc5eG5PTFVLQTVUR19ydDExcHctWXZVcUwtSGpLeDNNQkVzM3J3cGVvLVB0ZmJyMlN1cHdiT3ZfcFdJUjk5ZlFtdkFB?oc=5"
+      "item_id": "c261b339a3453cbf",
+      "published_at": "2026-12-06T12:55:00Z",
+      "source_name": "bing.com",
+      "title": "SpaceX’s Falcon 9 carried 2 radar satellites each for MDA and ICEYE in a mystery launch",
+      "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b15f293cbd948099f30b5c5d629ca0d&url=https%3A%2F%2Fwww.msn.com%2Fen-us%2Fnews%2Fother%2Fspacex-s-falcon-9-carried-2-radar-satellites-each-for-mda-and-iceye-in-a-mystery-launch%2Far-AA2iYUzk&c=6557914932361818084&mkt=en-us"
     }
   ],
-  "total_items": 12
+  "total_items": 17
 }
