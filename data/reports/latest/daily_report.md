@@ -1,14 +1,14 @@
 # 每日新闻情报日报 - 2026-12-07
 
-- Report ID: daily-2026-12-07-fa62ea45
-- Source run: f93f25ab-1237-40a0-ac94-b0e372ee867e
+- Report ID: daily-2026-12-08-cc47d92c
+- Source run: 22051531-c5c9-4647-acf2-5de0d792d6fc
 - Generation status: skipped_no_secret
-- Companies covered: 2
-- Total items: 2
+- Companies covered: 3
+- Total items: 4
 
 ## Executive Summary
 
-2026-12-07 共收录 2 条新闻，覆盖 2 家公司。新闻量靠前的公司包括 SpaceX、中科宇航。
+2026-12-08 共收录 4 条新闻，覆盖 3 家公司。新闻量靠前的公司包括 SpaceX、Blue Origin、银河航天。
 
 ## Industry Chain Sections
 
@@ -21,23 +21,27 @@ No LLM summary.
 
 No LLM summary.
 
-- [一箭18星！中科宇航力箭二号首担千帆组网任务，火箭批产与可回收同步推进｜现场直击 - 财联社](https://news.google.com/rss/articles/CBMiSEFVX3lxTFB4QXZrUFFzRlBaYV96dHlUSWwtbW1DcXNLelNlR3RDYklCNGRTZEpkLV9CMUxKbjFmOG52WmpIMU5TbkI3Y1FfXw?oc=5) 中科宇航
 
 ### 卫星互联网服务
 
 No LLM summary.
 
+- [Amazon Leo and Space42 Agree to Offer Satellite Internet in UAE](https://satnews.com/2026/12/07/amazon-leo-and-space42-agree-to-offer-satellite-internet-in-uae) 银河航天
 
 ### 国外大厂
 
 No LLM summary.
 
-- [OneWeb Launch 21 Mission - SpaceX](https://news.google.com/rss/articles/CBMiWkFVX3lxTE4zOU9oRGI0dTFhVkZyMjAxM0JMU2tjUU9fd01NUHFKTW4xSnpGWWpMaEE4b1pkd1ppblBJUUZ5MFpqOXg4eDBWcUppdzFCd1BtcS1FV2hieEJjZw?oc=5) SpaceX
+- [Blue Origin raises $10B in its first outside funding round, with Amazon among the investors - GeekWire](https://news.google.com/rss/articles/CBMivAFBVV95cUxNaVdrLUl6UkpyVTEyRTdpNTFVaDJSX2plYmdCQ3o5V0JRZnZfTFJtenNsdng2Wm03Q2ZCYTZ4Sk9KbWRTemI4eGViQldoZkZqbDd2UzhpaEZMbVpuSmc3M2RCc0xIZ1hUR0huT3F5dnNaUkpyRWk0ZXlCVEpRU0ZZQzVoaUlYMS1BT1h3MVI2b0tBUEUzcHUxWTIyQUlQb1dZM0VKbWJRR1ZGcUV1c0pSZC12bEFHdERBSjRoaQ?oc=5) Blue Origin
+- [SpaceX launches 32 internet satellites to orbit — but they aren't Starlinks (video)](https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-eutelsat-oneweb-internet-satellites-vandenberg) SpaceX
+- [SpaceX launches 32 internet satellites to orbit — but they aren't Starlinks (video) - Space](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPS2dKV3ZoZkJvcGxjQzNBa3U1LUtkV25PbUNuUVlIWjA0bE9UY3FWMVVXRVVyUDFIaFU3VWp5ZHJla1VrT0NVWWhkNFl4Rm1YMXdZV0lYajRhc0xLM0lWOWprVS1uNTlBUGlrUU40MGhvZDFuaGdNNFhLbVFsNzlGYUtGLXhLYkh3LVRnaEJZSVZFV0lBLTluODVuVDNxTFdfYXBpeUh0bFF5UnFLZm1Bdnl6QmZScjJNSDZSUXdJZkp6YjNSajZwMw?oc=5) SpaceX
 
 ## Top News
 
-- [OneWeb Launch 21 Mission - SpaceX](https://news.google.com/rss/articles/CBMiWkFVX3lxTE4zOU9oRGI0dTFhVkZyMjAxM0JMU2tjUU9fd01NUHFKTW4xSnpGWWpMaEE4b1pkd1ppblBJUUZ5MFpqOXg4eDBWcUppdzFCd1BtcS1FV2hieEJjZw?oc=5) SpaceX
-- [一箭18星！中科宇航力箭二号首担千帆组网任务，火箭批产与可回收同步推进｜现场直击 - 财联社](https://news.google.com/rss/articles/CBMiSEFVX3lxTFB4QXZrUFFzRlBaYV96dHlUSWwtbW1DcXNLelNlR3RDYklCNGRTZEpkLV9CMUxKbjFmOG52WmpIMU5TbkI3Y1FfXw?oc=5) 中科宇航
+- [Amazon Leo and Space42 Agree to Offer Satellite Internet in UAE](https://satnews.com/2026/12/07/amazon-leo-and-space42-agree-to-offer-satellite-internet-in-uae) 银河航天
+- [Blue Origin raises $10B in its first outside funding round, with Amazon among the investors - GeekWire](https://news.google.com/rss/articles/CBMivAFBVV95cUxNaVdrLUl6UkpyVTEyRTdpNTFVaDJSX2plYmdCQ3o5V0JRZnZfTFJtenNsdng2Wm03Q2ZCYTZ4Sk9KbWRTemI4eGViQldoZkZqbDd2UzhpaEZMbVpuSmc3M2RCc0xIZ1hUR0huT3F5dnNaUkpyRWk0ZXlCVEpRU0ZZQzVoaUlYMS1BT1h3MVI2b0tBUEUzcHUxWTIyQUlQb1dZM0VKbWJRR1ZGcUV1c0pSZC12bEFHdERBSjRoaQ?oc=5) Blue Origin
+- [SpaceX launches 32 internet satellites to orbit — but they aren't Starlinks (video)](https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-eutelsat-oneweb-internet-satellites-vandenberg) SpaceX
+- [SpaceX launches 32 internet satellites to orbit — but they aren't Starlinks (video) - Space](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPS2dKV3ZoZkJvcGxjQzNBa3U1LUtkV25PbUNuUVlIWjA0bE9UY3FWMVVXRVVyUDFIaFU3VWp5ZHJla1VrT0NVWWhkNFl4Rm1YMXdZV0lYajRhc0xLM0lWOWprVS1uNTlBUGlrUU40MGhvZDFuaGdNNFhLbVFsNzlGYUtGLXhLYkh3LVRnaEJZSVZFV0lBLTluODVuVDNxTFdfYXBpeUh0bFF5UnFLZm1Bdnl6QmZScjJNSDZSUXdJZkp6YjNSajZwMw?oc=5) SpaceX
 
 ## Risks And Watchpoints
 
@@ -47,4 +51,4 @@ No LLM summary.
 
 ## Source Health
 
-degraded: 0/37 sources succeeded.
+degraded: 15/26 sources succeeded.
