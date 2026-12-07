@@ -1,7 +1,7 @@
 # 每日新闻情报日报 - 2026-12-07
 
-- Report ID: daily-2026-12-07-07b4b769
-- Source run: 0be10151-b3ce-4945-a46d-8472bfd7cb9a
+- Report ID: daily-2026-12-07-fa62ea45
+- Source run: f93f25ab-1237-40a0-ac94-b0e372ee867e
 - Generation status: skipped_no_secret
 - Companies covered: 2
 - Total items: 2
@@ -47,4 +47,4 @@ No LLM summary.
 
 ## Source Health
 
-degraded: 15/26 sources succeeded.
+degraded: 0/37 sources succeeded.
