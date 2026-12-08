@@ -1,22 +1,435 @@
 {
-  "article_count": 18263,
+  "article_count": 18303,
   "artifact_version": 1,
   "company_count": 13,
   "earliest_at": "2017-12-29T08:00:00Z",
-  "embedded_article_count": 18263,
-  "event_count": 2783,
+  "embedded_article_count": 18303,
+  "event_count": 2796,
   "event_type_counts": {
     "corporate": 67,
     "financing": 127,
-    "launch": 1056,
+    "launch": 1057,
     "market": 244,
     "order": 51,
-    "other": 1064,
+    "other": 1074,
     "partnership": 41,
-    "product": 90,
-    "regulation": 43
+    "product": 91,
+    "regulation": 44
   },
   "events": [
+    {
+      "article_count": 2,
+      "articles": [
+        {
+          "date_is_inferred": false,
+          "id": "0b679702c7af4301",
+          "published_at": "2026-12-08T17:00:00Z",
+          "source_name": "space.com",
+          "title": "SpaceX gets fired up for its next Starship launch with full duration upper stage engine test (video)",
+          "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-gets-fired-up-for-its-next-starship-launch-with-full-duration-upper-stage-engine-test-video"
+        },
+        {
+          "date_is_inferred": false,
+          "id": "eaa63420fb91e008",
+          "published_at": "2026-12-07T23:15:14Z",
+          "source_name": "TeslaNorth.com",
+          "title": "SpaceX’s First Florida Starship Launch to Carry Starlink V3 Satellites - TeslaNorth.com",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA0VGhRX1o0Mi1mVHNHUkRNZ2Zxd01lRkRRUWlOallKNkN3TW9rdU5oZ3k1LWVBVHlUWnZQMGxJaG9QcUZ5YnE5WlZVMmhtSjY0RHc0djNyRThMTUNEN0FpeEd1MlpxaHNNWXFhcWxqZFVic2lrYTBtMlZn?oc=5"
+        }
+      ],
+      "company_id": "spacex",
+      "company_name": "SpaceX",
+      "event_id": "4df8abeee922e9ed",
+      "event_label": "发射与试验",
+      "event_type": "launch",
+      "headline": "SpaceX gets fired up for its next Starship launch with full duration upper stage engine test (video)",
+      "importance_score": 71,
+      "latest_at": "2026-12-08T17:00:00Z",
+      "latest_url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-gets-fired-up-for-its-next-starship-launch-with-full-duration-upper-stage-engine-test-video",
+      "source_count": 2,
+      "source_names": [
+        "TeslaNorth.com",
+        "space.com"
+      ],
+      "started_at": "2026-12-07T23:15:14Z",
+      "summary": "SpaceX的发射与试验事件，已汇集 2 篇报道、2 个来源。"
+    },
+    {
+      "article_count": 1,
+      "articles": [
+        {
+          "date_is_inferred": false,
+          "id": "1e9cb4ed5b719028",
+          "published_at": "2026-12-08T16:23:49Z",
+          "source_name": "spaceintelreport.com",
+          "title": "BlackSky: Here’s our route to 30% rev growth and 40% EBITDA margin over five years; early prep for Starship mega-capacity",
+          "url": "https://www.spaceintelreport.com/blacksky-heres-our-route-to-30-rev-growth-and-40-ebitda-margin-over-five-years-early-prep-for-starship-mega-capacity"
+        }
+      ],
+      "company_id": "spacex",
+      "company_name": "SpaceX",
+      "event_id": "bc4c376e7422c0bf",
+      "event_label": "其他动态",
+      "event_type": "other",
+      "headline": "BlackSky: Here’s our route to 30% rev growth and 40% EBITDA margin over five years; early prep for Starship mega-capacity",
+      "importance_score": 47,
+      "latest_at": "2026-12-08T16:23:49Z",
+      "latest_url": "https://www.spaceintelreport.com/blacksky-heres-our-route-to-30-rev-growth-and-40-ebitda-margin-over-five-years-early-prep-for-starship-mega-capacity",
+      "source_count": 1,
+      "source_names": [
+        "spaceintelreport.com"
+      ],
+      "started_at": "2026-12-08T16:23:49Z",
+      "summary": "SpaceX的其他动态事件，已汇集 1 篇报道、1 个来源。"
+    },
+    {
+      "article_count": 1,
+      "articles": [
+        {
+          "date_is_inferred": false,
+          "id": "0b0ff1efbd0534b9",
+          "published_at": "2026-12-08T16:09:41Z",
+          "source_name": "upi",
+          "title": "Chilean astronomers warn SpaceX satellite goal threatens research - upi",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdWpxMUxMWWdaaFEzZE42b1VCYjllVjdQbkR3Z2w1MkVGc1F0Yk9JUFVLMGU4aHZKMzhRZEZmejhtY1FZaDJseDZVYVdUN0JkbXdqQUF5SzRUalJUUkxHdnJUS2EtRm5QVnl4T2F6WGRvbkhXdlphM3pPbE84a29jaEhCM09rZEtLeFVWejVpd2k5cUYwYmRnLXJub0xxdWtJQTVyME5tcjTSAa4BQVVfeXFMTnBvbkdMb3RDM0VOdXlDaW1wVzh0VHFDOFhyYkZyMDZldkg4V3ZxTjZZRTMzV2tETXNyUmE0MFhJQS1QZUxvV29QZjVhdDYxdXBsVE5vLVRJd0UtU2N5ak9td0ZyU1JUTlpvQjBwUG04R3pJRERlZHgwNnpSdW1wTHBZcUpVNEhyQ1dUbm9vQkREVnh6TkhTQW9PN3JsTGlIZFl5SE1USmxIazV1djR3?oc=5"
+        }
+      ],
+      "company_id": "spacex",
+      "company_name": "SpaceX",
+      "event_id": "3329b7e8f5f0c4da",
+      "event_label": "其他动态",
+      "event_type": "other",
+      "headline": "Chilean astronomers warn SpaceX satellite goal threatens research - upi",
+      "importance_score": 47,
+      "latest_at": "2026-12-08T16:09:41Z",
+      "latest_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdWpxMUxMWWdaaFEzZE42b1VCYjllVjdQbkR3Z2w1MkVGc1F0Yk9JUFVLMGU4aHZKMzhRZEZmejhtY1FZaDJseDZVYVdUN0JkbXdqQUF5SzRUalJUUkxHdnJUS2EtRm5QVnl4T2F6WGRvbkhXdlphM3pPbE84a29jaEhCM09rZEtLeFVWejVpd2k5cUYwYmRnLXJub0xxdWtJQTVyME5tcjTSAa4BQVVfeXFMTnBvbkdMb3RDM0VOdXlDaW1wVzh0VHFDOFhyYkZyMDZldkg4V3ZxTjZZRTMzV2tETXNyUmE0MFhJQS1QZUxvV29QZjVhdDYxdXBsVE5vLVRJd0UtU2N5ak9td0ZyU1JUTlpvQjBwUG04R3pJRERlZHgwNnpSdW1wTHBZcUpVNEhyQ1dUbm9vQkREVnh6TkhTQW9PN3JsTGlIZFl5SE1USmxIazV1djR3?oc=5",
+      "source_count": 1,
+      "source_names": [
+        "upi"
+      ],
+      "started_at": "2026-12-08T16:09:41Z",
+      "summary": "SpaceX的其他动态事件，已汇集 1 篇报道、1 个来源。"
+    },
+    {
+      "article_count": 1,
+      "articles": [
+        {
+          "date_is_inferred": false,
+          "id": "d745c0d199430318",
+          "published_at": "2026-12-08T14:04:04Z",
+          "source_name": "shattered.io",
+          "title": "SpaceX & Blue Origin Bet on -162°C LNG Rocket Fuel - shattered.io",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSmxlT0xpRGlRVjEtMFVOUzFkdFpXdmhvWndhbld0c0wyQm1zelVnelEtSUFXb3pEcE9vdlk0V25LcUw3TFM3N3ExcmRXenNGN0hwMTVMb0J0NEpGa0Z4Z1laUHY1ZDVob29mcklEcG1rTWdsSmtQXzVZd3lxa3FKNEFSMmNyZ0N4M25ORDlkZHBCVDZK?oc=5"
+        }
+      ],
+      "company_id": "blue_origin",
+      "company_name": "Blue Origin",
+      "event_id": "b58c5a6140f65e9c",
+      "event_label": "其他动态",
+      "event_type": "other",
+      "headline": "SpaceX & Blue Origin Bet on -162°C LNG Rocket Fuel - shattered.io",
+      "importance_score": 47,
+      "latest_at": "2026-12-08T14:04:04Z",
+      "latest_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSmxlT0xpRGlRVjEtMFVOUzFkdFpXdmhvWndhbld0c0wyQm1zelVnelEtSUFXb3pEcE9vdlk0V25LcUw3TFM3N3ExcmRXenNGN0hwMTVMb0J0NEpGa0Z4Z1laUHY1ZDVob29mcklEcG1rTWdsSmtQXzVZd3lxa3FKNEFSMmNyZ0N4M25ORDlkZHBCVDZK?oc=5",
+      "source_count": 1,
+      "source_names": [
+        "shattered.io"
+      ],
+      "started_at": "2026-12-08T14:04:04Z",
+      "summary": "Blue Origin的其他动态事件，已汇集 1 篇报道、1 个来源。"
+    },
+    {
+      "article_count": 1,
+      "articles": [
+        {
+          "date_is_inferred": false,
+          "id": "848a02fbe0039ac4",
+          "published_at": "2026-12-08T13:26:00Z",
+          "source_name": "经济观察网",
+          "title": "星河动力夏东坤：标准体系落地，加速可重复使用火箭研发与复检 - 经济观察网",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5XN2xPWDV0a2VrbHJuMXpRSTd3TC0wS3c3NUdpc0c1OHBQQ2tQdWdIRXFpa0ozUERVbDNYNUxzUDVBbnN6VWltVWVjVXl5R0NGSU9reENzX3k?oc=5"
+        }
+      ],
+      "company_id": "galactic_energy",
+      "company_name": "星河动力",
+      "event_id": "07e18ed4bbe7e217",
+      "event_label": "产品与产能",
+      "event_type": "product",
+      "headline": "星河动力夏东坤：标准体系落地，加速可重复使用火箭研发与复检 - 经济观察网",
+      "importance_score": 47,
+      "latest_at": "2026-12-08T13:26:00Z",
+      "latest_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5XN2xPWDV0a2VrbHJuMXpRSTd3TC0wS3c3NUdpc0c1OHBQQ2tQdWdIRXFpa0ozUERVbDNYNUxzUDVBbnN6VWltVWVjVXl5R0NGSU9reENzX3k?oc=5",
+      "source_count": 1,
+      "source_names": [
+        "经济观察网"
+      ],
+      "started_at": "2026-12-08T13:26:00Z",
+      "summary": "星河动力的产品与产能事件，已汇集 1 篇报道、1 个来源。"
+    },
+    {
+      "article_count": 1,
+      "articles": [
+        {
+          "date_is_inferred": false,
+          "id": "1db442432e19dd84",
+          "published_at": "2026-12-08T12:10:11Z",
+          "source_name": "Axios",
+          "title": "Blue Origin's $10B push could fuel a rocket engine boom in Huntsville - Axios",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObWpxVkNJT0NZQUVoTnBxSWhNMmRMUEYtcy0ydkw0bjdYQ1hPSURfeHk4MktwM3VoWGhGd09vV3p6dmpNeFFhYkh5RFY2MFIwWmFfYlYzekZxM1hzcnpFOTIyTkViTWVwX2Y2Q3Z1aHNoSll2UjlTNkY4ZlUzMlRjWTVBTWF0NWo3LW5reTZHLUJ0RkhsbXdtZDd5cnBiOV9MOVFFMmNBSTBBc1B0?oc=5"
+        }
+      ],
+      "company_id": "blue_origin",
+      "company_name": "Blue Origin",
+      "event_id": "8a524899d60ef9b5",
+      "event_label": "其他动态",
+      "event_type": "other",
+      "headline": "Blue Origin's $10B push could fuel a rocket engine boom in Huntsville - Axios",
+      "importance_score": 47,
+      "latest_at": "2026-12-08T12:10:11Z",
+      "latest_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObWpxVkNJT0NZQUVoTnBxSWhNMmRMUEYtcy0ydkw0bjdYQ1hPSURfeHk4MktwM3VoWGhGd09vV3p6dmpNeFFhYkh5RFY2MFIwWmFfYlYzekZxM1hzcnpFOTIyTkViTWVwX2Y2Q3Z1aHNoSll2UjlTNkY4ZlUzMlRjWTVBTWF0NWo3LW5reTZHLUJ0RkhsbXdtZDd5cnBiOV9MOVFFMmNBSTBBc1B0?oc=5",
+      "source_count": 1,
+      "source_names": [
+        "Axios"
+      ],
+      "started_at": "2026-12-08T12:10:11Z",
+      "summary": "Blue Origin的其他动态事件，已汇集 1 篇报道、1 个来源。"
+    },
+    {
+      "article_count": 1,
+      "articles": [
+        {
+          "date_is_inferred": false,
+          "id": "7e0f7a817481293c",
+          "published_at": "2026-12-08T11:00:00Z",
+          "source_name": "satnews.com",
+          "title": "SpaceX Is Buying Its Way Into Wireless. Carriers Say Few Will Pay for Satellite Service.",
+          "url": "https://satnews.com/2026/12/08/spacex-is-buying-its-way-into-wireless-carriers-say-few-will-pay-for-satellite-service"
+        }
+      ],
+      "company_id": "spacex",
+      "company_name": "SpaceX",
+      "event_id": "c4eb6c17d789a984",
+      "event_label": "监管与政策",
+      "event_type": "regulation",
+      "headline": "SpaceX Is Buying Its Way Into Wireless. Carriers Say Few Will Pay for Satellite Service.",
+      "importance_score": 59,
+      "latest_at": "2026-12-08T11:00:00Z",
+      "latest_url": "https://satnews.com/2026/12/08/spacex-is-buying-its-way-into-wireless-carriers-say-few-will-pay-for-satellite-service",
+      "source_count": 1,
+      "source_names": [
+        "satnews.com"
+      ],
+      "started_at": "2026-12-08T11:00:00Z",
+      "summary": "SpaceX的监管与政策事件，已汇集 1 篇报道、1 个来源。"
+    },
+    {
+      "article_count": 1,
+      "articles": [
+        {
+          "date_is_inferred": false,
+          "id": "1e0996f688871856",
+          "published_at": "2026-12-08T09:59:42Z",
+          "source_name": "FlightGlobal",
+          "title": "BE-7 engine for New Glenn third stage undergoes long-burn tests - FlightGlobal",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQS24zeVhQZDZGZW5KcmZYQ1RreGxGSDNxRWR3VENfQWppTzBTWnZPN2xPUTVycHBQbS11YXBJY2NUTDVya0VGVllRZDNucmpJYmZONEluXzVpRjY4NVlfTGRRbWZXUHVScDlzQWNPYWZNb1lnZFRHRXNFTkhvaU1zNXFsQXZpd3lZa1JGWHBPZVlDY19NdUtsOHBfWTRqcWNmTC1rcTZZSEQxQXc?oc=5"
+        }
+      ],
+      "company_id": "blue_origin",
+      "company_name": "Blue Origin",
+      "event_id": "a5744d5096b5b99e",
+      "event_label": "其他动态",
+      "event_type": "other",
+      "headline": "BE-7 engine for New Glenn third stage undergoes long-burn tests - FlightGlobal",
+      "importance_score": 47,
+      "latest_at": "2026-12-08T09:59:42Z",
+      "latest_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQS24zeVhQZDZGZW5KcmZYQ1RreGxGSDNxRWR3VENfQWppTzBTWnZPN2xPUTVycHBQbS11YXBJY2NUTDVya0VGVllRZDNucmpJYmZONEluXzVpRjY4NVlfTGRRbWZXUHVScDlzQWNPYWZNb1lnZFRHRXNFTkhvaU1zNXFsQXZpd3lZa1JGWHBPZVlDY19NdUtsOHBfWTRqcWNmTC1rcTZZSEQxQXc?oc=5",
+      "source_count": 1,
+      "source_names": [
+        "FlightGlobal"
+      ],
+      "started_at": "2026-12-08T09:59:42Z",
+      "summary": "Blue Origin的其他动态事件，已汇集 1 篇报道、1 个来源。"
+    },
+    {
+      "article_count": 1,
+      "articles": [
+        {
+          "date_is_inferred": false,
+          "id": "8809ae72fe9c79c6",
+          "published_at": "2026-12-08T07:16:02Z",
+          "source_name": "Sohu",
+          "title": "中国版“星链”来了？2026珠海航展看千帆星座与太空算力新进展 - Sohu",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRGI1bUwtTkpkdUgydDZmdVg3WmFzeDhFMHZIZVpRSHR5bVFwNnpvX2Jlb3hNOThCU1E0NU43S25VSEVxQktka0ZybF9NVnRzVWxuRGdIMV82U2gxekNWdGNWWW80RnBLUGFHZElPWkRmU0FiRUdvR3dGZ3hoMWhJRURmWGhRUGEw?oc=5"
+        }
+      ],
+      "company_id": "yuanxin_satellite",
+      "company_name": "垣信卫星",
+      "event_id": "434eeaf0d9ed3285",
+      "event_label": "其他动态",
+      "event_type": "other",
+      "headline": "中国版“星链”来了？2026珠海航展看千帆星座与太空算力新进展 - Sohu",
+      "importance_score": 47,
+      "latest_at": "2026-12-08T07:16:02Z",
+      "latest_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRGI1bUwtTkpkdUgydDZmdVg3WmFzeDhFMHZIZVpRSHR5bVFwNnpvX2Jlb3hNOThCU1E0NU43S25VSEVxQktka0ZybF9NVnRzVWxuRGdIMV82U2gxekNWdGNWWW80RnBLUGFHZElPWkRmU0FiRUdvR3dGZ3hoMWhJRURmWGhRUGEw?oc=5",
+      "source_count": 1,
+      "source_names": [
+        "Sohu"
+      ],
+      "started_at": "2026-12-08T07:16:02Z",
+      "summary": "垣信卫星的其他动态事件，已汇集 1 篇报道、1 个来源。"
+    },
+    {
+      "article_count": 1,
+      "articles": [
+        {
+          "date_is_inferred": false,
+          "id": "72fbbb7815864706",
+          "published_at": "2026-12-08T06:15:00Z",
+          "source_name": "bing.com",
+          "title": "Some Missouri and Kansas Starlink customers could see bills jump as SpaceX tests dynamic pricing",
+          "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b183baf04fb4c5c87ac47954886570c&url=https%3A%2F%2Fwww.msn.com%2Fen-us%2Fnews%2Fother%2Fsome-missouri-and-kansas-starlink-customers-could-see-bills-jump-as-spacex-tests-dynamic-pricing%2Far-AA2j77uS&c=2963231807589254256&mkt=en-us"
+        }
+      ],
+      "company_id": "spacex",
+      "company_name": "SpaceX",
+      "event_id": "4e9c51bae41cccfa",
+      "event_label": "其他动态",
+      "event_type": "other",
+      "headline": "Some Missouri and Kansas Starlink customers could see bills jump as SpaceX tests dynamic pricing",
+      "importance_score": 47,
+      "latest_at": "2026-12-08T06:15:00Z",
+      "latest_url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b183baf04fb4c5c87ac47954886570c&url=https%3A%2F%2Fwww.msn.com%2Fen-us%2Fnews%2Fother%2Fsome-missouri-and-kansas-starlink-customers-could-see-bills-jump-as-spacex-tests-dynamic-pricing%2Far-AA2j77uS&c=2963231807589254256&mkt=en-us",
+      "source_count": 1,
+      "source_names": [
+        "bing.com"
+      ],
+      "started_at": "2026-12-08T06:15:00Z",
+      "summary": "SpaceX的其他动态事件，已汇集 1 篇报道、1 个来源。"
+    },
+    {
+      "article_count": 5,
+      "articles": [
+        {
+          "date_is_inferred": false,
+          "id": "b5adb938d55f92b8",
+          "published_at": "2026-12-08T03:35:00Z",
+          "source_name": "bing.com",
+          "title": "Starlink Offers Tesla Owners a $99 Mini Through December 31. SpaceX Is Already Selling to Tesla’s Base",
+          "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b183baf04fb4c5c87ac47954886570c&url=https%3A%2F%2Ffinance.yahoo.com%2Ftechnology%2Farticles%2Fstarlink-offers-tesla-owners-99-113518819.html&c=8568971295121858103&mkt=en-us"
+        },
+        {
+          "date_is_inferred": false,
+          "id": "bf9698f93ffe0da7",
+          "published_at": "2026-12-06T09:06:00Z",
+          "source_name": "bing.com",
+          "title": "Tesla now markets SpaceX’s Starlink to owners with a $99 Mini deal",
+          "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b16ef6cef5143ddbb5a99ee8320a072&url=https%3A%2F%2Felectrek.co%2F2026%2F12%2F06%2Ftesla-spacex-starlink-mini-owner-offer%2F&c=15279496757375682345&mkt=en-us"
+        },
+        {
+          "date_is_inferred": false,
+          "id": "b5c22ec400139cb7",
+          "published_at": "2026-12-06T09:06:00Z",
+          "source_name": "bing.com",
+          "title": "Tesla now markets SpaceX’s Starlink to owners with a $99 Mini deal",
+          "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b183baf04fb4c5c87ac47954886570c&url=https%3A%2F%2Felectrek.co%2F2026%2F12%2F06%2Ftesla-spacex-starlink-mini-owner-offer%2F&c=15279496757375682345&mkt=en-us"
+        },
+        {
+          "date_is_inferred": false,
+          "id": "66819cfcea863fc4",
+          "published_at": "2026-12-06T09:06:00Z",
+          "source_name": "bing.com",
+          "title": "Tesla now markets SpaceX’s Starlink to owners with a $99 Mini deal",
+          "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b15f2936a784549a22f9e4046fe4c65&url=https%3A%2F%2Felectrek.co%2F2026%2F12%2F06%2Ftesla-spacex-starlink-mini-owner-offer%2F&c=15279496757375682345&mkt=en-us"
+        },
+        {
+          "date_is_inferred": false,
+          "id": "4969f519d6a6a954",
+          "published_at": "2026-12-06T09:06:00Z",
+          "source_name": "bing.com",
+          "title": "Tesla now markets SpaceX’s Starlink to owners with a $99 Mini deal",
+          "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b163a4505594445ac495f11cf80eb85&url=https%3A%2F%2Felectrek.co%2F2026%2F12%2F06%2Ftesla-spacex-starlink-mini-owner-offer%2F&c=15279496757375682345&mkt=en-us"
+        }
+      ],
+      "company_id": "spacex",
+      "company_name": "SpaceX",
+      "event_id": "1fffc5d65877fe89",
+      "event_label": "其他动态",
+      "event_type": "other",
+      "headline": "Starlink Offers Tesla Owners a $99 Mini Through December 31. SpaceX Is Already Selling to Tesla’s Base",
+      "importance_score": 79,
+      "latest_at": "2026-12-08T03:35:00Z",
+      "latest_url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b183baf04fb4c5c87ac47954886570c&url=https%3A%2F%2Ffinance.yahoo.com%2Ftechnology%2Farticles%2Fstarlink-offers-tesla-owners-99-113518819.html&c=8568971295121858103&mkt=en-us",
+      "source_count": 1,
+      "source_names": [
+        "bing.com"
+      ],
+      "started_at": "2026-12-06T09:06:00Z",
+      "summary": "SpaceX的其他动态事件，已汇集 5 篇报道、1 个来源。"
+    },
+    {
+      "article_count": 1,
+      "articles": [
+        {
+          "date_is_inferred": false,
+          "id": "37451de90fbd6d4e",
+          "published_at": "2026-12-08T02:23:39Z",
+          "source_name": "金融界",
+          "title": "微纳星空联合南京航空航天大学共建国家级商业航天中试验证平台 - 金融界",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBIbDdOX2RVSncyTGZpbUZ0VGFKdDZDY2ljMF9COGpPUjYxOW1idlo0QWFWdGJZT1hCWGx4Q3VYdzZHOEZEQlFmTlJXY2hMZmc5TVJLZGtvTmhJbzljQkVVb2lNQUNQdw?oc=5"
+        }
+      ],
+      "company_id": "minospace",
+      "company_name": "微纳星空",
+      "event_id": "e3c2c468824d27d1",
+      "event_label": "其他动态",
+      "event_type": "other",
+      "headline": "微纳星空联合南京航空航天大学共建国家级商业航天中试验证平台 - 金融界",
+      "importance_score": 47,
+      "latest_at": "2026-12-08T02:23:39Z",
+      "latest_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBIbDdOX2RVSncyTGZpbUZ0VGFKdDZDY2ljMF9COGpPUjYxOW1idlo0QWFWdGJZT1hCWGx4Q3VYdzZHOEZEQlFmTlJXY2hMZmc5TVJLZGtvTmhJbzljQkVVb2lNQUNQdw?oc=5",
+      "source_count": 1,
+      "source_names": [
+        "金融界"
+      ],
+      "started_at": "2026-12-08T02:23:39Z",
+      "summary": "微纳星空的其他动态事件，已汇集 1 篇报道、1 个来源。"
+    },
+    {
+      "article_count": 2,
+      "articles": [
+        {
+          "date_is_inferred": false,
+          "id": "a1d820288f2cbbce",
+          "published_at": "2026-12-08T02:02:00Z",
+          "source_name": "bing.com",
+          "title": "Blue Origin Secures $10B, Valuation Tops $140B in First Funding Round",
+          "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b183bb7314444d29d07382a78b9a5bc&url=https%3A%2F%2Fwww.govconwire.com%2Farticles%2Fblue-origin-secures-10b-first-funding-round&c=8200959194261137103&mkt=en-us"
+        },
+        {
+          "date_is_inferred": false,
+          "id": "31d6ef6530c539c7",
+          "published_at": "2026-12-07T09:01:46Z",
+          "source_name": "bing.com",
+          "title": "Blue Origin raises $10B at valuation north of $140B in first outside funding round",
+          "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b16ef74752b4fe8afcee9fa9f342a00&url=https%3A%2F%2Fwww.msn.com%2Fen-us%2Fmoney%2Feconomy%2Fblue-origin-raises-10b-at-valuation-north-of-140b-in-first-outside-funding-round%2Far-AA2j2VGw&c=5348376474845421649&mkt=en-us"
+        }
+      ],
+      "company_id": "blue_origin",
+      "company_name": "Blue Origin",
+      "event_id": "83fb47526edce953",
+      "event_label": "股价与资本市场",
+      "event_type": "market",
+      "headline": "Blue Origin Secures $10B, Valuation Tops $140B in First Funding Round",
+      "importance_score": 55,
+      "latest_at": "2026-12-08T02:02:00Z",
+      "latest_url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b183bb7314444d29d07382a78b9a5bc&url=https%3A%2F%2Fwww.govconwire.com%2Farticles%2Fblue-origin-secures-10b-first-funding-round&c=8200959194261137103&mkt=en-us",
+      "source_count": 1,
+      "source_names": [
+        "bing.com"
+      ],
+      "started_at": "2026-12-07T09:01:46Z",
+      "summary": "Blue Origin的股价与资本市场事件，已汇集 2 篇报道、1 个来源。"
+    },
     {
       "article_count": 1,
       "articles": [
@@ -83,7 +496,7 @@
       "summary": "Blue Origin的股价与资本市场事件，已汇集 2 篇报道、2 个来源。"
     },
     {
-      "article_count": 9,
+      "article_count": 11,
       "articles": [
         {
           "date_is_inferred": false,
@@ -100,6 +513,14 @@
           "source_name": "GeekWire",
           "title": "Blue Origin raises $10B in its first outside funding round, with Amazon among the investors - GeekWire",
           "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNaVdrLUl6UkpyVTEyRTdpNTFVaDJSX2plYmdCQ3o5V0JRZnZfTFJtenNsdng2Wm03Q2ZCYTZ4Sk9KbWRTemI4eGViQldoZkZqbDd2UzhpaEZMbVpuSmc3M2RCc0xIZ1hUR0huT3F5dnNaUkpyRWk0ZXlCVEpRU0ZZQzVoaUlYMS1BT1h3MVI2b0tBUEUzcHUxWTIyQUlQb1dZM0VKbWJRR1ZGcUV1c0pSZC12bEFHdERBSjRoaQ?oc=5"
+        },
+        {
+          "date_is_inferred": false,
+          "id": "231ee63b847afe9e",
+          "published_at": "2026-12-07T16:01:00Z",
+          "source_name": "bing.com",
+          "title": "Jeff Bezos’ Blue Origin raises $10B+ in first outside funding round",
+          "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b183bb7314444d29d07382a78b9a5bc&url=https%3A%2F%2Fsiliconangle.com%2F2026%2F12%2F07%2Fjeff-bezos-blue-origin-raises-10b-in-first-outside-funding-round%2F&c=11659795819152871972&mkt=en-us"
         },
         {
           "date_is_inferred": false,
@@ -143,6 +564,14 @@
         },
         {
           "date_is_inferred": false,
+          "id": "3b6e7e6f32f82fdc",
+          "published_at": "2026-12-07T05:19:00Z",
+          "source_name": "bing.com",
+          "title": "Kent-based Blue Origin raises over $10B in external funding",
+          "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b183bb7314444d29d07382a78b9a5bc&url=https%3A%2F%2Fwww.seattleweekly.com%2F2026%2F12%2F07%2Fkent-based-blue-origin-raises-over-10b-in-external-funding%2F&c=11250969960169974107&mkt=en-us"
+        },
+        {
+          "date_is_inferred": false,
           "id": "6c7f7a4aa3157a2b",
           "published_at": "2026-12-07T03:09:00Z",
           "source_name": "bing.com",
@@ -177,7 +606,7 @@
         "bing.com"
       ],
       "started_at": "2026-12-06T16:00:00Z",
-      "summary": "Blue Origin的融资事件，已汇集 9 篇报道、6 个来源。"
+      "summary": "Blue Origin的融资事件，已汇集 11 篇报道、6 个来源。"
     },
     {
       "article_count": 4,
@@ -209,7 +638,7 @@
         {
           "date_is_inferred": false,
           "id": "4a4eaa86c146390a",
-          "published_at": "2026-12-06T09:00:00Z",
+          "published_at": "2026-12-06T09:02:47Z",
           "source_name": "CBC",
           "title": "Allowing SpaceX to put 1 million satellites in orbit threatens our environment and our safety, experts say - CBC",
           "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONUo3UXR3OEo2QWVRcmZjY1REbU94cEVaeFNJaGUwZXY1SVJ0bzh6V29RRVNYOG5kb2pXR2U1d2hXNE5KVnFJMGV6YmFnSXVCLWVTWmVtWVJ6bGhkWlVYQzctN0t2ZDJNc1NrOU14M205dnJoTW40REsxREtHc2NDOWE4ZWpVQjA?oc=5"
@@ -231,7 +660,7 @@
         "Space",
         "space.com"
       ],
-      "started_at": "2026-12-06T09:00:00Z",
+      "started_at": "2026-12-06T09:02:47Z",
       "summary": "SpaceX的发射与试验事件，已汇集 4 篇报道、4 个来源。"
     },
     {
@@ -319,7 +748,7 @@
       "summary": "SpaceX的发射与试验事件，已汇集 1 篇报道、1 个来源。"
     },
     {
-      "article_count": 2,
+      "article_count": 3,
       "articles": [
         {
           "date_is_inferred": false,
@@ -328,6 +757,14 @@
           "source_name": "Spaceflight Now",
           "title": "Live coverage: SpaceX Falcon 9 launch kicks off constellation renewal for satellite internet rival, Eutelsat",
           "url": "https://spaceflightnow.com/2026/12/07/live-coverage-spacex-falcon-9-launch-kicks-off-constellation-renewal-for-satellite-internet-rival-eutelsat"
+        },
+        {
+          "date_is_inferred": false,
+          "id": "d707c73df7c756bf",
+          "published_at": "2026-12-07T02:50:00Z",
+          "source_name": "bing.com",
+          "title": "Falcon 9 kicks off OneWeb’s fleet renewal",
+          "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b183bb04ade4b598ecac221a12ebd93&url=https%3A%2F%2Fwww.astronomy.com%2Fwhats-launching-this-week%2Ffalcon-9-kicks-off-onewebs-fleet-renewal%2F&c=6980513017278662638&mkt=en-us"
         },
         {
           "date_is_inferred": false,
@@ -344,7 +781,7 @@
       "event_label": "发射与试验",
       "event_type": "launch",
       "headline": "Live coverage: SpaceX Falcon 9 launch kicks off constellation renewal for satellite internet rival, Eutelsat",
-      "importance_score": 71,
+      "importance_score": 79,
       "latest_at": "2026-12-07T15:08:07Z",
       "latest_url": "https://spaceflightnow.com/2026/12/07/live-coverage-spacex-falcon-9-launch-kicks-off-constellation-renewal-for-satellite-internet-rival-eutelsat",
       "source_count": 2,
@@ -353,7 +790,7 @@
         "bing.com"
       ],
       "started_at": "2026-12-07T02:50:00Z",
-      "summary": "SpaceX的发射与试验事件，已汇集 2 篇报道、2 个来源。"
+      "summary": "SpaceX的发射与试验事件，已汇集 3 篇报道、2 个来源。"
     },
     {
       "article_count": 1,
@@ -496,8 +933,16 @@
       "summary": "SpaceX的其他动态事件，已汇集 1 篇报道、1 个来源。"
     },
     {
-      "article_count": 1,
+      "article_count": 2,
       "articles": [
+        {
+          "date_is_inferred": false,
+          "id": "d7f688ca2710c555",
+          "published_at": "2026-12-07T11:49:46Z",
+          "source_name": "bing.com",
+          "title": "Verizon's CEO jabs SpaceX over Starlink 'surge pricing'",
+          "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b183baf04fb4c5c87ac47954886570c&url=https%3A%2F%2Fwww.msn.com%2Fen-us%2Ftechnology%2Ftech-companies%2Fverizon-s-ceo-jabs-spacex-over-starlink-surge-pricing%2Far-AA2j5M5i&c=13769248831168904326&mkt=en-us"
+        },
         {
           "date_is_inferred": false,
           "id": "9bb07913a912d7b2",
@@ -512,16 +957,16 @@
       "event_id": "225df575dc5bef20",
       "event_label": "其他动态",
       "event_type": "other",
-      "headline": "Verizon's CEO Jabs SpaceX Over Starlink 'Surge Pricing'",
-      "importance_score": 47,
-      "latest_at": "2026-12-07T11:49:00Z",
-      "latest_url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b179a96d5004935bdbc8bb111e9610e&url=https%3A%2F%2Fwww.pcmag.com%2Fnews%2Fverizons-ceo-jabs-spacex-over-starlink-surge-pricing&c=8714734011881384288&mkt=en-us",
+      "headline": "Verizon's CEO jabs SpaceX over Starlink 'surge pricing'",
+      "importance_score": 55,
+      "latest_at": "2026-12-07T11:49:46Z",
+      "latest_url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b183baf04fb4c5c87ac47954886570c&url=https%3A%2F%2Fwww.msn.com%2Fen-us%2Ftechnology%2Ftech-companies%2Fverizon-s-ceo-jabs-spacex-over-starlink-surge-pricing%2Far-AA2j5M5i&c=13769248831168904326&mkt=en-us",
       "source_count": 1,
       "source_names": [
         "bing.com"
       ],
       "started_at": "2026-12-07T11:49:00Z",
-      "summary": "SpaceX的其他动态事件，已汇集 1 篇报道、1 个来源。"
+      "summary": "SpaceX的其他动态事件，已汇集 2 篇报道、1 个来源。"
     },
     {
       "article_count": 2,
@@ -560,7 +1005,7 @@
       "summary": "Blue Origin的股价与资本市场事件，已汇集 2 篇报道、1 个来源。"
     },
     {
-      "article_count": 2,
+      "article_count": 3,
       "articles": [
         {
           "date_is_inferred": false,
@@ -577,6 +1022,14 @@
           "source_name": "bing.com",
           "title": "Blue Origin’s BE-4 Engine Gimble At Full Power During Hotfire Test",
           "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b179a9ed61c46dfbf33e963bec31657&url=https%3A%2F%2Fwww.msn.com%2Fen-us%2Fnews%2Fother%2Fblue-origin-s-be-4-engine-gimble-at-full-power-during-hotfire-test%2Fvi-AA2j2TjT&c=9660205715303434678&mkt=en-us"
+        },
+        {
+          "date_is_inferred": false,
+          "id": "5e5b7410b45f75cd",
+          "published_at": "2026-12-07T09:02:07Z",
+          "source_name": "bing.com",
+          "title": "Blue Origin’s BE-4 Engine Gimble At Full Power During Hotfire Test",
+          "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b183bb89c244a29b996353289d06f5b&url=https%3A%2F%2Fwww.msn.com%2Fen-us%2Fnews%2Fother%2Fblue-origin-s-be-4-engine-gimble-at-full-power-during-hotfire-test%2Fvi-AA2j2TjT&c=9660205715303434678&mkt=en-us"
         }
       ],
       "company_id": "blue_origin",
@@ -585,7 +1038,7 @@
       "event_label": "其他动态",
       "event_type": "other",
       "headline": "Blue Origin’s BE-4 Engine Gimble At Full Power During Hotfire Test",
-      "importance_score": 55,
+      "importance_score": 63,
       "latest_at": "2026-12-07T09:02:07Z",
       "latest_url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b16ef746fb0456fa0eda7ca70b1d5e7&url=https%3A%2F%2Fwww.msn.com%2Fen-us%2Fnews%2Fother%2Fblue-origin-s-be-4-engine-gimble-at-full-power-during-hotfire-test%2Fvi-AA2j2TjT&c=9660205715303434678&mkt=en-us",
       "source_count": 1,
@@ -593,35 +1046,7 @@
         "bing.com"
       ],
       "started_at": "2026-12-07T09:02:07Z",
-      "summary": "Blue Origin的其他动态事件，已汇集 2 篇报道、1 个来源。"
-    },
-    {
-      "article_count": 1,
-      "articles": [
-        {
-          "date_is_inferred": false,
-          "id": "31d6ef6530c539c7",
-          "published_at": "2026-12-07T09:01:46Z",
-          "source_name": "bing.com",
-          "title": "Blue Origin raises $10B at valuation north of $140B in first outside funding round",
-          "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b16ef74752b4fe8afcee9fa9f342a00&url=https%3A%2F%2Fwww.msn.com%2Fen-us%2Fmoney%2Feconomy%2Fblue-origin-raises-10b-at-valuation-north-of-140b-in-first-outside-funding-round%2Far-AA2j2VGw&c=5348376474845421649&mkt=en-us"
-        }
-      ],
-      "company_id": "blue_origin",
-      "company_name": "Blue Origin",
-      "event_id": "a9fae7d194b4b40f",
-      "event_label": "股价与资本市场",
-      "event_type": "market",
-      "headline": "Blue Origin raises $10B at valuation north of $140B in first outside funding round",
-      "importance_score": 47,
-      "latest_at": "2026-12-07T09:01:46Z",
-      "latest_url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b16ef74752b4fe8afcee9fa9f342a00&url=https%3A%2F%2Fwww.msn.com%2Fen-us%2Fmoney%2Feconomy%2Fblue-origin-raises-10b-at-valuation-north-of-140b-in-first-outside-funding-round%2Far-AA2j2VGw&c=5348376474845421649&mkt=en-us",
-      "source_count": 1,
-      "source_names": [
-        "bing.com"
-      ],
-      "started_at": "2026-12-07T09:01:46Z",
-      "summary": "Blue Origin的股价与资本市场事件，已汇集 1 篇报道、1 个来源。"
+      "summary": "Blue Origin的其他动态事件，已汇集 3 篇报道、1 个来源。"
     },
     {
       "article_count": 1,
@@ -688,7 +1113,7 @@
       "summary": "中科宇航的其他动态事件，已汇集 2 篇报道、1 个来源。"
     },
     {
-      "article_count": 1,
+      "article_count": 2,
       "articles": [
         {
           "date_is_inferred": false,
@@ -697,6 +1122,14 @@
           "source_name": "bing.com",
           "title": "Blue Origin pulls in over $10 billion from Nvidia, OpenAI and others in bid to challenge SpaceX",
           "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b179a9ea6b74ea3bf2c03c50bc0c598&url=https%3A%2F%2Fwww.msn.com%2Fen-us%2Ftechnology%2Ftech-companies%2Fblue-origin-pulls-in-over-10-billion-from-nvidia-openai-and-others-in-bid-to-challenge-spacex%2Far-AA2j29FG&c=1543417710114987743&mkt=en-us"
+        },
+        {
+          "date_is_inferred": false,
+          "id": "5cf6c69d8a41e368",
+          "published_at": "2026-12-07T06:37:00Z",
+          "source_name": "bing.com",
+          "title": "Blue Origin pulls in over $10 billion from Nvidia, OpenAI and others in bid to challenge SpaceX",
+          "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b183bb7314444d29d07382a78b9a5bc&url=https%3A%2F%2Fwww.msn.com%2Fen-us%2Ftechnology%2Ftech-companies%2Fblue-origin-pulls-in-over-10-billion-from-nvidia-openai-and-others-in-bid-to-challenge-spacex%2Far-AA2j29FG&c=1543417710114987743&mkt=en-us"
         }
       ],
       "company_id": "blue_origin",
@@ -705,7 +1138,7 @@
       "event_label": "融资",
       "event_type": "financing",
       "headline": "Blue Origin pulls in over $10 billion from Nvidia, OpenAI and others in bid to challenge SpaceX",
-      "importance_score": 59,
+      "importance_score": 67,
       "latest_at": "2026-12-07T06:37:00Z",
       "latest_url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b179a9ea6b74ea3bf2c03c50bc0c598&url=https%3A%2F%2Fwww.msn.com%2Fen-us%2Ftechnology%2Ftech-companies%2Fblue-origin-pulls-in-over-10-billion-from-nvidia-openai-and-others-in-bid-to-challenge-spacex%2Far-AA2j29FG&c=1543417710114987743&mkt=en-us",
       "source_count": 1,
@@ -713,10 +1146,10 @@
         "bing.com"
       ],
       "started_at": "2026-12-07T06:37:00Z",
-      "summary": "Blue Origin的融资事件，已汇集 1 篇报道、1 个来源。"
+      "summary": "Blue Origin的融资事件，已汇集 2 篇报道、1 个来源。"
     },
     {
-      "article_count": 22,
+      "article_count": 23,
       "articles": [
         {
           "date_is_inferred": false,
@@ -749,6 +1182,14 @@
           "source_name": "bing.com",
           "title": "SpaceX’s Falcon 9 carried 2 radar satellites each for MDA and ICEYE in a mystery launch",
           "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b163a46a6194b4fba33a982ec4fc27a&url=https%3A%2F%2Fwww.msn.com%2Fen-us%2Fnews%2Fother%2Fspacex-s-falcon-9-carried-2-radar-satellites-each-for-mda-and-iceye-in-a-mystery-launch%2Far-AA2iYUzk&c=6557914932361818084&mkt=en-us"
+        },
+        {
+          "date_is_inferred": false,
+          "id": "9e1b67930a6c0129",
+          "published_at": "2026-12-06T12:55:00Z",
+          "source_name": "bing.com",
+          "title": "SpaceX’s Falcon 9 carried 2 radar satellites each for MDA and ICEYE in a mystery launch",
+          "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b183bb04ade4b598ecac221a12ebd93&url=https%3A%2F%2Fwww.msn.com%2Fen-us%2Ftechnology%2Fspace-exploration%2Fspacex-s-falcon-9-carried-2-radar-satellites-each-for-mda-and-iceye-in-a-mystery-launch%2Far-AA2iYUzk&c=8107734809311125312&mkt=en-us"
         },
         {
           "date_is_inferred": false,
@@ -916,10 +1357,10 @@
         "spaceq.ca"
       ],
       "started_at": "2026-12-04T07:25:00Z",
-      "summary": "SpaceX的发射与试验事件，已汇集 22 篇报道、8 个来源。"
+      "summary": "SpaceX的发射与试验事件，已汇集 23 篇报道、8 个来源。"
     },
     {
-      "article_count": 2,
+      "article_count": 3,
       "articles": [
         {
           "date_is_inferred": false,
@@ -928,6 +1369,14 @@
           "source_name": "bing.com",
           "title": "Jeff Bezos' Blue Origin raises $10 billion as it tries to catch up with Elon Musk's SpaceX",
           "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b179a9ea6b74ea3bf2c03c50bc0c598&url=https%3A%2F%2Fwww.msn.com%2Fen-us%2Fnews%2Fother%2Fjeff-bezos-blue-origin-raises-10-billion-as-it-tries-to-catch-up-with-elon-musks-spacex%2Far-AA2j2fT9&c=12317309851190555152&mkt=en-us"
+        },
+        {
+          "date_is_inferred": false,
+          "id": "4c8aca1292312783",
+          "published_at": "2026-12-07T05:15:36Z",
+          "source_name": "bing.com",
+          "title": "Jeff Bezos' Blue Origin raises $10 billion as it tries to catch up with Elon Musk's SpaceX",
+          "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b183bb7314444d29d07382a78b9a5bc&url=https%3A%2F%2Fwww.msn.com%2Fen-us%2Fnews%2Fother%2Fjeff-bezos-blue-origin-raises-10-billion-as-it-tries-to-catch-up-with-elon-musks-spacex%2Far-AA2j2fT9&c=12317309851190555152&mkt=en-us"
         },
         {
           "date_is_inferred": false,
@@ -944,7 +1393,7 @@
       "event_label": "其他动态",
       "event_type": "other",
       "headline": "Jeff Bezos' Blue Origin raises $10 billion as it tries to catch up with Elon Musk's SpaceX",
-      "importance_score": 55,
+      "importance_score": 63,
       "latest_at": "2026-12-07T05:15:36Z",
       "latest_url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b179a9ea6b74ea3bf2c03c50bc0c598&url=https%3A%2F%2Fwww.msn.com%2Fen-us%2Fnews%2Fother%2Fjeff-bezos-blue-origin-raises-10-billion-as-it-tries-to-catch-up-with-elon-musks-spacex%2Far-AA2j2fT9&c=12317309851190555152&mkt=en-us",
       "source_count": 1,
@@ -952,7 +1401,7 @@
         "bing.com"
       ],
       "started_at": "2026-12-07T05:15:36Z",
-      "summary": "Blue Origin的其他动态事件，已汇集 2 篇报道、1 个来源。"
+      "summary": "Blue Origin的其他动态事件，已汇集 3 篇报道、1 个来源。"
     },
     {
       "article_count": 1,
@@ -1119,51 +1568,7 @@
       "summary": "微纳星空的合作事件，已汇集 1 篇报道、1 个来源。"
     },
     {
-      "article_count": 3,
-      "articles": [
-        {
-          "date_is_inferred": false,
-          "id": "bf9698f93ffe0da7",
-          "published_at": "2026-12-06T09:06:00Z",
-          "source_name": "bing.com",
-          "title": "Tesla now markets SpaceX’s Starlink to owners with a $99 Mini deal",
-          "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b16ef6cef5143ddbb5a99ee8320a072&url=https%3A%2F%2Felectrek.co%2F2026%2F12%2F06%2Ftesla-spacex-starlink-mini-owner-offer%2F&c=15279496757375682345&mkt=en-us"
-        },
-        {
-          "date_is_inferred": false,
-          "id": "66819cfcea863fc4",
-          "published_at": "2026-12-06T09:06:00Z",
-          "source_name": "bing.com",
-          "title": "Tesla now markets SpaceX’s Starlink to owners with a $99 Mini deal",
-          "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b15f2936a784549a22f9e4046fe4c65&url=https%3A%2F%2Felectrek.co%2F2026%2F12%2F06%2Ftesla-spacex-starlink-mini-owner-offer%2F&c=15279496757375682345&mkt=en-us"
-        },
-        {
-          "date_is_inferred": false,
-          "id": "4969f519d6a6a954",
-          "published_at": "2026-12-06T09:06:00Z",
-          "source_name": "bing.com",
-          "title": "Tesla now markets SpaceX’s Starlink to owners with a $99 Mini deal",
-          "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b163a4505594445ac495f11cf80eb85&url=https%3A%2F%2Felectrek.co%2F2026%2F12%2F06%2Ftesla-spacex-starlink-mini-owner-offer%2F&c=15279496757375682345&mkt=en-us"
-        }
-      ],
-      "company_id": "spacex",
-      "company_name": "SpaceX",
-      "event_id": "367da7b6a9070393",
-      "event_label": "其他动态",
-      "event_type": "other",
-      "headline": "Tesla now markets SpaceX’s Starlink to owners with a $99 Mini deal",
-      "importance_score": 63,
-      "latest_at": "2026-12-06T09:06:00Z",
-      "latest_url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b16ef6cef5143ddbb5a99ee8320a072&url=https%3A%2F%2Felectrek.co%2F2026%2F12%2F06%2Ftesla-spacex-starlink-mini-owner-offer%2F&c=15279496757375682345&mkt=en-us",
-      "source_count": 1,
-      "source_names": [
-        "bing.com"
-      ],
-      "started_at": "2026-12-06T09:06:00Z",
-      "summary": "SpaceX的其他动态事件，已汇集 3 篇报道、1 个来源。"
-    },
-    {
-      "article_count": 3,
+      "article_count": 4,
       "articles": [
         {
           "date_is_inferred": false,
@@ -1188,6 +1593,14 @@
           "source_name": "bing.com",
           "title": "SpaceX Stock Lands New Opportunity as JPMorgan Could Test Starlink",
           "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b15f2936a784549a22f9e4046fe4c65&url=https%3A%2F%2Ffinance.yahoo.com%2Fmarkets%2Fstocks%2Farticles%2Fspacex-stock-lands-opportunity-jpmorgan-152044079.html&c=6358657961112387107&mkt=en-us"
+        },
+        {
+          "date_is_inferred": false,
+          "id": "01c8a24d026985f2",
+          "published_at": "2026-12-06T07:20:00Z",
+          "source_name": "bing.com",
+          "title": "SpaceX Stock Lands New Opportunity as JPMorgan Could Test Starlink",
+          "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b183baf04fb4c5c87ac47954886570c&url=https%3A%2F%2Ffinance.yahoo.com%2Fmarkets%2Fstocks%2Farticles%2Fspacex-stock-lands-opportunity-jpmorgan-152044079.html&c=6358657961112387107&mkt=en-us"
         }
       ],
       "company_id": "spacex",
@@ -1196,7 +1609,7 @@
       "event_label": "其他动态",
       "event_type": "other",
       "headline": "SpaceX Stock Lands New Opportunity as JPMorgan Could Test Starlink",
-      "importance_score": 63,
+      "importance_score": 71,
       "latest_at": "2026-12-06T07:20:00Z",
       "latest_url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b163a4505594445ac495f11cf80eb85&url=https%3A%2F%2Ffinance.yahoo.com%2Fmarkets%2Fstocks%2Farticles%2Fspacex-stock-lands-opportunity-jpmorgan-152044079.html&c=6358657961112387107&mkt=en-us",
       "source_count": 1,
@@ -1204,7 +1617,7 @@
         "bing.com"
       ],
       "started_at": "2026-12-06T07:20:00Z",
-      "summary": "SpaceX的其他动态事件，已汇集 3 篇报道、1 个来源。"
+      "summary": "SpaceX的其他动态事件，已汇集 4 篇报道、1 个来源。"
     },
     {
       "article_count": 1,
@@ -2007,7 +2420,7 @@
       "summary": "SpaceX的发射与试验事件，已汇集 3 篇报道、2 个来源。"
     },
     {
-      "article_count": 11,
+      "article_count": 12,
       "articles": [
         {
           "date_is_inferred": false,
@@ -2075,6 +2488,14 @@
         },
         {
           "date_is_inferred": false,
+          "id": "c2f8d05fd85b1542",
+          "published_at": "2026-12-04T11:51:00Z",
+          "source_name": "bing.com",
+          "title": "SpaceX Taps Vietnam As Global Manufacturing Hub for Starlink Equipment",
+          "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b183baf04fb4c5c87ac47954886570c&url=https%3A%2F%2Fwww.pcmag.com%2Fnews%2Fspacex-taps-vietnam-as-global-manufacturing-hub-for-starlink-equipment&c=11117068990271665645&mkt=en-us"
+        },
+        {
+          "date_is_inferred": false,
           "id": "40064d99c85bf16e",
           "published_at": "2026-12-04T11:51:00Z",
           "source_name": "bing.com",
@@ -2112,7 +2533,7 @@
         "bing.com"
       ],
       "started_at": "2026-12-04T00:02:00Z",
-      "summary": "SpaceX的产品与产能事件，已汇集 11 篇报道、1 个来源。"
+      "summary": "SpaceX的产品与产能事件，已汇集 12 篇报道、1 个来源。"
     },
     {
       "article_count": 1,
@@ -3966,7 +4387,7 @@
       "summary": "SpaceX的股价与资本市场事件，已汇集 1 篇报道、1 个来源。"
     },
     {
-      "article_count": 37,
+      "article_count": 40,
       "articles": [
         {
           "date_is_inferred": false,
@@ -4058,6 +4479,14 @@
         },
         {
           "date_is_inferred": false,
+          "id": "0e8786cfad9ab635",
+          "published_at": "2026-12-01T22:48:55Z",
+          "source_name": "bing.com",
+          "title": "China puts three satellites into orbit in first Lijian-1 launch at sea",
+          "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b183bda4a114d3ab92b23c914684b6a&url=https%3A%2F%2Fwww.msn.com%2Fen-ie%2Ftechnology%2Fspace-exploration%2Fchina-puts-three-satellites-into-orbit-in-first-lijian-1-launch-at-sea%2Far-AA2iFX3N&c=2733333977070502266&mkt=en-us"
+        },
+        {
+          "date_is_inferred": false,
           "id": "fc45e01d9fe905f8",
           "published_at": "2026-12-01T01:14:00Z",
           "source_name": "bing.com",
@@ -4103,6 +4532,14 @@
           "source_name": "bing.com",
           "title": "CAS Space conducts first successful sea launch of Kinetica-1 carrier rocket",
           "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b16ef9b0eea429c96f856b5acd01aff&url=https%3A%2F%2Freport.az%2Fen%2Fother-countries%2Fcas-space-conducts-first-successful-sea-launch-of-kinetica-1-carrier-rocket&c=3744411590104085290&mkt=en-us"
+        },
+        {
+          "date_is_inferred": false,
+          "id": "828eca6b4225c19b",
+          "published_at": "2026-12-01T01:14:00Z",
+          "source_name": "bing.com",
+          "title": "CAS Space conducts first successful sea launch of Kinetica-1 carrier rocket",
+          "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b183bda4a114d3ab92b23c914684b6a&url=https%3A%2F%2Freport.az%2Fen%2Fother-countries%2Fcas-space-conducts-first-successful-sea-launch-of-kinetica-1-carrier-rocket&c=3744411590104085290&mkt=en-us"
         },
         {
           "date_is_inferred": false,
@@ -4210,6 +4647,14 @@
         },
         {
           "date_is_inferred": false,
+          "id": "69763cd3262e755f",
+          "published_at": "2026-11-30T21:24:00Z",
+          "source_name": "bing.com",
+          "title": "China's CAS Space Completes First Sea Launch of Kinetica-1 Rocket",
+          "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b183bda4a114d3ab92b23c914684b6a&url=https%3A%2F%2Fshiftdelete.net%2Fen%2Fcas-space-kinetica-1-first-sea-launch&c=14852901171468499845&mkt=en-us"
+        },
+        {
+          "date_is_inferred": false,
           "id": "5eb14dc6d19b5052",
           "published_at": "2026-11-30T21:24:00Z",
           "source_name": "bing.com",
@@ -4279,7 +4724,7 @@
         "bing.com"
       ],
       "started_at": "2026-11-30T10:24:00Z",
-      "summary": "中科宇航的发射与试验事件，已汇集 37 篇报道、1 个来源。"
+      "summary": "中科宇航的发射与试验事件，已汇集 40 篇报道、1 个来源。"
     },
     {
       "article_count": 48,
@@ -4723,7 +5168,7 @@
       "summary": "SpaceX的产品与产能事件，已汇集 1 篇报道、1 个来源。"
     },
     {
-      "article_count": 10,
+      "article_count": 11,
       "articles": [
         {
           "date_is_inferred": false,
@@ -4732,6 +5177,14 @@
           "source_name": "bing.com",
           "title": "Musk's push to acquire Starlink Mobile spectrum faces opposition from Ukrainian Americans",
           "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b1423e043e249b49717a8765ff2978b&url=https%3A%2F%2Fwww.cnbc.com%2F2026%2F12%2F01%2Fmusk-push-to-buy-starlink-spectrum-in-us-opposed-by-ukrainian-americans.html&c=14509659080207118899&mkt=en-us"
+        },
+        {
+          "date_is_inferred": false,
+          "id": "dd256fc727422d78",
+          "published_at": "2026-12-01T15:14:00Z",
+          "source_name": "bing.com",
+          "title": "Musk's push to acquire Starlink Mobile spectrum faces opposition from Ukrainian Americans",
+          "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b183bafef73434fb095879a1718cd56&url=https%3A%2F%2Fwww.cnbc.com%2F2026%2F12%2F01%2Fmusk-push-to-buy-starlink-spectrum-in-us-opposed-by-ukrainian-americans.html&c=14509659080207118899&mkt=en-us"
         },
         {
           "date_is_inferred": false,
@@ -4820,7 +5273,7 @@
         "bing.com"
       ],
       "started_at": "2026-12-01T15:14:00Z",
-      "summary": "SpaceX的监管与政策事件，已汇集 10 篇报道、1 个来源。"
+      "summary": "SpaceX的监管与政策事件，已汇集 11 篇报道、1 个来源。"
     },
     {
       "article_count": 4,
@@ -10040,7 +10493,7 @@
       "summary": "SpaceX的其他动态事件，已汇集 1 篇报道、1 个来源。"
     },
     {
-      "article_count": 18,
+      "article_count": 19,
       "articles": [
         {
           "date_is_inferred": false,
@@ -10113,6 +10566,14 @@
           "source_name": "bing.com",
           "title": "China satellite internet launch came 26 days after last; analysts blame rocket supply, not pads",
           "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b0e7e272c084e48b880e4d791906202&url=https%3A%2F%2Fwww.msn.com%2Fen-us%2Fnews%2Fother%2Fchina-satellite-internet-launch-came-26-days-after-last-analysts-blame-rocket-supply-not-pads%2Far-AA2hTLeW&c=4272313400300449827&mkt=en-us"
+        },
+        {
+          "date_is_inferred": false,
+          "id": "89996fe57d3466c2",
+          "published_at": "2026-11-20T20:22:11Z",
+          "source_name": "bing.com",
+          "title": "China Satellite Internet Launch Came 26 Days After Last; Analysts Blame Rocket Supply, Not Pads",
+          "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b183bcb23fb433b9a0c814a64cea3ba&url=https%3A%2F%2Fwww.msn.com%2Fen-us%2Fnews%2Fother%2Fchina-satellite-internet-launch-came-26-days-after-last-analysts-blame-rocket-supply-not-pads%2Far-AA2hTLeW&c=4272313400300449827&mkt=en-us"
         },
         {
           "date_is_inferred": false,
@@ -10203,7 +10664,7 @@
         "shattered.io"
       ],
       "started_at": "2026-11-20T08:00:00Z",
-      "summary": "中国星网的发射与试验事件，已汇集 18 篇报道、3 个来源。"
+      "summary": "中国星网的发射与试验事件，已汇集 19 篇报道、3 个来源。"
     },
     {
       "article_count": 1,
@@ -11033,7 +11494,7 @@
       "summary": "Blue Origin的发射与试验事件，已汇集 32 篇报道、12 个来源。"
     },
     {
-      "article_count": 63,
+      "article_count": 65,
       "articles": [
         {
           "date_is_inferred": false,
@@ -11106,6 +11567,14 @@
           "source_name": "bing.com",
           "title": "ULA: Vulcan failure linked to rocket, not Blue Origin-built engines",
           "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b1423e8f9014c7c9e610096ac19052b&url=https%3A%2F%2Ftouchdownwire.usatoday.com%2Fstory%2Ftech%2Fscience%2Fspace%2F2026%2F11%2F18%2Fula-vulcan-anomaly-linked-to-rocket-not-blue-origin-be-4-engines-on-amazon-leo-1-mission-in-florida%2F92843945007%2F&c=11590663961223023115&mkt=en-us"
+        },
+        {
+          "date_is_inferred": false,
+          "id": "44a9306ca7a6a575",
+          "published_at": "2026-11-18T11:16:00Z",
+          "source_name": "bing.com",
+          "title": "ULA: Vulcan failure linked to rocket, not Blue Origin-built engines",
+          "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b183bb89c244a29b996353289d06f5b&url=https%3A%2F%2Ftouchdownwire.usatoday.com%2Fstory%2Ftech%2Fscience%2Fspace%2F2026%2F11%2F18%2Fula-vulcan-anomaly-linked-to-rocket-not-blue-origin-be-4-engines-on-amazon-leo-1-mission-in-florida%2F92843945007%2F&c=11590663961223023115&mkt=en-us"
         },
         {
           "date_is_inferred": false,
@@ -11349,6 +11818,14 @@
         },
         {
           "date_is_inferred": false,
+          "id": "a760b357a6544491",
+          "published_at": "2026-11-17T02:00:00Z",
+          "source_name": "bing.com",
+          "title": "The data is very preliminary, but Vulcan failure may not be due to BE-4 engines",
+          "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b183bb89c244a29b996353289d06f5b&url=https%3A%2F%2Farstechnica.com%2Ffeatures%2F2026%2F11%2Fsources-vulcan-launch-anomaly-investigation-is-complex%2F&c=18086619241437943750&mkt=en-us"
+        },
+        {
+          "date_is_inferred": false,
           "id": "a49291fa34ba9e51",
           "published_at": "2026-11-17T02:00:00Z",
           "source_name": "bing.com",
@@ -11557,7 +12034,7 @@
         "satnews.com"
       ],
       "started_at": "2026-11-17T02:00:00Z",
-      "summary": "Blue Origin的发射与试验事件，已汇集 63 篇报道、4 个来源。"
+      "summary": "Blue Origin的发射与试验事件，已汇集 65 篇报道、4 个来源。"
     },
     {
       "article_count": 2,
@@ -11665,7 +12142,7 @@
       "summary": "SpaceX的产品与产能事件，已汇集 6 篇报道、1 个来源。"
     },
     {
-      "article_count": 6,
+      "article_count": 7,
       "articles": [
         {
           "date_is_inferred": false,
@@ -11690,6 +12167,14 @@
           "source_name": "bing.com",
           "title": "SpaceX's new plan to eliminate mobile dead zones: How Starlink's rooftop cell towers will work",
           "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b157518805a4d4fb296bd57702365bb&url=https%3A%2F%2Fwww.msn.com%2Fen-in%2Fnews%2Fother%2Fspacexs-new-plan-to-eliminate-mobile-dead-zones-how-starlinks-rooftop-cell-towers-will-work%2Far-AA2hPbML&c=3206789402593193924&mkt=en-us"
+        },
+        {
+          "date_is_inferred": false,
+          "id": "8e0a22aa9ddab496",
+          "published_at": "2026-11-19T19:53:00Z",
+          "source_name": "bing.com",
+          "title": "SpaceX's new plan to eliminate mobile dead zones: How Starlink's rooftop cell towers will work",
+          "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b183bafef73434fb095879a1718cd56&url=https%3A%2F%2Fwww.msn.com%2Fen-in%2Fnews%2Fother%2Fspacexs-new-plan-to-eliminate-mobile-dead-zones-how-starlinks-rooftop-cell-towers-will-work%2Far-AA2hPbML&c=3206789402593193924&mkt=en-us"
         },
         {
           "date_is_inferred": false,
@@ -11722,7 +12207,7 @@
       "event_label": "其他动态",
       "event_type": "other",
       "headline": "SpaceX's new plan to eliminate mobile dead zones: How Starlink's rooftop cell towers will work",
-      "importance_score": 87,
+      "importance_score": 95,
       "latest_at": "2026-11-19T19:53:00Z",
       "latest_url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b14e3aec1904715a847ae08c4750992&url=https%3A%2F%2Fwww.msn.com%2Fen-in%2Fnews%2Fother%2Fspacexs-new-plan-to-eliminate-mobile-dead-zones-how-starlinks-rooftop-cell-towers-will-work%2Far-AA2hPbML&c=3206789402593193924&mkt=en-us",
       "source_count": 1,
@@ -11730,7 +12215,7 @@
         "bing.com"
       ],
       "started_at": "2026-11-19T19:53:00Z",
-      "summary": "SpaceX的其他动态事件，已汇集 6 篇报道、1 个来源。"
+      "summary": "SpaceX的其他动态事件，已汇集 7 篇报道、1 个来源。"
     },
     {
       "article_count": 3,
@@ -13442,7 +13927,7 @@
       "summary": "SpaceX的发射与试验事件，已汇集 1 篇报道、1 个来源。"
     },
     {
-      "article_count": 52,
+      "article_count": 34,
       "articles": [
         {
           "date_is_inferred": false,
@@ -13574,6 +14059,14 @@
         },
         {
           "date_is_inferred": false,
+          "id": "637d278963573ca4",
+          "published_at": "2026-11-14T23:15:00Z",
+          "source_name": "bing.com",
+          "title": "Zelenskyy questions SpaceX over reported Starshield speed restrictions",
+          "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b183bafef73434fb095879a1718cd56&url=https%3A%2F%2Fwww.yahoo.com%2Fnews%2Farticles%2Fzelenskyy-questions-spacex-over-reported-071550886.html&c=17358810871542441663&mkt=en-us"
+        },
+        {
+          "date_is_inferred": false,
           "id": "6219662c29f086d2",
           "published_at": "2026-11-14T23:15:00Z",
           "source_name": "bing.com",
@@ -13702,163 +14195,11 @@
         },
         {
           "date_is_inferred": false,
-          "id": "ee8f50113505a463",
-          "published_at": "2026-11-12T03:09:00Z",
+          "id": "ebe2be814d1b694f",
+          "published_at": "2026-11-12T04:05:00Z",
           "source_name": "bing.com",
-          "title": "Ukraine says it can’t stop Russian strikes because Starshield is limited again",
-          "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6af9248841084d968b32331d24ce6046&url=https%3A%2F%2Farstechnica.com%2Ftech-policy%2F2026%2F11%2Fukraine-says-spacex-starshield-is-restricted-again-spacex-claims-it-isnt%2F&c=5678280922851362426&mkt=en-us"
-        },
-        {
-          "date_is_inferred": false,
-          "id": "eb9d6b0b1b46e2bb",
-          "published_at": "2026-11-12T03:09:00Z",
-          "source_name": "bing.com",
-          "title": "Ukraine says it can’t stop Russian strikes because Starshield is limited again",
-          "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6aff0b8a11a34864a02160887284908a&url=https%3A%2F%2Farstechnica.com%2Ftech-policy%2F2026%2F11%2Fukraine-says-spacex-starshield-is-restricted-again-spacex-claims-it-isnt%2F&c=5678280922851362426&mkt=en-us"
-        },
-        {
-          "date_is_inferred": false,
-          "id": "d5132875bc9c4de4",
-          "published_at": "2026-11-12T03:09:00Z",
-          "source_name": "bing.com",
-          "title": "Ukraine says it can’t stop Russian strikes because Starshield is limited again",
-          "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6affd00a11d647ae98147fe1c635d29b&url=https%3A%2F%2Farstechnica.com%2Ftech-policy%2F2026%2F11%2Fukraine-says-spacex-starshield-is-restricted-again-spacex-claims-it-isnt%2F&c=5678280922851362426&mkt=en-us"
-        },
-        {
-          "date_is_inferred": false,
-          "id": "a76e7146728ddd51",
-          "published_at": "2026-11-12T03:09:00Z",
-          "source_name": "bing.com",
-          "title": "Ukraine says it can’t stop Russian strikes because Starshield is limited again",
-          "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6afb0d83e7734ae79bc4d82709df924e&url=https%3A%2F%2Farstechnica.com%2Ftech-policy%2F2026%2F11%2Fukraine-says-spacex-starshield-is-restricted-again-spacex-claims-it-isnt%2F&c=5678280922851362426&mkt=en-us"
-        },
-        {
-          "date_is_inferred": false,
-          "id": "9929bc38ea1c8fcf",
-          "published_at": "2026-11-12T03:09:00Z",
-          "source_name": "bing.com",
-          "title": "Ukraine says it can’t stop Russian strikes because Starshield is limited again",
-          "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6af9ad02da8f4827a3db8eb535fd4bcb&url=https%3A%2F%2Farstechnica.com%2Ftech-policy%2F2026%2F11%2Fukraine-says-spacex-starshield-is-restricted-again-spacex-claims-it-isnt%2F&c=5678280922851362426&mkt=en-us"
-        },
-        {
-          "date_is_inferred": false,
-          "id": "935dc0160bcf3186",
-          "published_at": "2026-11-12T03:09:00Z",
-          "source_name": "bing.com",
-          "title": "Ukraine says it can’t stop Russian strikes because Starshield is limited again",
-          "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6afba959c8bf4b6f9578a3c1959eee46&url=https%3A%2F%2Farstechnica.com%2Ftech-policy%2F2026%2F11%2Fukraine-says-spacex-starshield-is-restricted-again-spacex-claims-it-isnt%2F&c=5678280922851362426&mkt=en-us"
-        },
-        {
-          "date_is_inferred": false,
-          "id": "821a5214aa3758fb",
-          "published_at": "2026-11-12T03:09:00Z",
-          "source_name": "bing.com",
-          "title": "Ukraine says it can’t stop Russian strikes because Starshield is limited again",
-          "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6af855658fc8443c9c72f002fcc81e2e&url=https%3A%2F%2Farstechnica.com%2Ftech-policy%2F2026%2F11%2Fukraine-says-spacex-starshield-is-restricted-again-spacex-claims-it-isnt%2F&c=5678280922851362426&mkt=en-us"
-        },
-        {
-          "date_is_inferred": false,
-          "id": "81a5346d04c4f3a6",
-          "published_at": "2026-11-12T03:09:00Z",
-          "source_name": "bing.com",
-          "title": "Ukraine says it can’t stop Russian strikes because Starshield is limited again",
-          "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6af8d5fe31f34e7e9ec7653ef1e61849&url=https%3A%2F%2Farstechnica.com%2Ftech-policy%2F2026%2F11%2Fukraine-says-spacex-starshield-is-restricted-again-spacex-claims-it-isnt%2F&c=5678280922851362426&mkt=en-us"
-        },
-        {
-          "date_is_inferred": false,
-          "id": "7cf90d0d17e15adb",
-          "published_at": "2026-11-12T03:09:00Z",
-          "source_name": "bing.com",
-          "title": "Ukraine says it can’t stop Russian strikes because Starshield is limited again",
-          "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6afa76badb3344da8dec8e1aeb4184b8&url=https%3A%2F%2Farstechnica.com%2Ftech-policy%2F2026%2F11%2Fukraine-says-spacex-starshield-is-restricted-again-spacex-claims-it-isnt%2F&c=5678280922851362426&mkt=en-us"
-        },
-        {
-          "date_is_inferred": false,
-          "id": "7c4228c5fc318031",
-          "published_at": "2026-11-12T03:09:00Z",
-          "source_name": "bing.com",
-          "title": "Ukraine says it can’t stop Russian strikes because Starshield is limited again",
-          "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6afc6b9af4104af38fb07806a1d7d130&url=https%3A%2F%2Farstechnica.com%2Ftech-policy%2F2026%2F11%2Fukraine-says-spacex-starshield-is-restricted-again-spacex-claims-it-isnt%2F&c=5678280922851362426&mkt=en-us"
-        },
-        {
-          "date_is_inferred": false,
-          "id": "7b6b3ae39bfc7ce4",
-          "published_at": "2026-11-12T03:09:00Z",
-          "source_name": "bing.com",
-          "title": "Ukraine says it can’t stop Russian strikes because Starshield is limited again",
-          "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6af795d85c794c03b25791ba7ed0b1ec&url=https%3A%2F%2Farstechnica.com%2Ftech-policy%2F2026%2F11%2Fukraine-says-spacex-starshield-is-restricted-again-spacex-claims-it-isnt%2F&c=5678280922851362426&mkt=en-us"
-        },
-        {
-          "date_is_inferred": false,
-          "id": "4b8e7c75dab8b1d1",
-          "published_at": "2026-11-12T03:09:00Z",
-          "source_name": "bing.com",
-          "title": "Ukraine says it can’t stop Russian strikes because Starshield is limited again",
-          "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b011cf136f44e71aa7a444601448b15&url=https%3A%2F%2Farstechnica.com%2Ftech-policy%2F2026%2F11%2Fukraine-says-spacex-starshield-is-restricted-again-spacex-claims-it-isnt%2F&c=5678280922851362426&mkt=en-us"
-        },
-        {
-          "date_is_inferred": false,
-          "id": "4ad109a589c911fd",
-          "published_at": "2026-11-12T03:09:00Z",
-          "source_name": "bing.com",
-          "title": "Ukraine says it can’t stop Russian strikes because Starshield is limited again",
-          "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6afe372128a84cc0a5efc21397e80044&url=https%3A%2F%2Farstechnica.com%2Ftech-policy%2F2026%2F11%2Fukraine-says-spacex-starshield-is-restricted-again-spacex-claims-it-isnt%2F&c=5678280922851362426&mkt=en-us"
-        },
-        {
-          "date_is_inferred": false,
-          "id": "484e81c1e3641021",
-          "published_at": "2026-11-12T03:09:00Z",
-          "source_name": "bing.com",
-          "title": "Ukraine says it can’t stop Russian strikes because Starshield is limited again",
-          "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b0058cea7e045b58d52548d23ca3cbd&url=https%3A%2F%2Farstechnica.com%2Ftech-policy%2F2026%2F11%2Fukraine-says-spacex-starshield-is-restricted-again-spacex-claims-it-isnt%2F&c=5678280922851362426&mkt=en-us"
-        },
-        {
-          "date_is_inferred": false,
-          "id": "1f1142bd9aa44d74",
-          "published_at": "2026-11-12T03:09:00Z",
-          "source_name": "bing.com",
-          "title": "Ukraine says it can’t stop Russian strikes because Starshield is limited again",
-          "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6afdb8b0d77c4ad2b493da6dcab568a0&url=https%3A%2F%2Farstechnica.com%2Ftech-policy%2F2026%2F11%2Fukraine-says-spacex-starshield-is-restricted-again-spacex-claims-it-isnt%2F&c=5678280922851362426&mkt=en-us"
-        },
-        {
-          "date_is_inferred": false,
-          "id": "1ce94b8cf976496d",
-          "published_at": "2026-11-12T03:09:00Z",
-          "source_name": "bing.com",
-          "title": "Ukraine says it can’t stop Russian strikes because Starshield is limited again",
-          "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6af710c1b0484860b4dccfbfb4c7831b&url=https%3A%2F%2Farstechnica.com%2Ftech-policy%2F2026%2F11%2Fukraine-says-spacex-starshield-is-restricted-again-spacex-claims-it-isnt%2F&c=5678280922851362426&mkt=en-us"
-        },
-        {
-          "date_is_inferred": false,
-          "id": "121a55511db4c6f4",
-          "published_at": "2026-11-12T03:09:00Z",
-          "source_name": "bing.com",
-          "title": "Ukraine says it can’t stop Russian strikes because Starshield is limited again",
-          "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6af643daada2418ab7f273e6d8b0aa88&url=https%3A%2F%2Farstechnica.com%2Ftech-policy%2F2026%2F11%2Fukraine-says-spacex-starshield-is-restricted-again-spacex-claims-it-isnt%2F&c=5678280922851362426&mkt=en-us"
-        },
-        {
-          "date_is_inferred": false,
-          "id": "0733eab8e2f2126f",
-          "published_at": "2026-11-12T03:09:00Z",
-          "source_name": "bing.com",
-          "title": "Ukraine says it can’t stop Russian strikes because Starshield is limited again",
-          "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6af6877d7d524c73a6047da3b6e90f73&url=https%3A%2F%2Farstechnica.com%2Ftech-policy%2F2026%2F11%2Fukraine-says-spacex-starshield-is-restricted-again-spacex-claims-it-isnt%2F&c=5678280922851362426&mkt=en-us"
-        },
-        {
-          "date_is_inferred": false,
-          "id": "05a14fa0e9528172",
-          "published_at": "2026-11-12T03:09:00Z",
-          "source_name": "bing.com",
-          "title": "Ukraine says it can’t stop Russian strikes because Starshield is limited again",
-          "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6afe7daba0c3429f8ec9807baffaeffc&url=https%3A%2F%2Farstechnica.com%2Ftech-policy%2F2026%2F11%2Fukraine-says-spacex-starshield-is-restricted-again-spacex-claims-it-isnt%2F&c=5678280922851362426&mkt=en-us"
-        },
-        {
-          "date_is_inferred": false,
-          "id": "02b01748ea4e3c84",
-          "published_at": "2026-11-12T03:09:00Z",
-          "source_name": "bing.com",
-          "title": "Ukraine says it can’t stop Russian strikes because Starshield is limited again",
-          "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6af7d8a25ac9497b9b20c93878068263&url=https%3A%2F%2Farstechnica.com%2Ftech-policy%2F2026%2F11%2Fukraine-says-spacex-starshield-is-restricted-again-spacex-claims-it-isnt%2F&c=5678280922851362426&mkt=en-us"
+          "title": "Zelenskyy says SpaceX’s Starshield restrictions have returned—disrupting Ukraine’s drone defenses",
+          "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b183bafef73434fb095879a1718cd56&url=https%3A%2F%2Fwww.msn.com%2Fen-us%2Fnews%2Fother%2Fzelenskyy-says-spacex-s-starshield-restrictions-have-returned-disrupting-ukraine-s-drone-defenses%2Far-AA2hi56i&c=259275778307150970&mkt=en-us"
         }
       ],
       "company_id": "spacex",
@@ -13878,8 +14219,8 @@
         "satellitetoday.com",
         "satnews.com"
       ],
-      "started_at": "2026-11-12T03:09:00Z",
-      "summary": "SpaceX的其他动态事件，已汇集 52 篇报道、5 个来源。"
+      "started_at": "2026-11-12T04:05:00Z",
+      "summary": "SpaceX的其他动态事件，已汇集 34 篇报道、5 个来源。"
     },
     {
       "article_count": 1,
@@ -16061,7 +16402,7 @@
       "summary": "SpaceX的发射与试验事件，已汇集 2 篇报道、2 个来源。"
     },
     {
-      "article_count": 20,
+      "article_count": 21,
       "articles": [
         {
           "date_is_inferred": false,
@@ -16177,6 +16518,14 @@
         },
         {
           "date_is_inferred": false,
+          "id": "45eeacf8596e83ee",
+          "published_at": "2026-11-14T16:16:00Z",
+          "source_name": "bing.com",
+          "title": "SpaceX (SPCX) Curbs Ukraine Starshield Speeds And Plans Falcon 9 Retirement",
+          "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b183bafef73434fb095879a1718cd56&url=https%3A%2F%2Ffinance.yahoo.com%2Fmarkets%2Fstocks%2Farticles%2Fspacex-spcx-curbs-ukraine-starshield-001639902.html&c=17442930600049641026&mkt=en-us"
+        },
+        {
+          "date_is_inferred": false,
           "id": "2ee1f8b673247e31",
           "published_at": "2026-11-14T16:16:00Z",
           "source_name": "bing.com",
@@ -16238,7 +16587,7 @@
         "bing.com"
       ],
       "started_at": "2026-11-14T16:16:00Z",
-      "summary": "SpaceX的其他动态事件，已汇集 20 篇报道、1 个来源。"
+      "summary": "SpaceX的其他动态事件，已汇集 21 篇报道、1 个来源。"
     },
     {
       "article_count": 1,
@@ -16535,7 +16884,7 @@
       "summary": "SpaceX的订单与合同事件，已汇集 1 篇报道、1 个来源。"
     },
     {
-      "article_count": 42,
+      "article_count": 43,
       "articles": [
         {
           "date_is_inferred": false,
@@ -16680,6 +17029,14 @@
           "source_name": "bing.com",
           "title": "SpaceX unveils Starlink Mini 2 with a removable battery that can last up to 4.5 hours",
           "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b09a49b3e8741a9b54cfe77059767e2&url=https%3A%2F%2Fwww.msn.com%2Fen-us%2Ftechnology%2Fconsumer-electronics%2Fspacex-unveils-starlink-mini-2-with-a-removable-battery-that-can-last-up-to-4-5-hours%2Far-AA2hoyEm&c=13087491686733960737&mkt=en-us"
+        },
+        {
+          "date_is_inferred": false,
+          "id": "65d6dcd9cea30829",
+          "published_at": "2026-11-13T15:19:18Z",
+          "source_name": "bing.com",
+          "title": "SpaceX unveils Starlink Mini 2 with a removable battery that can last up to 4.5 hours",
+          "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b183baf04fb4c5c87ac47954886570c&url=https%3A%2F%2Fwww.msn.com%2Fen-us%2Ftechnology%2Fconsumer-electronics%2Fspacex-unveils-starlink-mini-2-with-a-removable-battery-that-can-last-up-to-4-5-hours%2Far-AA2hoyEm&c=13087491686733960737&mkt=en-us"
         },
         {
           "date_is_inferred": false,
@@ -16889,7 +17246,7 @@
         "bing.com"
       ],
       "started_at": "2026-11-10T07:20:00Z",
-      "summary": "SpaceX的产品与产能事件，已汇集 42 篇报道、2 个来源。"
+      "summary": "SpaceX的产品与产能事件，已汇集 43 篇报道、2 个来源。"
     },
     {
       "article_count": 1,
@@ -17387,6 +17744,34 @@
       ],
       "started_at": "2026-11-13T08:00:00Z",
       "summary": "蓝箭航天的其他动态事件，已汇集 1 篇报道、1 个来源。"
+    },
+    {
+      "article_count": 1,
+      "articles": [
+        {
+          "date_is_inferred": false,
+          "id": "9c1fc1699eb557e0",
+          "published_at": "2026-11-13T08:00:00Z",
+          "source_name": "维科号",
+          "title": "星际荣耀，何时“一枪十环”？ - 维科号",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE44Q0UtWHZUVHVGdEY4T3VZUlE2WkFpeEJDemVCSXBoTmtYbWw5a2locmlpTDVCQjl5Q01RYUZuR1dvemk1Zno2LV84aHpoU2xYMXc?oc=5"
+        }
+      ],
+      "company_id": "i_space",
+      "company_name": "星际荣耀",
+      "event_id": "d57e0972a03447da",
+      "event_label": "其他动态",
+      "event_type": "other",
+      "headline": "星际荣耀，何时“一枪十环”？ - 维科号",
+      "importance_score": 47,
+      "latest_at": "2026-11-13T08:00:00Z",
+      "latest_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE44Q0UtWHZUVHVGdEY4T3VZUlE2WkFpeEJDemVCSXBoTmtYbWw5a2locmlpTDVCQjl5Q01RYUZuR1dvemk1Zno2LV84aHpoU2xYMXc?oc=5",
+      "source_count": 1,
+      "source_names": [
+        "维科号"
+      ],
+      "started_at": "2026-11-13T08:00:00Z",
+      "summary": "星际荣耀的其他动态事件，已汇集 1 篇报道、1 个来源。"
     },
     {
       "article_count": 1,
@@ -18215,6 +18600,186 @@
       ],
       "started_at": "2026-11-12T04:26:00Z",
       "summary": "SpaceX的其他动态事件，已汇集 3 篇报道、1 个来源。"
+    },
+    {
+      "article_count": 20,
+      "articles": [
+        {
+          "date_is_inferred": false,
+          "id": "ee8f50113505a463",
+          "published_at": "2026-11-12T03:09:00Z",
+          "source_name": "bing.com",
+          "title": "Ukraine says it can’t stop Russian strikes because Starshield is limited again",
+          "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6af9248841084d968b32331d24ce6046&url=https%3A%2F%2Farstechnica.com%2Ftech-policy%2F2026%2F11%2Fukraine-says-spacex-starshield-is-restricted-again-spacex-claims-it-isnt%2F&c=5678280922851362426&mkt=en-us"
+        },
+        {
+          "date_is_inferred": false,
+          "id": "eb9d6b0b1b46e2bb",
+          "published_at": "2026-11-12T03:09:00Z",
+          "source_name": "bing.com",
+          "title": "Ukraine says it can’t stop Russian strikes because Starshield is limited again",
+          "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6aff0b8a11a34864a02160887284908a&url=https%3A%2F%2Farstechnica.com%2Ftech-policy%2F2026%2F11%2Fukraine-says-spacex-starshield-is-restricted-again-spacex-claims-it-isnt%2F&c=5678280922851362426&mkt=en-us"
+        },
+        {
+          "date_is_inferred": false,
+          "id": "d5132875bc9c4de4",
+          "published_at": "2026-11-12T03:09:00Z",
+          "source_name": "bing.com",
+          "title": "Ukraine says it can’t stop Russian strikes because Starshield is limited again",
+          "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6affd00a11d647ae98147fe1c635d29b&url=https%3A%2F%2Farstechnica.com%2Ftech-policy%2F2026%2F11%2Fukraine-says-spacex-starshield-is-restricted-again-spacex-claims-it-isnt%2F&c=5678280922851362426&mkt=en-us"
+        },
+        {
+          "date_is_inferred": false,
+          "id": "a76e7146728ddd51",
+          "published_at": "2026-11-12T03:09:00Z",
+          "source_name": "bing.com",
+          "title": "Ukraine says it can’t stop Russian strikes because Starshield is limited again",
+          "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6afb0d83e7734ae79bc4d82709df924e&url=https%3A%2F%2Farstechnica.com%2Ftech-policy%2F2026%2F11%2Fukraine-says-spacex-starshield-is-restricted-again-spacex-claims-it-isnt%2F&c=5678280922851362426&mkt=en-us"
+        },
+        {
+          "date_is_inferred": false,
+          "id": "9929bc38ea1c8fcf",
+          "published_at": "2026-11-12T03:09:00Z",
+          "source_name": "bing.com",
+          "title": "Ukraine says it can’t stop Russian strikes because Starshield is limited again",
+          "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6af9ad02da8f4827a3db8eb535fd4bcb&url=https%3A%2F%2Farstechnica.com%2Ftech-policy%2F2026%2F11%2Fukraine-says-spacex-starshield-is-restricted-again-spacex-claims-it-isnt%2F&c=5678280922851362426&mkt=en-us"
+        },
+        {
+          "date_is_inferred": false,
+          "id": "935dc0160bcf3186",
+          "published_at": "2026-11-12T03:09:00Z",
+          "source_name": "bing.com",
+          "title": "Ukraine says it can’t stop Russian strikes because Starshield is limited again",
+          "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6afba959c8bf4b6f9578a3c1959eee46&url=https%3A%2F%2Farstechnica.com%2Ftech-policy%2F2026%2F11%2Fukraine-says-spacex-starshield-is-restricted-again-spacex-claims-it-isnt%2F&c=5678280922851362426&mkt=en-us"
+        },
+        {
+          "date_is_inferred": false,
+          "id": "821a5214aa3758fb",
+          "published_at": "2026-11-12T03:09:00Z",
+          "source_name": "bing.com",
+          "title": "Ukraine says it can’t stop Russian strikes because Starshield is limited again",
+          "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6af855658fc8443c9c72f002fcc81e2e&url=https%3A%2F%2Farstechnica.com%2Ftech-policy%2F2026%2F11%2Fukraine-says-spacex-starshield-is-restricted-again-spacex-claims-it-isnt%2F&c=5678280922851362426&mkt=en-us"
+        },
+        {
+          "date_is_inferred": false,
+          "id": "81a5346d04c4f3a6",
+          "published_at": "2026-11-12T03:09:00Z",
+          "source_name": "bing.com",
+          "title": "Ukraine says it can’t stop Russian strikes because Starshield is limited again",
+          "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6af8d5fe31f34e7e9ec7653ef1e61849&url=https%3A%2F%2Farstechnica.com%2Ftech-policy%2F2026%2F11%2Fukraine-says-spacex-starshield-is-restricted-again-spacex-claims-it-isnt%2F&c=5678280922851362426&mkt=en-us"
+        },
+        {
+          "date_is_inferred": false,
+          "id": "7cf90d0d17e15adb",
+          "published_at": "2026-11-12T03:09:00Z",
+          "source_name": "bing.com",
+          "title": "Ukraine says it can’t stop Russian strikes because Starshield is limited again",
+          "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6afa76badb3344da8dec8e1aeb4184b8&url=https%3A%2F%2Farstechnica.com%2Ftech-policy%2F2026%2F11%2Fukraine-says-spacex-starshield-is-restricted-again-spacex-claims-it-isnt%2F&c=5678280922851362426&mkt=en-us"
+        },
+        {
+          "date_is_inferred": false,
+          "id": "7c4228c5fc318031",
+          "published_at": "2026-11-12T03:09:00Z",
+          "source_name": "bing.com",
+          "title": "Ukraine says it can’t stop Russian strikes because Starshield is limited again",
+          "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6afc6b9af4104af38fb07806a1d7d130&url=https%3A%2F%2Farstechnica.com%2Ftech-policy%2F2026%2F11%2Fukraine-says-spacex-starshield-is-restricted-again-spacex-claims-it-isnt%2F&c=5678280922851362426&mkt=en-us"
+        },
+        {
+          "date_is_inferred": false,
+          "id": "7b6b3ae39bfc7ce4",
+          "published_at": "2026-11-12T03:09:00Z",
+          "source_name": "bing.com",
+          "title": "Ukraine says it can’t stop Russian strikes because Starshield is limited again",
+          "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6af795d85c794c03b25791ba7ed0b1ec&url=https%3A%2F%2Farstechnica.com%2Ftech-policy%2F2026%2F11%2Fukraine-says-spacex-starshield-is-restricted-again-spacex-claims-it-isnt%2F&c=5678280922851362426&mkt=en-us"
+        },
+        {
+          "date_is_inferred": false,
+          "id": "4b8e7c75dab8b1d1",
+          "published_at": "2026-11-12T03:09:00Z",
+          "source_name": "bing.com",
+          "title": "Ukraine says it can’t stop Russian strikes because Starshield is limited again",
+          "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b011cf136f44e71aa7a444601448b15&url=https%3A%2F%2Farstechnica.com%2Ftech-policy%2F2026%2F11%2Fukraine-says-spacex-starshield-is-restricted-again-spacex-claims-it-isnt%2F&c=5678280922851362426&mkt=en-us"
+        },
+        {
+          "date_is_inferred": false,
+          "id": "4ad109a589c911fd",
+          "published_at": "2026-11-12T03:09:00Z",
+          "source_name": "bing.com",
+          "title": "Ukraine says it can’t stop Russian strikes because Starshield is limited again",
+          "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6afe372128a84cc0a5efc21397e80044&url=https%3A%2F%2Farstechnica.com%2Ftech-policy%2F2026%2F11%2Fukraine-says-spacex-starshield-is-restricted-again-spacex-claims-it-isnt%2F&c=5678280922851362426&mkt=en-us"
+        },
+        {
+          "date_is_inferred": false,
+          "id": "484e81c1e3641021",
+          "published_at": "2026-11-12T03:09:00Z",
+          "source_name": "bing.com",
+          "title": "Ukraine says it can’t stop Russian strikes because Starshield is limited again",
+          "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b0058cea7e045b58d52548d23ca3cbd&url=https%3A%2F%2Farstechnica.com%2Ftech-policy%2F2026%2F11%2Fukraine-says-spacex-starshield-is-restricted-again-spacex-claims-it-isnt%2F&c=5678280922851362426&mkt=en-us"
+        },
+        {
+          "date_is_inferred": false,
+          "id": "1f1142bd9aa44d74",
+          "published_at": "2026-11-12T03:09:00Z",
+          "source_name": "bing.com",
+          "title": "Ukraine says it can’t stop Russian strikes because Starshield is limited again",
+          "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6afdb8b0d77c4ad2b493da6dcab568a0&url=https%3A%2F%2Farstechnica.com%2Ftech-policy%2F2026%2F11%2Fukraine-says-spacex-starshield-is-restricted-again-spacex-claims-it-isnt%2F&c=5678280922851362426&mkt=en-us"
+        },
+        {
+          "date_is_inferred": false,
+          "id": "1ce94b8cf976496d",
+          "published_at": "2026-11-12T03:09:00Z",
+          "source_name": "bing.com",
+          "title": "Ukraine says it can’t stop Russian strikes because Starshield is limited again",
+          "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6af710c1b0484860b4dccfbfb4c7831b&url=https%3A%2F%2Farstechnica.com%2Ftech-policy%2F2026%2F11%2Fukraine-says-spacex-starshield-is-restricted-again-spacex-claims-it-isnt%2F&c=5678280922851362426&mkt=en-us"
+        },
+        {
+          "date_is_inferred": false,
+          "id": "121a55511db4c6f4",
+          "published_at": "2026-11-12T03:09:00Z",
+          "source_name": "bing.com",
+          "title": "Ukraine says it can’t stop Russian strikes because Starshield is limited again",
+          "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6af643daada2418ab7f273e6d8b0aa88&url=https%3A%2F%2Farstechnica.com%2Ftech-policy%2F2026%2F11%2Fukraine-says-spacex-starshield-is-restricted-again-spacex-claims-it-isnt%2F&c=5678280922851362426&mkt=en-us"
+        },
+        {
+          "date_is_inferred": false,
+          "id": "0733eab8e2f2126f",
+          "published_at": "2026-11-12T03:09:00Z",
+          "source_name": "bing.com",
+          "title": "Ukraine says it can’t stop Russian strikes because Starshield is limited again",
+          "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6af6877d7d524c73a6047da3b6e90f73&url=https%3A%2F%2Farstechnica.com%2Ftech-policy%2F2026%2F11%2Fukraine-says-spacex-starshield-is-restricted-again-spacex-claims-it-isnt%2F&c=5678280922851362426&mkt=en-us"
+        },
+        {
+          "date_is_inferred": false,
+          "id": "05a14fa0e9528172",
+          "published_at": "2026-11-12T03:09:00Z",
+          "source_name": "bing.com",
+          "title": "Ukraine says it can’t stop Russian strikes because Starshield is limited again",
+          "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6afe7daba0c3429f8ec9807baffaeffc&url=https%3A%2F%2Farstechnica.com%2Ftech-policy%2F2026%2F11%2Fukraine-says-spacex-starshield-is-restricted-again-spacex-claims-it-isnt%2F&c=5678280922851362426&mkt=en-us"
+        },
+        {
+          "date_is_inferred": false,
+          "id": "02b01748ea4e3c84",
+          "published_at": "2026-11-12T03:09:00Z",
+          "source_name": "bing.com",
+          "title": "Ukraine says it can’t stop Russian strikes because Starshield is limited again",
+          "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6af7d8a25ac9497b9b20c93878068263&url=https%3A%2F%2Farstechnica.com%2Ftech-policy%2F2026%2F11%2Fukraine-says-spacex-starshield-is-restricted-again-spacex-claims-it-isnt%2F&c=5678280922851362426&mkt=en-us"
+        }
+      ],
+      "company_id": "spacex",
+      "company_name": "SpaceX",
+      "event_id": "9dd842c27d2d696b",
+      "event_label": "其他动态",
+      "event_type": "other",
+      "headline": "Ukraine says it can’t stop Russian strikes because Starshield is limited again",
+      "importance_score": 100,
+      "latest_at": "2026-11-12T03:09:00Z",
+      "latest_url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6af9248841084d968b32331d24ce6046&url=https%3A%2F%2Farstechnica.com%2Ftech-policy%2F2026%2F11%2Fukraine-says-spacex-starshield-is-restricted-again-spacex-claims-it-isnt%2F&c=5678280922851362426&mkt=en-us",
+      "source_count": 1,
+      "source_names": [
+        "bing.com"
+      ],
+      "started_at": "2026-11-12T03:09:00Z",
+      "summary": "SpaceX的其他动态事件，已汇集 20 篇报道、1 个来源。"
     },
     {
       "article_count": 2,
@@ -23342,7 +23907,7 @@
       "summary": "Blue Origin的发射与试验事件，已汇集 9 篇报道、1 个来源。"
     },
     {
-      "article_count": 42,
+      "article_count": 43,
       "articles": [
         {
           "date_is_inferred": false,
@@ -23658,6 +24223,14 @@
         },
         {
           "date_is_inferred": false,
+          "id": "2e7a9c1fd28ffc8d",
+          "published_at": "2026-11-06T09:55:00Z",
+          "source_name": "bing.com",
+          "title": "Blue Origin’s 3D-Printed Northstar Engine Targets 75% Cost Cut as New Glenn Return Slips to January",
+          "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b183bb89c244a29b996353289d06f5b&url=https%3A%2F%2Fwww.techtimes.com%2Farticles%2F330181%2F20261106%2Fblue-origins-3d-printed-northstar-engine-targets-75-cost-cut-new-glenn-return-slips-january.htm&c=448631598502421166&mkt=en-us"
+        },
+        {
+          "date_is_inferred": false,
           "id": "10821ef4db584969",
           "published_at": "2026-11-06T09:55:00Z",
           "source_name": "bing.com",
@@ -23697,7 +24270,7 @@
         "rocketcitynow.com"
       ],
       "started_at": "2026-11-05T20:51:14Z",
-      "summary": "Blue Origin的产品与产能事件，已汇集 42 篇报道、3 个来源。"
+      "summary": "Blue Origin的产品与产能事件，已汇集 43 篇报道、3 个来源。"
     },
     {
       "article_count": 5,
@@ -24373,7 +24946,7 @@
       "summary": "SpaceX的其他动态事件，已汇集 34 篇报道、3 个来源。"
     },
     {
-      "article_count": 28,
+      "article_count": 29,
       "articles": [
         {
           "date_is_inferred": false,
@@ -24446,6 +25019,14 @@
           "source_name": "bing.com",
           "title": "Blue Origin says it is building a higher-performing rocket engine at 1/4 the cost",
           "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b131b35fc424e28b037349f376d8d6d&url=https%3A%2F%2Farstechnica.com%2Fspace%2F2026%2F11%2Fblue-origin-announces-rocket-upgrades-aimed-at-lower-costs-more-performance%2F&c=9604292273517679457&mkt=en-us"
+        },
+        {
+          "date_is_inferred": false,
+          "id": "9e3a473a4798994c",
+          "published_at": "2026-11-05T08:17:00Z",
+          "source_name": "bing.com",
+          "title": "Blue Origin says it is building a higher-performing rocket engine at 1/4 the cost",
+          "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b183bb89c244a29b996353289d06f5b&url=https%3A%2F%2Farstechnica.com%2Fspace%2F2026%2F11%2Fblue-origin-announces-rocket-upgrades-aimed-at-lower-costs-more-performance%2F&c=9604292273517679457&mkt=en-us"
         },
         {
           "date_is_inferred": false,
@@ -24616,7 +25197,7 @@
         "bing.com"
       ],
       "started_at": "2026-11-05T08:00:00Z",
-      "summary": "Blue Origin的其他动态事件，已汇集 28 篇报道、3 个来源。"
+      "summary": "Blue Origin的其他动态事件，已汇集 29 篇报道、3 个来源。"
     },
     {
       "article_count": 1,
@@ -203666,10 +204247,10 @@
       "summary": "微纳星空的产品与产能事件，已汇集 1 篇报道、1 个来源。"
     }
   ],
-  "generated_at": "2026-12-08T05:51:51.971450Z",
+  "generated_at": "2026-12-08T17:19:23.512967Z",
   "inferred_date_article_count": 1,
   "is_complete": true,
-  "latest_at": "2026-12-07T20:44:46Z",
-  "run_id": "deed8d8f-afcd-4ee6-b905-2090b259fe97",
+  "latest_at": "2026-12-08T17:00:00Z",
+  "run_id": "072c33c7-ca0b-48fd-9221-203283dbbc66",
   "schema_version": "company_event_timeline.v2"
 }
