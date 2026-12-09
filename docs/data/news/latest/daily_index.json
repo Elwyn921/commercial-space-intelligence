@@ -1,15 +1,28 @@
 {
   "artifact_version": 1,
-  "day_count": 591,
+  "day_count": 592,
   "days": [
     {
-      "company_count": 3,
+      "company_count": 1,
+      "company_ids": [
+        "spacex"
+      ],
+      "count": 1,
+      "date": "2026-12-10",
+      "inferred_date_count": 0,
+      "source_types": [
+        "rss"
+      ]
+    },
+    {
+      "company_count": 4,
       "company_ids": [
         "blue_origin",
         "cas_space",
+        "i_space",
         "spacex"
       ],
-      "count": 5,
+      "count": 13,
       "date": "2026-12-09",
       "inferred_date_count": 0,
       "source_types": [
@@ -17,16 +30,17 @@
       ]
     },
     {
-      "company_count": 6,
+      "company_count": 7,
       "company_ids": [
         "blue_origin",
         "galactic_energy",
         "galaxyspace",
+        "landspace",
         "minospace",
         "spacex",
         "yuanxin_satellite"
       ],
-      "count": 28,
+      "count": 35,
       "date": "2026-12-08",
       "inferred_date_count": 0,
       "source_types": [
@@ -41,7 +55,7 @@
         "galaxyspace",
         "spacex"
       ],
-      "count": 40,
+      "count": 44,
       "date": "2026-12-07",
       "inferred_date_count": 0,
       "source_types": [
@@ -55,7 +69,7 @@
         "minospace",
         "spacex"
       ],
-      "count": 30,
+      "count": 31,
       "date": "2026-12-06",
       "inferred_date_count": 0,
       "source_types": [
@@ -115,12 +129,11 @@
       ]
     },
     {
-      "company_count": 6,
+      "company_count": 5,
       "company_ids": [
         "blue_origin",
         "cas_space",
         "china_satnet",
-        "landspace",
         "minospace",
         "spacex"
       ],
@@ -140,7 +153,7 @@
         "landspace",
         "spacex"
       ],
-      "count": 99,
+      "count": 105,
       "date": "2026-12-01",
       "inferred_date_count": 0,
       "source_types": [
@@ -249,7 +262,7 @@
         "spacex",
         "yushi_space"
       ],
-      "count": 42,
+      "count": 43,
       "date": "2026-11-24",
       "inferred_date_count": 0,
       "source_types": [
@@ -295,7 +308,7 @@
         "i_space",
         "spacex"
       ],
-      "count": 51,
+      "count": 52,
       "date": "2026-11-21",
       "inferred_date_count": 0,
       "source_types": [
@@ -314,7 +327,7 @@
         "spacex",
         "yuanxin_satellite"
       ],
-      "count": 93,
+      "count": 94,
       "date": "2026-11-20",
       "inferred_date_count": 0,
       "source_types": [
@@ -349,7 +362,7 @@
         "landspace",
         "spacex"
       ],
-      "count": 133,
+      "count": 135,
       "date": "2026-11-18",
       "inferred_date_count": 0,
       "source_types": [
@@ -364,7 +377,7 @@
         "galactic_energy",
         "spacex"
       ],
-      "count": 55,
+      "count": 56,
       "date": "2026-11-17",
       "inferred_date_count": 0,
       "source_types": [
@@ -391,7 +404,7 @@
         "spacex",
         "yuanxin_satellite"
       ],
-      "count": 75,
+      "count": 76,
       "date": "2026-11-15",
       "inferred_date_count": 0,
       "source_types": [
@@ -443,7 +456,7 @@
         "spacex",
         "yuanxin_satellite"
       ],
-      "count": 84,
+      "count": 85,
       "date": "2026-11-12",
       "inferred_date_count": 0,
       "source_types": [
@@ -539,7 +552,7 @@
         "spacex",
         "yuanxin_satellite"
       ],
-      "count": 132,
+      "count": 133,
       "date": "2026-11-06",
       "inferred_date_count": 0,
       "source_types": [
@@ -556,7 +569,7 @@
         "galaxyspace",
         "spacex"
       ],
-      "count": 251,
+      "count": 252,
       "date": "2026-11-05",
       "inferred_date_count": 0,
       "source_types": [
@@ -8095,10 +8108,10 @@
       ]
     }
   ],
-  "generated_at": "2026-12-09T02:59:10.182726Z",
+  "generated_at": "2026-12-09T19:32:51.677187Z",
   "inferred_date_count": 1,
-  "run_id": "342014b5-1cc7-43ab-bf4f-90548c6c4308",
+  "run_id": "58760159-1c76-4371-9a38-86b51bbfed96",
   "schema_version": "daily_news_index.v1",
   "timezone": "Asia/Shanghai",
-  "total_items": 18341
+  "total_items": 18378
 }
