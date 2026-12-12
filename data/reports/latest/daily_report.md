@@ -1,14 +1,14 @@
-# 每日新闻情报日报 - 2026-12-11
+# 每日新闻情报日报 - 2026-12-12
 
-- Report ID: daily-2026-12-12-14bfaebf
-- Source run: 7ca9699c-7c25-4ea2-9342-0eef645bfcfd
+- Report ID: daily-2026-12-12-af549902
+- Source run: 27be1fff-c29c-4792-a48a-3a76d5380bad
 - Generation status: skipped_no_secret
 - Companies covered: 1
-- Total items: 2
+- Total items: 3
 
 ## Executive Summary
 
-2026-12-12 共收录 2 条新闻，覆盖 1 家公司。新闻量靠前的公司包括 SpaceX。
+2026-12-12 共收录 3 条新闻，覆盖 1 家公司。新闻量靠前的公司包括 SpaceX。
 
 ## Industry Chain Sections
 
@@ -31,13 +31,15 @@ No LLM summary.
 
 No LLM summary.
 
+- [SpaceX Falcon 9 launches secretive U.S. spy satellite a day after initial launch scrubbed - Starlust.org](https://news.google.com/rss/articles/CBMirwFBVV95cUxOQzljU04tbHI2bUV5aEM2UG0zbmJ6Y0ZNSWNhN3ZhYVlZZW80TnRLVklpSUI0bEh0OU42RzNZZEw5ZHNHREE5STVoUS1QWmNzMkE0dGluakROOGM2TUx6SDNBWWlKOFZNUGtGbVVmUlRlQnc1d3BGWG43TlI3NkRDSUxMUXdtWDcxeElvZVYwb2JGQmExcDY3UHpkUEUtQVRWRUR2ZzZqMUo1d09nVWRR?oc=5) SpaceX
+- [SpaceX launched a classified spy satellite mission, its 129th Falcon 9 flight this year](http://www.bing.com/news/apiclick.aspx?aid=&tid=6b1d3f74295847688bec83a168c24d96&url=https%3A%2F%2Fwww.msn.com%2Fen-us%2Fnews%2Fother%2Fspacex-launched-a-classified-spy-satellite-mission-its-129th-falcon-9-flight-this-year%2Far-AA2jpzy3&c=1524047715939731365&mkt=en-us) SpaceX
 - [Planet Labs: We’ll launch 60+ satellites in 2027; launcher supply bottleneck, even without SpaceX, is overstated](https://www.spaceintelreport.com/planet-labs-well-launch-60-satellites-in-2027-launcher-supply-bottleneck-even-without-spacex-is-overstated) SpaceX
-- [Amazon Orders 120 Blue Origin Launches and 70+ From Relativity: Can It Catch SpaceX Starlink? -( $AAPL $AMZN $BA $GOOGL $GSAT $LMT $SPCX $TMUS $UAL ) - Howl.Link](https://news.google.com/rss/articles/CBMiO0FVX3lxTFAyNXRWRFNtLWZWUm5td1pYOUtKVXB1TGt0VU5scWdqRkdmMkU3ZnpPOFEtb3NSNm1DcUpF?oc=5) SpaceX
 
 ## Top News
 
+- [SpaceX Falcon 9 launches secretive U.S. spy satellite a day after initial launch scrubbed - Starlust.org](https://news.google.com/rss/articles/CBMirwFBVV95cUxOQzljU04tbHI2bUV5aEM2UG0zbmJ6Y0ZNSWNhN3ZhYVlZZW80TnRLVklpSUI0bEh0OU42RzNZZEw5ZHNHREE5STVoUS1QWmNzMkE0dGluakROOGM2TUx6SDNBWWlKOFZNUGtGbVVmUlRlQnc1d3BGWG43TlI3NkRDSUxMUXdtWDcxeElvZVYwb2JGQmExcDY3UHpkUEUtQVRWRUR2ZzZqMUo1d09nVWRR?oc=5) SpaceX
+- [SpaceX launched a classified spy satellite mission, its 129th Falcon 9 flight this year](http://www.bing.com/news/apiclick.aspx?aid=&tid=6b1d3f74295847688bec83a168c24d96&url=https%3A%2F%2Fwww.msn.com%2Fen-us%2Fnews%2Fother%2Fspacex-launched-a-classified-spy-satellite-mission-its-129th-falcon-9-flight-this-year%2Far-AA2jpzy3&c=1524047715939731365&mkt=en-us) SpaceX
 - [Planet Labs: We’ll launch 60+ satellites in 2027; launcher supply bottleneck, even without SpaceX, is overstated](https://www.spaceintelreport.com/planet-labs-well-launch-60-satellites-in-2027-launcher-supply-bottleneck-even-without-spacex-is-overstated) SpaceX
-- [Amazon Orders 120 Blue Origin Launches and 70+ From Relativity: Can It Catch SpaceX Starlink? -( $AAPL $AMZN $BA $GOOGL $GSAT $LMT $SPCX $TMUS $UAL ) - Howl.Link](https://news.google.com/rss/articles/CBMiO0FVX3lxTFAyNXRWRFNtLWZWUm5td1pYOUtKVXB1TGt0VU5scWdqRkdmMkU3ZnpPOFEtb3NSNm1DcUpF?oc=5) SpaceX
 
 ## Risks And Watchpoints
 
@@ -47,4 +49,4 @@ No LLM summary.
 
 ## Source Health
 
-degraded: 14/26 sources succeeded.
+degraded: 15/26 sources succeeded.
