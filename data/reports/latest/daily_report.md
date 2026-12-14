@@ -1,14 +1,14 @@
 # 每日新闻情报日报 - 2026-12-14
 
-- Report ID: daily-2026-12-14-964eeb64
-- Source run: 7d451cdc-fc25-4b48-a726-eb91031e75c1
+- Report ID: daily-2026-12-15-eedac77d
+- Source run: 4b7bef33-2101-48e8-a76d-afee2dafb3a2
 - Generation status: skipped_no_secret
-- Companies covered: 2
+- Companies covered: 1
 - Total items: 3
 
 ## Executive Summary
 
-2026-12-14 共收录 3 条新闻，覆盖 2 家公司。新闻量靠前的公司包括 SpaceX、Blue Origin。
+2026-12-15 共收录 3 条新闻，覆盖 1 家公司。新闻量靠前的公司包括 SpaceX。
 
 ## Industry Chain Sections
 
@@ -31,15 +31,15 @@ No LLM summary.
 
 No LLM summary.
 
-- [Live coverage: SpaceX to launch satellites for the Space Force to aid tracking airborne targets](https://spaceflightnow.com/2026/12/14/live-coverage-spacex-to-launch-satellites-for-the-space-force-to-aid-tracking-airborne-targets) SpaceX
-- [SpaceX, Blue Origin Are Tapping Supercooled LNG For Rocket Fuel - gCaptain](https://news.google.com/rss/articles/CBMijAFBVV95cUxNbGZZR0tIM3dLSElvc21FcXBCWFB5LVZuVkdlOWtmNUg5bzB1dW1PaE0ybW1lUXFudDBvd3VTZzZxb3RhVEl0V1JfTzVVMXJJNy1PWmhTRGJxay1HTlVwZlFwSmxMdEprQU9PNFplem1CaWtRMGt1SXFWN0hQc01EM2w0bjAzNjUwUlRXZQ?oc=5) Blue Origin
-- [How SpaceX plans to launch larger Starlink satellites with Starship](http://www.bing.com/news/apiclick.aspx?aid=&tid=6b1f57cbbbdb4f1c8b2066c9a160c2c1&url=https%3A%2F%2Fwww.msn.com%2Fen-us%2Fnews%2Fother%2Fwhy-spacex-needs-starship-to-launch-giant-new-starlink-satellites%2Fvi-AA2hYI8G&c=11690365301746097991&mkt=en-us) SpaceX
+- [SpaceX's next Starship flight will shut main engines down 1 second earlier](https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster) SpaceX
+- [SpaceX fires up Super Heavy, welcomes different Starship booster to Florida for 1st Space Coast launch (video, photos)](https://www.space.com/space-exploration/launches-spacecraft/spacex-fires-up-super-heavy-welcomes-different-starship-booster-to-florida-for-1st-space-coast-launch-video-photos) SpaceX
+- [Globalstar, Elveo Mobile, Starlink on the EU 2-GHz D2D spectrum licensing: No one spends billions if market isn’t global](https://www.spaceintelreport.com/globalstar-elveo-mobile-starlink-on-the-eu-2-ghz-spectrum-licensing-no-one-will-spend-billions-if-market-is-not-global) SpaceX
 
 ## Top News
 
-- [Live coverage: SpaceX to launch satellites for the Space Force to aid tracking airborne targets](https://spaceflightnow.com/2026/12/14/live-coverage-spacex-to-launch-satellites-for-the-space-force-to-aid-tracking-airborne-targets) SpaceX
-- [SpaceX, Blue Origin Are Tapping Supercooled LNG For Rocket Fuel - gCaptain](https://news.google.com/rss/articles/CBMijAFBVV95cUxNbGZZR0tIM3dLSElvc21FcXBCWFB5LVZuVkdlOWtmNUg5bzB1dW1PaE0ybW1lUXFudDBvd3VTZzZxb3RhVEl0V1JfTzVVMXJJNy1PWmhTRGJxay1HTlVwZlFwSmxMdEprQU9PNFplem1CaWtRMGt1SXFWN0hQc01EM2w0bjAzNjUwUlRXZQ?oc=5) Blue Origin
-- [How SpaceX plans to launch larger Starlink satellites with Starship](http://www.bing.com/news/apiclick.aspx?aid=&tid=6b1f57cbbbdb4f1c8b2066c9a160c2c1&url=https%3A%2F%2Fwww.msn.com%2Fen-us%2Fnews%2Fother%2Fwhy-spacex-needs-starship-to-launch-giant-new-starlink-satellites%2Fvi-AA2hYI8G&c=11690365301746097991&mkt=en-us) SpaceX
+- [SpaceX's next Starship flight will shut main engines down 1 second earlier](https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster) SpaceX
+- [SpaceX fires up Super Heavy, welcomes different Starship booster to Florida for 1st Space Coast launch (video, photos)](https://www.space.com/space-exploration/launches-spacecraft/spacex-fires-up-super-heavy-welcomes-different-starship-booster-to-florida-for-1st-space-coast-launch-video-photos) SpaceX
+- [Globalstar, Elveo Mobile, Starlink on the EU 2-GHz D2D spectrum licensing: No one spends billions if market isn’t global](https://www.spaceintelreport.com/globalstar-elveo-mobile-starlink-on-the-eu-2-ghz-spectrum-licensing-no-one-will-spend-billions-if-market-is-not-global) SpaceX
 
 ## Risks And Watchpoints
 
@@ -49,4 +49,4 @@ No LLM summary.
 
 ## Source Health
 
-degraded: 0/37 sources succeeded.
+degraded: 15/26 sources succeeded.
