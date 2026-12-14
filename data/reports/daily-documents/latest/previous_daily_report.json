@@ -1,95 +1,95 @@
 {
-  "as_of_date": "2026-12-13",
+  "as_of_date": "2026-12-14",
   "companies": [
     {
       "company_id": "spacex",
       "company_name": "SpaceX",
       "event_types": {
-        "launch": 4
+        "launch": 2,
+        "other": 1
       },
-      "item_count": 4,
-      "latest_title": "SpaceX Falcon 9 launches secretive U.S. spy satellite a day after initial launch scrubbed - Starlust.org"
+      "item_count": 3,
+      "latest_title": "Starship Flight 16 completes pre-flight testing as Booster 24 Arrives at KSC"
     },
     {
-      "company_id": "galaxyspace",
-      "company_name": "银河航天",
+      "company_id": "blue_origin",
+      "company_name": "Blue Origin",
       "event_types": {
-        "market": 1
+        "launch": 2
       },
-      "item_count": 1,
-      "latest_title": "估值320亿、雷军也投了，国内商业航天首家独角兽银河航天冲刺上市 - 新浪财经"
+      "item_count": 2,
+      "latest_title": "Blue Origin rebuilt New Glenn’s pad. Proving 20 launches will take more than capacity"
     }
   ],
   "company_count": 2,
   "document_type": "previous_day_daily_report",
   "event_type_counts": {
     "launch": 4,
-    "market": 1
+    "other": 1
   },
-  "generated_at": "2026-12-13T14:26:56.129732Z",
-  "period_end": "2026-12-12",
-  "period_start": "2026-12-12",
-  "report_date": "2026-12-12",
+  "generated_at": "2026-12-14T15:39:41.898088Z",
+  "period_end": "2026-12-13",
+  "period_start": "2026-12-13",
+  "report_date": "2026-12-13",
   "schema_version": "daily_document.v1",
-  "source_count": 5,
+  "source_count": 4,
   "source_counts": {
-    "Howl.Link": 1,
-    "Starlust.org": 1,
-    "bing.com": 1,
-    "spaceintelreport.com": 1,
-    "新浪财经": 1
+    "Florida Today": 1,
+    "NASASpaceflight": 1,
+    "Spaceflight Now": 1,
+    "bing.com": 2
   },
-  "summary": "2026-12-12 共归档 5 条新闻，覆盖 2 家公司、5 个信息来源。 新闻量较多的公司包括 SpaceX、银河航天。",
+  "summary": "2026-12-13 共归档 5 条新闻，覆盖 2 家公司、4 个信息来源。 新闻量较多的公司包括 SpaceX、Blue Origin。",
   "top_items": [
     {
       "company_id": "spacex",
       "company_name": "SpaceX",
       "event_type": "launch",
-      "item_id": "6efc536c55361cfc",
-      "published_at": "2026-12-12T10:33:44Z",
-      "source_name": "Starlust.org",
-      "title": "SpaceX Falcon 9 launches secretive U.S. spy satellite a day after initial launch scrubbed - Starlust.org",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQzljU04tbHI2bUV5aEM2UG0zbmJ6Y0ZNSWNhN3ZhYVlZZW80TnRLVklpSUI0bEh0OU42RzNZZEw5ZHNHREE5STVoUS1QWmNzMkE0dGluakROOGM2TUx6SDNBWWlKOFZNUGtGbVVmUlRlQnc1d3BGWG43TlI3NkRDSUxMUXdtWDcxeElvZVYwb2JGQmExcDY3UHpkUEUtQVRWRUR2ZzZqMUo1d09nVWRR?oc=5"
+      "item_id": "0ed0934e9c76bcf8",
+      "published_at": "2026-12-13T13:23:52Z",
+      "source_name": "NASASpaceflight",
+      "title": "Starship Flight 16 completes pre-flight testing as Booster 24 Arrives at KSC",
+      "url": "https://www.nasaspaceflight.com/2026/12/flight-16-testing-booster-24-arrives-ksc"
     },
     {
       "company_id": "spacex",
       "company_name": "SpaceX",
       "event_type": "launch",
-      "item_id": "5cd1f4dad29d2b6f",
-      "published_at": "2026-12-12T03:15:00Z",
+      "item_id": "0f4b24ab5f2ee3f9",
+      "published_at": "2026-12-13T12:59:40Z",
+      "source_name": "Spaceflight Now",
+      "title": "Watch live: First Starship booster bound for a Florida launch rolls off at Kennedy",
+      "url": "https://spaceflightnow.com/2026/12/13/watch-live-first-starship-booster-bound-for-a-florida-launch-rolls-off-at-kennedy"
+    },
+    {
+      "company_id": "blue_origin",
+      "company_name": "Blue Origin",
+      "event_type": "launch",
+      "item_id": "64be7352af4cc482",
+      "published_at": "2026-12-13T12:50:00Z",
       "source_name": "bing.com",
-      "title": "SpaceX launched a classified spy satellite mission, its 129th Falcon 9 flight this year",
-      "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b1d3f74295847688bec83a168c24d96&url=https%3A%2F%2Fwww.msn.com%2Fen-us%2Fnews%2Fother%2Fspacex-launched-a-classified-spy-satellite-mission-its-129th-falcon-9-flight-this-year%2Far-AA2jpzy3&c=1524047715939731365&mkt=en-us"
+      "title": "Blue Origin rebuilt New Glenn’s pad. Proving 20 launches will take more than capacity",
+      "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b1f57d2735547498814e4eebec4da4a&url=https%3A%2F%2Fwww.msn.com%2Fen-us%2Fnews%2Fother%2Fblue-origin-rebuilt-new-glenn-s-pad-proving-20-launches-will-take-more-than-capacity%2Fgm-GM0DD8A7D9&c=12092448749396849202&mkt=en-us"
+    },
+    {
+      "company_id": "blue_origin",
+      "company_name": "Blue Origin",
+      "event_type": "launch",
+      "item_id": "fd3a73b97c4e4757",
+      "published_at": "2026-12-13T10:05:00Z",
+      "source_name": "Florida Today",
+      "title": "Blue Origin rebuilt its rocket pad. Now, can Blue launch 20 times in 2027? - Florida Today",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPakg0d0t0VGFpbnQyZGtiZGVETm1nRFk4RGI4Qi1QcEo1b1hSV3JZTm9Pc1FwalVaUVM2ZVRnQTdreEVYM3ViWThGWnQ0Vm51dmdiRnNyQ1ptNWg2SHJwQlc5VFdiVERGalk0cG5vWEVYS24yN1pyQmtKSzRsZ21FQ3NjRTJPbjRtWGZFdDNBUWVPdVp6TzZUOEJXd2dTUGFycDZ4dDVJNlAxbzA3LWZxd0hBOV9LQllXR2hsaUc3WTBvcWxrUDVYZnM5R3NZYmZkdGoyZUdsQm11NTUxUHMxYUpJaTE5c213T01xS2xjeG9tZjR3NlVRdXhWN2d2cGhfa3I0WDVPa09udw?oc=5"
     },
     {
       "company_id": "spacex",
       "company_name": "SpaceX",
-      "event_type": "launch",
-      "item_id": "c0c840a8483cf52c",
-      "published_at": "2026-12-11T16:56:28Z",
-      "source_name": "spaceintelreport.com",
-      "title": "Planet Labs: We’ll launch 60+ satellites in 2027; launcher supply bottleneck, even without SpaceX, is overstated",
-      "url": "https://www.spaceintelreport.com/planet-labs-well-launch-60-satellites-in-2027-launcher-supply-bottleneck-even-without-spacex-is-overstated"
-    },
-    {
-      "company_id": "spacex",
-      "company_name": "SpaceX",
-      "event_type": "launch",
-      "item_id": "754b87a49e316a3d",
-      "published_at": "2026-12-11T16:29:42Z",
-      "source_name": "Howl.Link",
-      "title": "Amazon Orders 120 Blue Origin Launches and 70+ From Relativity: Can It Catch SpaceX Starlink? -( $AAPL $AMZN $BA $GOOGL $GSAT $LMT $SPCX $TMUS $UAL ) - Howl.Link",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFAyNXRWRFNtLWZWUm5td1pYOUtKVXB1TGt0VU5scWdqRkdmMkU3ZnpPOFEtb3NSNm1DcUpF?oc=5"
-    },
-    {
-      "company_id": "galaxyspace",
-      "company_name": "银河航天",
-      "event_type": "market",
-      "item_id": "02788bb0e1c97572",
-      "published_at": "2026-12-12T14:09:00Z",
-      "source_name": "新浪财经",
-      "title": "估值320亿、雷军也投了，国内商业航天首家独角兽银河航天冲刺上市 - 新浪财经",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdVc4cTFQZ3JEZENMdGE4dU8xVXZQX3g0YjBiTTlSbWFLbHF1eVRxSW5aZ01pM1ozTFFYWGZDbEZwc0oySDBsVGtGQnJhaW1pNDhYVFMtc05rVy1UOUVraVhNUTdxcm0tMl9jZHhQRjgxTjhGR3RyeDlMWjdiaElDU01BZmQ4UDg?oc=5"
+      "event_type": "other",
+      "item_id": "466e42ae30be1b87",
+      "published_at": "2026-12-13T06:36:00Z",
+      "source_name": "bing.com",
+      "title": "Starlink’s Net Adds Slowed to About 280,000 in November From Over 420,000. That’s a Problem for SpaceX",
+      "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b1f57cbbbdb4f1c8b2066c9a160c2c1&url=https%3A%2F%2Ffinance.yahoo.com%2Fmarkets%2Fstocks%2Farticles%2Fstarlink-net-adds-slowed-280-143602271.html&c=16303609875109374655&mkt=en-us"
     }
   ],
   "total_items": 5
