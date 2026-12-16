@@ -1,0 +1,870 @@
+{
+  "as_of_date": "2026-12-17",
+  "generated_at": "2026-12-16T20:30:58.261078Z",
+  "market_data_source": {
+    "delay_notice": "中国航天航空指数来自东方财富；美国板块为等权篮子。行情可能延迟，不构成投资建议。",
+    "expected_instruments": 21,
+    "quoted_instruments": 21,
+    "request_count": 2,
+    "source_id": "multi_source_market_data",
+    "source_name": "新浪财经 + 东方财富",
+    "sources": [
+      {
+        "expected_instruments": 20,
+        "quoted_instruments": 20,
+        "source_id": "sina_finance",
+        "source_name": "新浪财经行情"
+      },
+      {
+        "expected_instruments": 1,
+        "quoted_instruments": 1,
+        "source_id": "eastmoney",
+        "source_name": "东方财富行情"
+      }
+    ],
+    "status": "current"
+  },
+  "markets": {
+    "china": {
+      "advancers": 1,
+      "basket_change_pct": -0.703,
+      "basket_name": "中国航空航天板块等权篮子",
+      "change_pct": -0.703,
+      "currency": "CNY",
+      "decliners": 9,
+      "display_name": "中国航空航天板块",
+      "expected_instrument_count": 11,
+      "index_change_amount": -196.98,
+      "index_change_pct": -0.46,
+      "index_code": "BK0480",
+      "index_name": "航天航空指数",
+      "index_previous_close": 42856.47,
+      "index_source_name": "东方财富",
+      "index_source_timestamp": "2026-12-16 15:39:57",
+      "index_source_url": "https://quote.eastmoney.com/bk/90.BK0480.html",
+      "index_status": "current",
+      "index_value": 42659.49,
+      "industry_index": {
+        "change_amount": -196.98,
+        "change_pct": -0.46,
+        "high": 43282.13,
+        "instrument_type": "industry_index",
+        "low": 42298.12,
+        "name": "航天航空指数",
+        "open": 42575.61,
+        "previous_close": 42856.47,
+        "price": 42659.49,
+        "provider_id": "eastmoney",
+        "provider_name": "东方财富",
+        "secid": "90.BK0480",
+        "source_name": "航天航空",
+        "source_timestamp": "2026-12-16 15:39:57",
+        "source_url": "https://quote.eastmoney.com/bk/90.BK0480.html",
+        "status": "current",
+        "symbol": "BK0480",
+        "ticker": "BK0480",
+        "turnover": 12683263829.0,
+        "volume": 6318893.0
+      },
+      "member_count": 10,
+      "members": [
+        {
+          "change_amount": 0.07,
+          "change_pct": 0.143,
+          "high": 49.45,
+          "low": 48.19,
+          "name": "中国卫星",
+          "open": 48.5,
+          "previous_close": 48.91,
+          "price": 48.98,
+          "source_name": "中国卫星",
+          "source_timestamp": "2026-12-16 15:34:59",
+          "status": "current",
+          "symbol": "sh600118",
+          "ticker": "600118.SH",
+          "volume": 13981858.0
+        },
+        {
+          "change_amount": -0.16,
+          "change_pct": -0.818,
+          "high": 19.82,
+          "low": 19.34,
+          "name": "中航西飞",
+          "open": 19.47,
+          "previous_close": 19.56,
+          "price": 19.4,
+          "source_name": "中航西飞",
+          "source_timestamp": "2026-12-16 16:29:45",
+          "status": "current",
+          "symbol": "sz000768",
+          "ticker": "000768.SZ",
+          "volume": 14052306.0
+        },
+        {
+          "change_amount": -0.34,
+          "change_pct": -0.804,
+          "high": 42.29,
+          "low": 41.54,
+          "name": "中航沈飞",
+          "open": 42.08,
+          "previous_close": 42.27,
+          "price": 41.93,
+          "source_name": "中航沈飞",
+          "source_timestamp": "2026-12-16 15:34:59",
+          "status": "current",
+          "symbol": "sh600760",
+          "ticker": "600760.SH",
+          "volume": 9807240.0
+        },
+        {
+          "change_amount": -0.01,
+          "change_pct": -0.031,
+          "high": 32.86,
+          "low": 31.95,
+          "name": "航发动力",
+          "open": 32.32,
+          "previous_close": 32.54,
+          "price": 32.53,
+          "source_name": "航发动力",
+          "source_timestamp": "2026-12-16 15:34:59",
+          "status": "current",
+          "symbol": "sh600893",
+          "ticker": "600893.SH",
+          "volume": 15143700.0
+        },
+        {
+          "change_amount": -0.14,
+          "change_pct": -1.337,
+          "high": 10.45,
+          "low": 10.3,
+          "name": "中航机载",
+          "open": 10.43,
+          "previous_close": 10.47,
+          "price": 10.33,
+          "source_name": "中航机载",
+          "source_timestamp": "2026-12-16 15:34:59",
+          "status": "current",
+          "symbol": "sh600372",
+          "ticker": "600372.SH",
+          "volume": 18460470.0
+        },
+        {
+          "change_amount": -0.12,
+          "change_pct": -1.042,
+          "high": 11.57,
+          "low": 11.27,
+          "name": "航天电子",
+          "open": 11.39,
+          "previous_close": 11.52,
+          "price": 11.4,
+          "source_name": "航天电子",
+          "source_timestamp": "2026-12-16 15:34:59",
+          "status": "current",
+          "symbol": "sh600879",
+          "ticker": "600879.SH",
+          "volume": 45402681.0
+        },
+        {
+          "change_amount": -0.13,
+          "change_pct": -1.216,
+          "high": 10.73,
+          "low": 10.41,
+          "name": "航天发展",
+          "open": 10.56,
+          "previous_close": 10.69,
+          "price": 10.56,
+          "source_name": "航天发展",
+          "source_timestamp": "2026-12-16 16:29:45",
+          "status": "current",
+          "symbol": "sz000547",
+          "ticker": "000547.SZ",
+          "volume": 41980700.0
+        },
+        {
+          "change_amount": -0.04,
+          "change_pct": -0.266,
+          "high": 15.08,
+          "low": 14.74,
+          "name": "航天彩虹",
+          "open": 14.88,
+          "previous_close": 15.01,
+          "price": 14.97,
+          "source_name": "航天彩虹",
+          "source_timestamp": "2026-12-16 16:30:00",
+          "status": "current",
+          "symbol": "sz002389",
+          "ticker": "002389.SZ",
+          "volume": 9451342.0
+        },
+        {
+          "change_amount": -0.1,
+          "change_pct": -0.582,
+          "high": 17.38,
+          "low": 16.86,
+          "name": "广联航空",
+          "open": 16.91,
+          "previous_close": 17.17,
+          "price": 17.07,
+          "source_name": "广联航空",
+          "source_timestamp": "2026-12-16 16:29:15",
+          "status": "current",
+          "symbol": "sz300900",
+          "ticker": "300900.SZ",
+          "volume": 8474789.0
+        },
+        {
+          "change_amount": -0.36,
+          "change_pct": -1.075,
+          "high": 33.68,
+          "low": 32.9,
+          "name": "中无人机",
+          "open": 33.06,
+          "previous_close": 33.5,
+          "price": 33.14,
+          "source_name": "中无人机",
+          "source_timestamp": "2026-12-16 15:34:59",
+          "status": "current",
+          "symbol": "sh688297",
+          "ticker": "688297.SH",
+          "volume": 8948840.0
+        }
+      ],
+      "quoted_instrument_count": 11,
+      "quoted_member_count": 10,
+      "sector_id": "china",
+      "status": "current",
+      "unchanged": 0
+    },
+    "united_states": {
+      "advancers": 3,
+      "basket_change_pct": -1.296,
+      "basket_name": "美国航空航天板块等权篮子",
+      "change_pct": -1.296,
+      "currency": "USD",
+      "decliners": 7,
+      "display_name": "美国航空航天板块",
+      "expected_instrument_count": 10,
+      "index_change_amount": null,
+      "index_change_pct": null,
+      "index_code": null,
+      "index_name": null,
+      "index_previous_close": null,
+      "index_source_name": null,
+      "index_source_timestamp": null,
+      "index_source_url": null,
+      "index_status": "not_configured",
+      "index_value": null,
+      "industry_index": null,
+      "member_count": 10,
+      "members": [
+        {
+          "change_amount": 0.03,
+          "change_pct": 0.02,
+          "high": 150.46,
+          "low": 147.9716,
+          "name": "Boeing",
+          "open": 149.5,
+          "previous_close": 150.17,
+          "price": 150.2,
+          "source_name": "波音",
+          "source_timestamp": "2026-12-17 04:30:49",
+          "status": "current",
+          "symbol": "gb_ba",
+          "ticker": "BA",
+          "volume": 9175313.0
+        },
+        {
+          "change_amount": -12.02,
+          "change_pct": -2.04,
+          "high": 581.09,
+          "low": 570.26,
+          "name": "Lockheed Martin",
+          "open": 577.35,
+          "previous_close": 588.22,
+          "price": 576.2,
+          "source_name": "洛克希德马丁",
+          "source_timestamp": "2026-12-17 04:30:48",
+          "status": "current",
+          "symbol": "gb_lmt",
+          "ticker": "LMT",
+          "volume": 668187.0
+        },
+        {
+          "change_amount": -1.95,
+          "change_pct": -0.98,
+          "high": 198.57,
+          "low": 194.32,
+          "name": "RTX",
+          "open": 196.55,
+          "previous_close": 199.65,
+          "price": 197.7,
+          "source_name": "RTX",
+          "source_timestamp": "2026-12-17 04:30:48",
+          "status": "current",
+          "symbol": "gb_rtx",
+          "ticker": "RTX",
+          "volume": 2536975.0
+        },
+        {
+          "change_amount": -19.11,
+          "change_pct": -3.42,
+          "high": 554.51,
+          "low": 521.305,
+          "name": "Northrop Grumman",
+          "open": 547.85,
+          "previous_close": 558.41,
+          "price": 539.3,
+          "source_name": "诺斯洛普",
+          "source_timestamp": "2026-12-17 04:30:47",
+          "status": "current",
+          "symbol": "gb_noc",
+          "ticker": "NOC",
+          "volume": 874314.0
+        },
+        {
+          "change_amount": -4.46,
+          "change_pct": -1.23,
+          "high": 361.2908,
+          "low": 352.21,
+          "name": "General Dynamics",
+          "open": 354.17,
+          "previous_close": 363.65,
+          "price": 359.19,
+          "source_name": "通用动力",
+          "source_timestamp": "2026-12-17 04:30:49",
+          "status": "current",
+          "symbol": "gb_gd",
+          "ticker": "GD",
+          "volume": 1089220.0
+        },
+        {
+          "change_amount": -5.115,
+          "change_pct": -1.95,
+          "high": 261.05,
+          "low": 253.83,
+          "name": "L3Harris",
+          "open": 257.94,
+          "previous_close": 262.19,
+          "price": 257.075,
+          "source_name": "L3 HARRIS TECHNOLOGIES INC",
+          "source_timestamp": "2026-12-17 04:30:49",
+          "status": "current",
+          "symbol": "gb_lhx",
+          "ticker": "LHX",
+          "volume": 719498.0
+        },
+        {
+          "change_amount": 0.651,
+          "change_pct": 0.28,
+          "high": 238.44,
+          "low": 232.7,
+          "name": "Howmet Aerospace",
+          "open": 234.25,
+          "previous_close": 235.12,
+          "price": 235.771,
+          "source_name": "HWM",
+          "source_timestamp": "2026-12-17 04:30:48",
+          "status": "current",
+          "symbol": "gb_hwm",
+          "ticker": "HWM",
+          "volume": 1219652.0
+        },
+        {
+          "change_amount": -12.24,
+          "change_pct": -0.98,
+          "high": 1245.98,
+          "low": 1220.19,
+          "name": "TransDigm",
+          "open": 1229.2,
+          "previous_close": 1249.15,
+          "price": 1236.91,
+          "source_name": "TransDigm",
+          "source_timestamp": "2026-12-17 04:30:49",
+          "status": "current",
+          "symbol": "gb_tdg",
+          "ticker": "TDG",
+          "volume": 248411.0
+        },
+        {
+          "change_amount": -2.235,
+          "change_pct": -3.92,
+          "high": 56.62,
+          "low": 50.52,
+          "name": "Rocket Lab",
+          "open": 56.47,
+          "previous_close": 57.02,
+          "price": 54.785,
+          "source_name": "RKLB",
+          "source_timestamp": "2026-12-17 04:30:49",
+          "status": "current",
+          "symbol": "gb_rklb",
+          "ticker": "RKLB",
+          "volume": 33922826.0
+        },
+        {
+          "change_amount": 0.29,
+          "change_pct": 1.26,
+          "high": 23.57,
+          "low": 21.7418,
+          "name": "AST SpaceMobile",
+          "open": 23.57,
+          "previous_close": 22.98,
+          "price": 23.27,
+          "source_name": "ASTS",
+          "source_timestamp": "2026-12-17 04:30:48",
+          "status": "current",
+          "symbol": "gb_asts",
+          "ticker": "ASTS",
+          "volume": 11420819.0
+        }
+      ],
+      "quoted_instrument_count": 10,
+      "quoted_member_count": 10,
+      "sector_id": "united_states",
+      "status": "current",
+      "unchanged": 0
+    }
+  },
+  "methodology": {
+    "china_industry_index": "东方财富航天航空行业板块指数实时点位",
+    "news_index": "过去 30 个自然日日均=100",
+    "sector_basket": "arithmetic_mean_member_change_pct",
+    "sector_basket_note": "Basket changes are arithmetic means of current-session member percentage changes; no synthetic point level is calculated.",
+    "weighting": "equal_weight"
+  },
+  "news_activity": {
+    "as_of_date": "2026-12-17",
+    "base_value": 100,
+    "baseline_average": 52.87,
+    "baseline_days": 30,
+    "heat_label": "低热",
+    "history": [
+      {
+        "baseline_average": 96.1,
+        "date": "2026-10-19",
+        "heat_label": "低热",
+        "index_value": 42.7,
+        "news_count": 41
+      },
+      {
+        "baseline_average": 95.47,
+        "date": "2026-10-20",
+        "heat_label": "偏低",
+        "index_value": 57.6,
+        "news_count": 55
+      },
+      {
+        "baseline_average": 89.73,
+        "date": "2026-10-21",
+        "heat_label": "常态",
+        "index_value": 111.4,
+        "news_count": 100
+      },
+      {
+        "baseline_average": 91.67,
+        "date": "2026-10-22",
+        "heat_label": "低热",
+        "index_value": 46.9,
+        "news_count": 43
+      },
+      {
+        "baseline_average": 88.9,
+        "date": "2026-10-23",
+        "heat_label": "高热",
+        "index_value": 244.1,
+        "news_count": 217
+      },
+      {
+        "baseline_average": 95.73,
+        "date": "2026-10-24",
+        "heat_label": "偏低",
+        "index_value": 57.5,
+        "news_count": 55
+      },
+      {
+        "baseline_average": 96.6,
+        "date": "2026-10-25",
+        "heat_label": "常态",
+        "index_value": 97.3,
+        "news_count": 94
+      },
+      {
+        "baseline_average": 97.87,
+        "date": "2026-10-26",
+        "heat_label": "常态",
+        "index_value": 93.0,
+        "news_count": 91
+      },
+      {
+        "baseline_average": 99.17,
+        "date": "2026-10-27",
+        "heat_label": "活跃",
+        "index_value": 171.4,
+        "news_count": 170
+      },
+      {
+        "baseline_average": 104.57,
+        "date": "2026-10-28",
+        "heat_label": "常态",
+        "index_value": 103.3,
+        "news_count": 108
+      },
+      {
+        "baseline_average": 102.9,
+        "date": "2026-10-29",
+        "heat_label": "偏低",
+        "index_value": 63.2,
+        "news_count": 65
+      },
+      {
+        "baseline_average": 101.93,
+        "date": "2026-10-30",
+        "heat_label": "低热",
+        "index_value": 35.3,
+        "news_count": 36
+      },
+      {
+        "baseline_average": 99.8,
+        "date": "2026-10-31",
+        "heat_label": "偏低",
+        "index_value": 56.1,
+        "news_count": 56
+      },
+      {
+        "baseline_average": 98.9,
+        "date": "2026-11-01",
+        "heat_label": "低热",
+        "index_value": 48.5,
+        "news_count": 48
+      },
+      {
+        "baseline_average": 98.33,
+        "date": "2026-11-02",
+        "heat_label": "低热",
+        "index_value": 28.5,
+        "news_count": 28
+      },
+      {
+        "baseline_average": 99.07,
+        "date": "2026-11-03",
+        "heat_label": "活跃",
+        "index_value": 143.3,
+        "news_count": 142
+      },
+      {
+        "baseline_average": 101.23,
+        "date": "2026-11-04",
+        "heat_label": "偏低",
+        "index_value": 63.2,
+        "news_count": 64
+      },
+      {
+        "baseline_average": 102.4,
+        "date": "2026-11-05",
+        "heat_label": "高热",
+        "index_value": 254.9,
+        "news_count": 261
+      },
+      {
+        "baseline_average": 109.27,
+        "date": "2026-11-06",
+        "heat_label": "活跃",
+        "index_value": 127.2,
+        "news_count": 139
+      },
+      {
+        "baseline_average": 112.03,
+        "date": "2026-11-07",
+        "heat_label": "活跃",
+        "index_value": 123.2,
+        "news_count": 138
+      },
+      {
+        "baseline_average": 109.07,
+        "date": "2026-11-08",
+        "heat_label": "低热",
+        "index_value": 28.4,
+        "news_count": 31
+      },
+      {
+        "baseline_average": 102.6,
+        "date": "2026-11-09",
+        "heat_label": "常态",
+        "index_value": 80.9,
+        "news_count": 83
+      },
+      {
+        "baseline_average": 104.53,
+        "date": "2026-11-10",
+        "heat_label": "偏低",
+        "index_value": 59.3,
+        "news_count": 62
+      },
+      {
+        "baseline_average": 105.97,
+        "date": "2026-11-11",
+        "heat_label": "低热",
+        "index_value": 20.8,
+        "news_count": 22
+      },
+      {
+        "baseline_average": 105.5,
+        "date": "2026-11-12",
+        "heat_label": "常态",
+        "index_value": 82.5,
+        "news_count": 87
+      },
+      {
+        "baseline_average": 98.0,
+        "date": "2026-11-13",
+        "heat_label": "常态",
+        "index_value": 93.9,
+        "news_count": 92
+      },
+      {
+        "baseline_average": 96.53,
+        "date": "2026-11-14",
+        "heat_label": "偏低",
+        "index_value": 71.5,
+        "news_count": 69
+      },
+      {
+        "baseline_average": 89.9,
+        "date": "2026-11-15",
+        "heat_label": "常态",
+        "index_value": 93.4,
+        "news_count": 84
+      },
+      {
+        "baseline_average": 84.97,
+        "date": "2026-11-16",
+        "heat_label": "低热",
+        "index_value": 28.2,
+        "news_count": 24
+      },
+      {
+        "baseline_average": 84.9,
+        "date": "2026-11-17",
+        "heat_label": "偏低",
+        "index_value": 73.0,
+        "news_count": 62
+      },
+      {
+        "baseline_average": 85.57,
+        "date": "2026-11-18",
+        "heat_label": "活跃",
+        "index_value": 171.8,
+        "news_count": 147
+      },
+      {
+        "baseline_average": 89.1,
+        "date": "2026-11-19",
+        "heat_label": "常态",
+        "index_value": 93.2,
+        "news_count": 83
+      },
+      {
+        "baseline_average": 90.03,
+        "date": "2026-11-20",
+        "heat_label": "常态",
+        "index_value": 111.1,
+        "news_count": 100
+      },
+      {
+        "baseline_average": 90.03,
+        "date": "2026-11-21",
+        "heat_label": "偏低",
+        "index_value": 72.2,
+        "news_count": 65
+      },
+      {
+        "baseline_average": 90.77,
+        "date": "2026-11-22",
+        "heat_label": "低热",
+        "index_value": 12.1,
+        "news_count": 11
+      },
+      {
+        "baseline_average": 83.9,
+        "date": "2026-11-23",
+        "heat_label": "偏低",
+        "index_value": 75.1,
+        "news_count": 63
+      },
+      {
+        "baseline_average": 84.17,
+        "date": "2026-11-24",
+        "heat_label": "偏低",
+        "index_value": 59.4,
+        "news_count": 50
+      },
+      {
+        "baseline_average": 82.7,
+        "date": "2026-11-25",
+        "heat_label": "偏低",
+        "index_value": 52.0,
+        "news_count": 43
+      },
+      {
+        "baseline_average": 81.1,
+        "date": "2026-11-26",
+        "heat_label": "低热",
+        "index_value": 34.5,
+        "news_count": 28
+      },
+      {
+        "baseline_average": 76.37,
+        "date": "2026-11-27",
+        "heat_label": "低热",
+        "index_value": 32.7,
+        "news_count": 25
+      },
+      {
+        "baseline_average": 73.6,
+        "date": "2026-11-28",
+        "heat_label": "低热",
+        "index_value": 39.4,
+        "news_count": 29
+      },
+      {
+        "baseline_average": 72.4,
+        "date": "2026-11-29",
+        "heat_label": "偏低",
+        "index_value": 53.9,
+        "news_count": 39
+      },
+      {
+        "baseline_average": 72.5,
+        "date": "2026-11-30",
+        "heat_label": "偏低",
+        "index_value": 78.6,
+        "news_count": 57
+      },
+      {
+        "baseline_average": 72.53,
+        "date": "2026-12-01",
+        "heat_label": "高热",
+        "index_value": 194.4,
+        "news_count": 141
+      },
+      {
+        "baseline_average": 75.63,
+        "date": "2026-12-02",
+        "heat_label": "低热",
+        "index_value": 48.9,
+        "news_count": 37
+      },
+      {
+        "baseline_average": 75.93,
+        "date": "2026-12-03",
+        "heat_label": "常态",
+        "index_value": 118.5,
+        "news_count": 90
+      },
+      {
+        "baseline_average": 74.2,
+        "date": "2026-12-04",
+        "heat_label": "常态",
+        "index_value": 95.7,
+        "news_count": 71
+      },
+      {
+        "baseline_average": 74.43,
+        "date": "2026-12-05",
+        "heat_label": "低热",
+        "index_value": 24.2,
+        "news_count": 18
+      },
+      {
+        "baseline_average": 66.33,
+        "date": "2026-12-06",
+        "heat_label": "偏低",
+        "index_value": 54.3,
+        "news_count": 36
+      },
+      {
+        "baseline_average": 62.9,
+        "date": "2026-12-07",
+        "heat_label": "常态",
+        "index_value": 108.1,
+        "news_count": 68
+      },
+      {
+        "baseline_average": 60.57,
+        "date": "2026-12-08",
+        "heat_label": "活跃",
+        "index_value": 130.4,
+        "news_count": 79
+      },
+      {
+        "baseline_average": 62.17,
+        "date": "2026-12-09",
+        "heat_label": "偏低",
+        "index_value": 54.7,
+        "news_count": 34
+      },
+      {
+        "baseline_average": 60.53,
+        "date": "2026-12-10",
+        "heat_label": "活跃",
+        "index_value": 120.6,
+        "news_count": 73
+      },
+      {
+        "baseline_average": 60.9,
+        "date": "2026-12-11",
+        "heat_label": "偏低",
+        "index_value": 65.7,
+        "news_count": 40
+      },
+      {
+        "baseline_average": 61.5,
+        "date": "2026-12-12",
+        "heat_label": "低热",
+        "index_value": 9.8,
+        "news_count": 6
+      },
+      {
+        "baseline_average": 58.8,
+        "date": "2026-12-13",
+        "heat_label": "低热",
+        "index_value": 15.3,
+        "news_count": 9
+      },
+      {
+        "baseline_average": 56.03,
+        "date": "2026-12-14",
+        "heat_label": "低热",
+        "index_value": 33.9,
+        "news_count": 19
+      },
+      {
+        "baseline_average": 54.37,
+        "date": "2026-12-15",
+        "heat_label": "低热",
+        "index_value": 47.8,
+        "news_count": 26
+      },
+      {
+        "baseline_average": 52.43,
+        "date": "2026-12-16",
+        "heat_label": "偏低",
+        "index_value": 70.6,
+        "news_count": 37
+      },
+      {
+        "baseline_average": 52.87,
+        "date": "2026-12-17",
+        "heat_label": "低热",
+        "index_value": 3.8,
+        "news_count": 2
+      }
+    ],
+    "index_name": "SDATA 新闻活跃度指数",
+    "index_value": 3.8,
+    "is_partial_day": true,
+    "methodology": "当日去重新闻数 ÷ 前 30 个自然日日均新闻数 × 100",
+    "news_count": 2
+  },
+  "schema_version": "aerospace_index_snapshot.v4"
+}
