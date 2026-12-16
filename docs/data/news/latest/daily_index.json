@@ -1,16 +1,32 @@
 {
   "artifact_version": 1,
-  "day_count": 597,
+  "day_count": 598,
   "days": [
     {
-      "company_count": 4,
+      "company_count": 3,
       "company_ids": [
+        "blue_origin",
+        "cas_space",
+        "spacex"
+      ],
+      "count": 17,
+      "date": "2026-12-16",
+      "inferred_date_count": 0,
+      "source_types": [
+        "rss",
+        "search_api"
+      ]
+    },
+    {
+      "company_count": 5,
+      "company_ids": [
+        "blue_origin",
         "cas_space",
         "china_satnet",
         "galaxyspace",
         "spacex"
       ],
-      "count": 18,
+      "count": 22,
       "date": "2026-12-15",
       "inferred_date_count": 0,
       "source_types": [
@@ -24,7 +40,7 @@
         "landspace",
         "spacex"
       ],
-      "count": 17,
+      "count": 18,
       "date": "2026-12-14",
       "inferred_date_count": 0,
       "source_types": [
@@ -39,7 +55,7 @@
         "galactic_energy",
         "spacex"
       ],
-      "count": 8,
+      "count": 9,
       "date": "2026-12-13",
       "inferred_date_count": 0,
       "source_types": [
@@ -71,7 +87,7 @@
         "spacex",
         "yuanxin_satellite"
       ],
-      "count": 38,
+      "count": 40,
       "date": "2026-12-11",
       "inferred_date_count": 0,
       "source_types": [
@@ -88,7 +104,7 @@
         "spacex",
         "yuanxin_satellite"
       ],
-      "count": 68,
+      "count": 71,
       "date": "2026-12-10",
       "inferred_date_count": 0,
       "source_types": [
@@ -105,7 +121,7 @@
         "i_space",
         "spacex"
       ],
-      "count": 31,
+      "count": 32,
       "date": "2026-12-09",
       "inferred_date_count": 0,
       "source_types": [
@@ -124,7 +140,7 @@
         "spacex",
         "yuanxin_satellite"
       ],
-      "count": 74,
+      "count": 78,
       "date": "2026-12-08",
       "inferred_date_count": 0,
       "source_types": [
@@ -140,7 +156,7 @@
         "minospace",
         "spacex"
       ],
-      "count": 66,
+      "count": 68,
       "date": "2026-12-07",
       "inferred_date_count": 0,
       "source_types": [
@@ -205,7 +221,7 @@
         "space_pioneer",
         "spacex"
       ],
-      "count": 87,
+      "count": 88,
       "date": "2026-12-03",
       "inferred_date_count": 0,
       "source_types": [
@@ -237,7 +253,7 @@
         "landspace",
         "spacex"
       ],
-      "count": 134,
+      "count": 137,
       "date": "2026-12-01",
       "inferred_date_count": 0,
       "source_types": [
@@ -254,7 +270,7 @@
         "spacex",
         "yuanxin_satellite"
       ],
-      "count": 55,
+      "count": 56,
       "date": "2026-11-30",
       "inferred_date_count": 0,
       "source_types": [
@@ -267,7 +283,7 @@
         "galaxyspace",
         "spacex"
       ],
-      "count": 37,
+      "count": 38,
       "date": "2026-11-29",
       "inferred_date_count": 0,
       "source_types": [
@@ -346,7 +362,7 @@
         "landspace",
         "spacex"
       ],
-      "count": 48,
+      "count": 49,
       "date": "2026-11-24",
       "inferred_date_count": 0,
       "source_types": [
@@ -393,7 +409,7 @@
         "i_space",
         "spacex"
       ],
-      "count": 61,
+      "count": 63,
       "date": "2026-11-21",
       "inferred_date_count": 0,
       "source_types": [
@@ -447,7 +463,7 @@
         "landspace",
         "spacex"
       ],
-      "count": 145,
+      "count": 146,
       "date": "2026-11-18",
       "inferred_date_count": 0,
       "source_types": [
@@ -462,7 +478,7 @@
         "galactic_energy",
         "spacex"
       ],
-      "count": 60,
+      "count": 61,
       "date": "2026-11-17",
       "inferred_date_count": 0,
       "source_types": [
@@ -489,7 +505,7 @@
         "spacex",
         "yuanxin_satellite"
       ],
-      "count": 82,
+      "count": 83,
       "date": "2026-11-15",
       "inferred_date_count": 0,
       "source_types": [
@@ -568,7 +584,7 @@
         "spacex",
         "yuanxin_satellite"
       ],
-      "count": 60,
+      "count": 61,
       "date": "2026-11-10",
       "inferred_date_count": 0,
       "source_types": [
@@ -653,7 +669,7 @@
         "galaxyspace",
         "spacex"
       ],
-      "count": 259,
+      "count": 260,
       "date": "2026-11-05",
       "inferred_date_count": 0,
       "source_types": [
@@ -8192,10 +8208,10 @@
       ]
     }
   ],
-  "generated_at": "2026-12-15T17:11:44.821477Z",
+  "generated_at": "2026-12-16T08:13:58.201078Z",
   "inferred_date_count": 1,
-  "run_id": "90cd14d2-8e33-4dd3-be41-c1719e852234",
+  "run_id": "8f71d437-af18-4b0d-83df-696343763830",
   "schema_version": "daily_news_index.v1",
   "timezone": "Asia/Shanghai",
-  "total_items": 18730
+  "total_items": 18779
 }

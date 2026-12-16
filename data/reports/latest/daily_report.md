@@ -1,14 +1,14 @@
-# 每日新闻情报日报 - 2026-12-15
+# 每日新闻情报日报 - 2026-12-16
 
-- Report ID: daily-2026-12-15-12e70a47
-- Source run: 90cd14d2-8e33-4dd3-be41-c1719e852234
+- Report ID: daily-2026-12-16-a3556c40
+- Source run: 8f71d437-af18-4b0d-83df-696343763830
 - Generation status: skipped_no_secret
-- Companies covered: 4
-- Total items: 18
+- Companies covered: 3
+- Total items: 17
 
 ## Executive Summary
 
-2026-12-15 共收录 18 条新闻，覆盖 4 家公司。新闻量靠前的公司包括 SpaceX、银河航天、中国星网。
+2026-12-16 共收录 17 条新闻，覆盖 3 家公司。新闻量靠前的公司包括 中科宇航、SpaceX、Blue Origin。
 
 ## Industry Chain Sections
 
@@ -21,33 +21,33 @@ No LLM summary.
 
 No LLM summary.
 
-- [明天山东又要“刷”火箭了力箭一号遥十六16日发射_国内新闻_新闻频道 - 海峡网](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9CWUs0THFuc2xHamRfR0NkZDM4ZFpJaWJ2SnBhb19UNGFIN2JyYmo4bnVjNmZmbFZNT3pBXzAta2c1QkQ1NmhGZUFINHFwT3hzVGl2WnZnWW4tUlpTLThiUlRkZ2k0UQ?oc=5) 中科宇航
+- [中科宇航力箭一号遥十六运载火箭发射成功 - 证券日报](https://news.google.com/rss/articles/CBMib0FVX3lxTE5Va3ZyWVdPVXVTRUJaSE5wbkxyZW5GR1lVSDN4UjNGQXg0a0pabzYtaTNZNVczOTRaeWJFXzdwRDlsR2xIc3k5S2FsMlZVZmQzdUJDNjJpSWFlRHhmMV85dFhyemhpRXVpWHRXNF8zYw?oc=5) 中科宇航
+- [力箭一号遥十六运载火箭海上发射成功 - 观察者网](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9KWW1WUmRXNUk2LV96SU9GTWFjZmZ3SmxrUFpOalVEZ2p4TnVITVlmRXR0OHBtNEpBanlFVXJ5RmYxZnhPb0MzX2U3OXVQczI4Y0oycVViV2RrX1UwVjdNN19tNzB6dw?oc=5) 中科宇航
+- [“固液并举+陆海协同”，中科宇航年内开足马力攻入商业航天下个赛段 - Jiemian.com](https://news.google.com/rss/articles/CBMiWEFVX3lxTFB6VW9wRWdFZUlsaktHN1Vkek5Hbk1hcER0a1Q0OFl3OUI2LTRoY2s4WExFS3gzakc2eUNxMWdDNWxvVTFVSmZoSXFzRW1sYTg2clp1WUpzb1Q?oc=5) 中科宇航
 
 ### 卫星互联网服务
 
 No LLM summary.
 
-- [中国星网关于发布国家重点研发计划“前沿卫星互联网”重点专项2026年度公开竞争、定向择优项目申报指南的通知 - 未来天玑](https://news.google.com/rss/articles/CBMiUkFVX3lxTFAyZ0RiU1hBMWhaQ09DazZ6bnB3a3c3NVFDUjl1WGUtU0tFRG5kem83NXprSXRQQ25paFhXM3JHcEd2WjhsTVU4SlNET1RwYUZRc0E?oc=5) 中国星网
-- [银河航天冲刺IPO！创始人系安徽人 - 凤凰网财经](https://news.google.com/rss/articles/CBMiUEFVX3lxTE83ZzIxSWUweWhPeDc5elNGRWNiaE55N1R3Mms2b1JxSFlFc2xVSlRUOExfMzdsZnMtUHl3N1gyLVRDdVpwdnV4TGZEN283U2FU?oc=5) 银河航天
-- [TTTECH Explores Technologies for an Interconnected Satellite Internet](https://spacewatch.global/2026/12/tttech-explores-technologies-for-an-interconnected-satellite-internet) 银河航天
 
 ### 国外大厂
 
 No LLM summary.
 
-- [SpaceX licensed to launch Starlink services for Syria nationwide, Damascus says - The Jerusalem Post](https://news.google.com/rss/articles/CBMibEFVX3lxTE5vc25Xb1RGQWpPR2o1a2tVSlNCX1hac0RuOVlvVWpmV0NHczJDajJ4M25yWmFNWURCeGs5Z0lHWk5iU0hqc1ZLNTJfTXN1U2NuYkZfUHFMSkhhS3FlRHg3bU1hZk81WnhQOG5aMw?oc=5) SpaceX
-- [Globalstar, Elveo Mobile, and Starlink Mobile Advocate Global Market Access for European S-Band D2D Constellations](https://satnews.com/2026/12/15/globalstar-elveo-mobile-and-starlink-mobile-advocate-global-market-access-for-european-s-band-d2d-constellations) SpaceX
-- [Syria Approves Starlink, but There’s No Launch Date Yet - Tesla North](https://news.google.com/rss/articles/CBMiggFBVV95cUxNTEhfM2FnbzF0NmJPT2REdGM0U05aWmlBR1B3bTlUZ24xWkMwQXRXbjFnUG1UNEl2VVgtS0FaTlotQ3FwWUNwR0ZlcW15dERwUHBHY1hKRFgxREc5M1FEMzRVeENCRThXU1pBVU9NZW1sa3h4TEY3YlVaUUtndnhBOFVR?oc=5) SpaceX
+- [Live coverage: SpaceX Falcon to launch data satellites for the U.S. Space Force](https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force) SpaceX
+- [SpaceX rocket launch should be visible in Phoenix this week - Phoenix New Times](https://news.google.com/rss/articles/CBMirAFBVV95cUxOWHlHbWliUlRQbFczQnZMZzhTeDZ6alVxYURDQ2RpQS1YLWVpMzNCQlpJQ1FmdjRGajQ5RTRJVmdyaVBENFRWN1lUNUNPcmhXR1FJSnpuRXhxa2R4Y3VkMWJCNDZ2R1VfM2JHOVNfSFR4ckx6TlY3cnBROF9QMXdCOHVxV0VJNTJhemxmTi1xUVJJVm1oUXNERl93aDdGU3pVM1Q1VS12SFJTUDR0?oc=5) SpaceX
+- [SpaceX pulls 1,000 Starlink satellites from orbit under new safety rule - Yahoo Tech](https://news.google.com/rss/articles/CBMiigFBVV95cUxQMjNhQXdrR0o4M29iLWQzZHdaQkV1Z2lmelJfeDRLLTdJUnBLUFVyYVVRbGZPcV9INDk3QnVwR1BiY2Q5aFV0WVVQREFUMURNQ1FUQWRQNjhtTnpiSGZHanUxSk1YTThTTzBSODhTTFZua2pVMzNvTE4ycWZrbmI0UHV5SjJVc2RLbFE?oc=5) SpaceX
+- [That’s so Raven! Blue Origin gives its Blue Ring space mobility vehicle a new name in advance of key launch - GeekWire](https://news.google.com/rss/articles/CBMiakFVX3lxTE9VVXc3aGhmNEIxVmdkb25MMVBzSnd4aUozQXZzY0ROVHNmMXNwZ0szajZjSHd2ZWtQbXhpQmcwcm9YVFBydXZGWjhsN3F0TVI5LW1tb0VncTZLQlNEV3dzN1hlYklubXVFLUE?oc=5) Blue Origin
 
 ## Top News
 
-- [SpaceX licensed to launch Starlink services for Syria nationwide, Damascus says - The Jerusalem Post](https://news.google.com/rss/articles/CBMibEFVX3lxTE5vc25Xb1RGQWpPR2o1a2tVSlNCX1hac0RuOVlvVWpmV0NHczJDajJ4M25yWmFNWURCeGs5Z0lHWk5iU0hqc1ZLNTJfTXN1U2NuYkZfUHFMSkhhS3FlRHg3bU1hZk81WnhQOG5aMw?oc=5) SpaceX
-- [Globalstar, Elveo Mobile, and Starlink Mobile Advocate Global Market Access for European S-Band D2D Constellations](https://satnews.com/2026/12/15/globalstar-elveo-mobile-and-starlink-mobile-advocate-global-market-access-for-european-s-band-d2d-constellations) SpaceX
-- [Syria Approves Starlink, but There’s No Launch Date Yet - Tesla North](https://news.google.com/rss/articles/CBMiggFBVV95cUxNTEhfM2FnbzF0NmJPT2REdGM0U05aWmlBR1B3bTlUZ24xWkMwQXRXbjFnUG1UNEl2VVgtS0FaTlotQ3FwWUNwR0ZlcW15dERwUHBHY1hKRFgxREc5M1FEMzRVeENCRThXU1pBVU9NZW1sa3h4TEY3YlVaUUtndnhBOFVR?oc=5) SpaceX
-- [中国星网关于发布国家重点研发计划“前沿卫星互联网”重点专项2026年度公开竞争、定向择优项目申报指南的通知 - 未来天玑](https://news.google.com/rss/articles/CBMiUkFVX3lxTFAyZ0RiU1hBMWhaQ09DazZ6bnB3a3c3NVFDUjl1WGUtU0tFRG5kem83NXprSXRQQ25paFhXM3JHcEd2WjhsTVU4SlNET1RwYUZRc0E?oc=5) 中国星网
-- [银河航天冲刺IPO！创始人系安徽人 - 凤凰网财经](https://news.google.com/rss/articles/CBMiUEFVX3lxTE83ZzIxSWUweWhPeDc5elNGRWNiaE55N1R3Mms2b1JxSFlFc2xVSlRUOExfMzdsZnMtUHl3N1gyLVRDdVpwdnV4TGZEN283U2FU?oc=5) 银河航天
-- [明天山东又要“刷”火箭了力箭一号遥十六16日发射_国内新闻_新闻频道 - 海峡网](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9CWUs0THFuc2xHamRfR0NkZDM4ZFpJaWJ2SnBhb19UNGFIN2JyYmo4bnVjNmZmbFZNT3pBXzAta2c1QkQ1NmhGZUFINHFwT3hzVGl2WnZnWW4tUlpTLThiUlRkZ2k0UQ?oc=5) 中科宇航
-- [TTTECH Explores Technologies for an Interconnected Satellite Internet](https://spacewatch.global/2026/12/tttech-explores-technologies-for-an-interconnected-satellite-internet) 银河航天
+- [中科宇航力箭一号遥十六运载火箭发射成功 - 证券日报](https://news.google.com/rss/articles/CBMib0FVX3lxTE5Va3ZyWVdPVXVTRUJaSE5wbkxyZW5GR1lVSDN4UjNGQXg0a0pabzYtaTNZNVczOTRaeWJFXzdwRDlsR2xIc3k5S2FsMlZVZmQzdUJDNjJpSWFlRHhmMV85dFhyemhpRXVpWHRXNF8zYw?oc=5) 中科宇航
+- [力箭一号遥十六运载火箭海上发射成功 - 观察者网](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9KWW1WUmRXNUk2LV96SU9GTWFjZmZ3SmxrUFpOalVEZ2p4TnVITVlmRXR0OHBtNEpBanlFVXJ5RmYxZnhPb0MzX2U3OXVQczI4Y0oycVViV2RrX1UwVjdNN19tNzB6dw?oc=5) 中科宇航
+- [“固液并举+陆海协同”，中科宇航年内开足马力攻入商业航天下个赛段 - Jiemian.com](https://news.google.com/rss/articles/CBMiWEFVX3lxTFB6VW9wRWdFZUlsaktHN1Vkek5Hbk1hcER0a1Q0OFl3OUI2LTRoY2s4WExFS3gzakc2eUNxMWdDNWxvVTFVSmZoSXFzRW1sYTg2clp1WUpzb1Q?oc=5) 中科宇航
+- [Live coverage: SpaceX Falcon to launch data satellites for the U.S. Space Force](https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force) SpaceX
+- [SpaceX rocket launch should be visible in Phoenix this week - Phoenix New Times](https://news.google.com/rss/articles/CBMirAFBVV95cUxOWHlHbWliUlRQbFczQnZMZzhTeDZ6alVxYURDQ2RpQS1YLWVpMzNCQlpJQ1FmdjRGajQ5RTRJVmdyaVBENFRWN1lUNUNPcmhXR1FJSnpuRXhxa2R4Y3VkMWJCNDZ2R1VfM2JHOVNfSFR4ckx6TlY3cnBROF9QMXdCOHVxV0VJNTJhemxmTi1xUVJJVm1oUXNERl93aDdGU3pVM1Q1VS12SFJTUDR0?oc=5) SpaceX
+- [SpaceX pulls 1,000 Starlink satellites from orbit under new safety rule - Yahoo Tech](https://news.google.com/rss/articles/CBMiigFBVV95cUxQMjNhQXdrR0o4M29iLWQzZHdaQkV1Z2lmelJfeDRLLTdJUnBLUFVyYVVRbGZPcV9INDk3QnVwR1BiY2Q5aFV0WVVQREFUMURNQ1FUQWRQNjhtTnpiSGZHanUxSk1YTThTTzBSODhTTFZua2pVMzNvTE4ycWZrbmI0UHV5SjJVc2RLbFE?oc=5) SpaceX
+- [That’s so Raven! Blue Origin gives its Blue Ring space mobility vehicle a new name in advance of key launch - GeekWire](https://news.google.com/rss/articles/CBMiakFVX3lxTE9VVXc3aGhmNEIxVmdkb25MMVBzSnd4aUozQXZzY0ROVHNmMXNwZ0szajZjSHd2ZWtQbXhpQmcwcm9YVFBydXZGWjhsN3F0TVI5LW1tb0VncTZLQlNEV3dzN1hlYklubXVFLUE?oc=5) Blue Origin
 
 ## Risks And Watchpoints
 
