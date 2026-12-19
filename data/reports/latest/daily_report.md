@@ -1,14 +1,14 @@
 # 每日新闻情报日报 - 2026-12-19
 
-- Report ID: daily-2026-12-19-c5544ae6
-- Source run: 9c981902-475e-44f6-9fe9-223e9e4f0abe
+- Report ID: daily-2026-12-19-e141abb6
+- Source run: 9686abe0-a118-497b-b91c-aa36732ebdc1
 - Generation status: skipped_no_secret
-- Companies covered: 3
-- Total items: 7
+- Companies covered: 2
+- Total items: 10
 
 ## Executive Summary
 
-2026-12-19 共收录 7 条新闻，覆盖 3 家公司。新闻量靠前的公司包括 SpaceX、星河动力、星际荣耀。
+2026-12-19 共收录 10 条新闻，覆盖 2 家公司。新闻量靠前的公司包括 SpaceX、星河动力。
 
 ## Industry Chain Sections
 
@@ -21,8 +21,8 @@ No LLM summary.
 
 No LLM summary.
 
-- [智神星一号可重复使用火箭完成垂直起降技术验证 - 经济观察网](https://news.google.com/rss/articles/CBMiWEFVX3lxTFA4d0M0TVlqMWtGUlAzX3VzV29IbGxVeUwtUFVudHVReVFsVHo2SDhNbzU3Q0lRY2VVYnRjblFJNG5BMVFldmxrUDNpVHUzdkxlRERRRG5TUWw?oc=5) 星河动力
-- [我国可重复使用火箭产业加速发展 上市公司抢占先机 - 上海证券报·中国证券网](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5seVJSMkZKQ1FjSW9kTE5sVkZ6YU82ZnlEbmE4X2ZLN1VQRVFGbC1iMmdiLWUtWmM1OWRNbjFjMGdock9tMnRfVFRlZjVVZ3FNWEdZ?oc=5) 星际荣耀
+- [智神星一号完成垂直起降回收验证 - 新浪财经](https://news.google.com/rss/articles/CBMif0FVX3lxTE9fTml4blU4TnBHc2NpSjJ2cFVqeGcwbnBSZk1HSkxWRE5wTWFyY3JnSGJuNHlNYXRUNlFmd3hkSWtzVm8tNzhPalFLODAtaDY5dWVZeHhReXZURUVHcWdUdzZleTNqRXdOeFJFU0ZYLXlqSGFyOGVfMGpRZThwOEk?oc=5) 星河动力
+- [火鸟六号试验成功，星河动力回收验证落地，泰胜风能风电打底、航天贮箱打开新成长曲线 - 财富号](https://news.google.com/rss/articles/CBMia0FVX3lxTE41YzFCZXpUa3pfYnNQdVZ1a2ZpRW9hU0E2WTlIRnlybTAwam90NmhPbGwzT1dWVENDbmpUaC0wSTRfdTF6bDNxQzRTYVhQUVZUQWtnMUNaaG5PX3lZeHNlWnIyczA1RjBsLXJr?oc=5) 星河动力
 
 ### 卫星互联网服务
 
@@ -33,17 +33,17 @@ No LLM summary.
 
 No LLM summary.
 
-- [Live coverage: SpaceX to launch Amazon Leo satellites from Florida](https://spaceflightnow.com/2026/12/18/live-coverage-spacex-to-launch-amazon-leo-satellites-from-florida) SpaceX
-- [Here's the roadmap for Starship's first flight from Florida's Space Coast](https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast) SpaceX
-- [What time will SpaceX launch Starship Flight 16 on double landing test on Dec. 20? (Full mission timeline)](https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-launch-double-landing-test-what-time-full-timeline) SpaceX
+- [Why SpaceX Flies 24 Rival Satellites for Amazon - shattered.io](https://news.google.com/rss/articles/CBMioAFBVV95cUxOQ1didGVOR3NDSFhLeGhkT0tjSzBjVFBhT2ZwX21xQ3QyS3VSTl9wdVpqQVd6N3JHZ1k0N3FleHdZbWdyVUhVSjlXTDFtU3dsLW1fLWwzOHR6c3FxMG9YZ05PRHYtZWJXUU9hT3dLZFMwaXlXQjQyZ2M3SWVYR1k4Qy1kdU03QWZHbDZWWnpva1pUU19DRjlHUkFFZVNYMTcz?oc=5) SpaceX
+- [Why Elon Musk’s SpaceX is launching satellites for Jeff Bezos’ Starlink rival - Latest news from Azerbaijan](https://news.google.com/rss/articles/CBMingFBVV95cUxNZWhTakdMR3F2TFZWQ2FwcThEUEtwck1uUm9MbUhmN0dELVllaGRzb2NoSDRtT2JaNGtsNUxrUDRhWEFXb1hoRS1PTVJPWldnUlExdWZ3dkthdkFleWh4MXlvQmNFcDFESWp0c2RUQVItWEN0dmhpSmgzVWU4Tm5qWDhUY2d5VW8xUFRRallYLTZJdTJwd0RuQUNsaFI2QQ?oc=5) SpaceX
+- [Starship Flight 16 moves to Pad 2 as Booster 24 completes first tanking test at 39A](https://www.nasaspaceflight.com/2026/12/starship-flight-16-pad-2-24-completes-first-tanking-39a) SpaceX
 
 ## Top News
 
-- [智神星一号可重复使用火箭完成垂直起降技术验证 - 经济观察网](https://news.google.com/rss/articles/CBMiWEFVX3lxTFA4d0M0TVlqMWtGUlAzX3VzV29IbGxVeUwtUFVudHVReVFsVHo2SDhNbzU3Q0lRY2VVYnRjblFJNG5BMVFldmxrUDNpVHUzdkxlRERRRG5TUWw?oc=5) 星河动力
-- [我国可重复使用火箭产业加速发展 上市公司抢占先机 - 上海证券报·中国证券网](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5seVJSMkZKQ1FjSW9kTE5sVkZ6YU82ZnlEbmE4X2ZLN1VQRVFGbC1iMmdiLWUtWmM1OWRNbjFjMGdock9tMnRfVFRlZjVVZ3FNWEdZ?oc=5) 星际荣耀
-- [Live coverage: SpaceX to launch Amazon Leo satellites from Florida](https://spaceflightnow.com/2026/12/18/live-coverage-spacex-to-launch-amazon-leo-satellites-from-florida) SpaceX
-- [Here's the roadmap for Starship's first flight from Florida's Space Coast](https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast) SpaceX
-- [What time will SpaceX launch Starship Flight 16 on double landing test on Dec. 20? (Full mission timeline)](https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-launch-double-landing-test-what-time-full-timeline) SpaceX
+- [Why SpaceX Flies 24 Rival Satellites for Amazon - shattered.io](https://news.google.com/rss/articles/CBMioAFBVV95cUxOQ1didGVOR3NDSFhLeGhkT0tjSzBjVFBhT2ZwX21xQ3QyS3VSTl9wdVpqQVd6N3JHZ1k0N3FleHdZbWdyVUhVSjlXTDFtU3dsLW1fLWwzOHR6c3FxMG9YZ05PRHYtZWJXUU9hT3dLZFMwaXlXQjQyZ2M3SWVYR1k4Qy1kdU03QWZHbDZWWnpva1pUU19DRjlHUkFFZVNYMTcz?oc=5) SpaceX
+- [Why Elon Musk’s SpaceX is launching satellites for Jeff Bezos’ Starlink rival - Latest news from Azerbaijan](https://news.google.com/rss/articles/CBMingFBVV95cUxNZWhTakdMR3F2TFZWQ2FwcThEUEtwck1uUm9MbUhmN0dELVllaGRzb2NoSDRtT2JaNGtsNUxrUDRhWEFXb1hoRS1PTVJPWldnUlExdWZ3dkthdkFleWh4MXlvQmNFcDFESWp0c2RUQVItWEN0dmhpSmgzVWU4Tm5qWDhUY2d5VW8xUFRRallYLTZJdTJwd0RuQUNsaFI2QQ?oc=5) SpaceX
+- [Starship Flight 16 moves to Pad 2 as Booster 24 completes first tanking test at 39A](https://www.nasaspaceflight.com/2026/12/starship-flight-16-pad-2-24-completes-first-tanking-39a) SpaceX
+- [智神星一号完成垂直起降回收验证 - 新浪财经](https://news.google.com/rss/articles/CBMif0FVX3lxTE9fTml4blU4TnBHc2NpSjJ2cFVqeGcwbnBSZk1HSkxWRE5wTWFyY3JnSGJuNHlNYXRUNlFmd3hkSWtzVm8tNzhPalFLODAtaDY5dWVZeHhReXZURUVHcWdUdzZleTNqRXdOeFJFU0ZYLXlqSGFyOGVfMGpRZThwOEk?oc=5) 星河动力
+- [火鸟六号试验成功，星河动力回收验证落地，泰胜风能风电打底、航天贮箱打开新成长曲线 - 财富号](https://news.google.com/rss/articles/CBMia0FVX3lxTE41YzFCZXpUa3pfYnNQdVZ1a2ZpRW9hU0E2WTlIRnlybTAwam90NmhPbGwzT1dWVENDbmpUaC0wSTRfdTF6bDNxQzRTYVhQUVZUQWtnMUNaaG5PX3lZeHNlWnIyczA1RjBsLXJr?oc=5) 星河动力
 
 ## Risks And Watchpoints
 
