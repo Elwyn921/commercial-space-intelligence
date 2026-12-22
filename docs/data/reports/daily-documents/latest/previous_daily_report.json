@@ -1,214 +1,475 @@
 {
-  "as_of_date": "2026-12-21",
+  "as_of_date": "2026-12-22",
   "companies": [
     {
       "company_id": "spacex",
       "company_name": "SpaceX",
       "event_types": {
-        "launch": 8,
+        "launch": 11,
+        "market": 2,
         "other": 4
       },
-      "item_count": 12,
-      "latest_title": "Live coverage: SpaceX attempts full rocket recovery with Starship Flight 16"
+      "item_count": 17,
+      "latest_title": "SpaceX is taking another shot at an elusive move that could unlock rocketry’s biggest prize"
+    },
+    {
+      "company_id": "yuanxin_satellite",
+      "company_name": "垣信卫星",
+      "event_types": {
+        "launch": 2,
+        "other": 6
+      },
+      "item_count": 8,
+      "latest_title": "China’s Qianfan satellites constellation likely to take initial shape in 2027: Shanghai official"
     },
     {
       "company_id": "blue_origin",
       "company_name": "Blue Origin",
       "event_types": {
-        "other": 4
+        "launch": 6
       },
-      "item_count": 4,
-      "latest_title": "SpaceX Tried to Buy Tesla and Failed. Jeff Bezos Has a Better Idea for Amazon and Blue Origin."
+      "item_count": 6,
+      "latest_title": "New Glenn sent Blue Ring Pathfinder toward a six-hour data mission"
     },
     {
-      "company_id": "landspace",
-      "company_name": "蓝箭航天",
+      "company_id": "galactic_energy",
+      "company_name": "星河动力",
       "event_types": {
-        "funding": 2,
-        "other": 2
+        "market": 1,
+        "other": 3,
+        "product": 2
       },
-      "item_count": 4,
-      "latest_title": "红杉等十余家机构，组团投了蓝箭航天旗下公司 - 证券之星"
+      "item_count": 6,
+      "latest_title": "智神星一号可重复使用火箭完成垂直起降技术验证，航空航天ETF天弘(159241)标的指数大涨近5% - Jiemian.com"
     },
     {
-      "company_id": "galaxyspace",
-      "company_name": "银河航天",
+      "company_id": "china_satnet",
+      "company_name": "中国星网",
       "event_types": {
+        "launch": 4,
         "product": 1
       },
-      "item_count": 1,
-      "latest_title": "银河航天入股北京昇帆科技，后者为卫星柔性太阳翼研发商 - 东方财富"
-    }
-  ],
-  "company_count": 4,
-  "document_type": "previous_day_daily_report",
-  "event_type_counts": {
-    "funding": 2,
-    "launch": 8,
-    "other": 10,
-    "product": 1
-  },
-  "generated_at": "2026-12-21T07:16:38.233758Z",
-  "period_end": "2026-12-20",
-  "period_start": "2026-12-20",
-  "report_date": "2026-12-20",
-  "schema_version": "daily_document.v1",
-  "source_count": 11,
-  "source_counts": {
-    "Coinpaper": 1,
-    "Everything-PR": 1,
-    "KeepTrack": 1,
-    "NASASpaceflight": 1,
-    "Spaceflight Now": 1,
-    "bing.com": 8,
-    "satnews.com": 1,
-    "space.com": 2,
-    "东方财富": 1,
-    "新浪财经": 2,
-    "证券之星": 2
-  },
-  "summary": "2026-12-20 共归档 21 条新闻，覆盖 4 家公司、11 个信息来源。 新闻量较多的公司包括 SpaceX、Blue Origin、蓝箭航天、银河航天。",
-  "top_items": [
-    {
-      "company_id": "spacex",
-      "company_name": "SpaceX",
-      "event_type": "launch",
-      "item_id": "b3ea673d808e1fa8",
-      "published_at": "2026-12-20T14:24:25Z",
-      "source_name": "Spaceflight Now",
-      "title": "Live coverage: SpaceX attempts full rocket recovery with Starship Flight 16",
-      "url": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16"
+      "item_count": 5,
+      "latest_title": "China sends 32nd group of GuoWang internet satellites into orbit - mediasat.info"
     },
     {
-      "company_id": "spacex",
-      "company_name": "SpaceX",
-      "event_type": "launch",
-      "item_id": "bd787c25c36f633c",
-      "published_at": "2026-12-20T04:17:49Z",
-      "source_name": "NASASpaceflight",
-      "title": "Starship Flight 16 set for launch with double catch attempt at Starbase",
-      "url": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-catch-ship-booster"
-    },
-    {
-      "company_id": "spacex",
-      "company_name": "SpaceX",
-      "event_type": "other",
-      "item_id": "74436c1b0e099f20",
-      "published_at": "2026-12-20T13:40:00Z",
-      "source_name": "bing.com",
-      "title": "SpaceX Falcon 9 fairing cameras capture amazing views of separation",
-      "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b28938ef7844769b8c6def90907c86c&url=https%3A%2F%2Fwww.msn.com%2Fen-us%2Ftechnology%2Fspace-exploration%2Fspacex-falcon-9-fairing-cameras-capture-amazing-views-of-separation%2Fvi-AA2k0l44&c=2961468809713102243&mkt=en-us"
-    },
-    {
-      "company_id": "spacex",
-      "company_name": "SpaceX",
-      "event_type": "launch",
-      "item_id": "d6ecdffeff725312",
-      "published_at": "2026-12-20T12:00:00Z",
-      "source_name": "bing.com",
-      "title": "Falcon 9 Launch From Vandenberg Space Force Base Scheduled for Sunday Afternoon",
-      "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b28938ef7844769b8c6def90907c86c&url=https%3A%2F%2Fkeyt.com%2Fvandenberg-space-base%2F2026%2F12%2F20%2Ffalcon-9-launch-from-vandenberg-space-force-base-scheduled-for-sunday-afternoon%2F&c=18199599782403474223&mkt=en-us"
-    },
-    {
-      "company_id": "spacex",
-      "company_name": "SpaceX",
-      "event_type": "launch",
-      "item_id": "dd7a9db822c702b5",
-      "published_at": "2026-12-20T11:45:00Z",
-      "source_name": "bing.com",
-      "title": "WATCH LIVE: SpaceX launches Starlink V3 satellites from Texas",
-      "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b28938e1ed64f5da8658ed2c7972792&url=https%3A%2F%2Fwww.foxnews.com%2Fvideo%2F6409963136112&c=12213998705424128808&mkt=en-us"
-    },
-    {
-      "company_id": "blue_origin",
-      "company_name": "Blue Origin",
-      "event_type": "other",
-      "item_id": "bb258f70b30c5522",
-      "published_at": "2026-12-20T02:05:00Z",
-      "source_name": "bing.com",
-      "title": "SpaceX Tried to Buy Tesla and Failed. Jeff Bezos Has a Better Idea for Amazon and Blue Origin.",
-      "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b28939557e1438b8c0e124b6e866b8e&url=https%3A%2F%2Fwww.fool.com%2Finvesting%2F2026%2F12%2F20%2Fspacex-buy-tesla-failed-jeff-bezos-better-idea-amazon-blue-origin%2F&c=7894180160673116714&mkt=en-us"
-    },
-    {
-      "company_id": "blue_origin",
-      "company_name": "Blue Origin",
-      "event_type": "other",
-      "item_id": "0bf6cb0c8dd02f4a",
-      "published_at": "2026-12-20T02:05:00Z",
-      "source_name": "bing.com",
-      "title": "SpaceX Tried to Buy Tesla and Failed. Jeff Bezos Has a Better Idea for Amazon and Blue Origin.",
-      "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b27b918bfe64865ac73d335fe149934&url=https%3A%2F%2Fwww.fool.com%2Finvesting%2F2026%2F12%2F20%2Fspacex-buy-tesla-failed-jeff-bezos-better-idea-amazon-blue-origin%2F&c=7894180160673116714&mkt=en-us"
-    },
-    {
-      "company_id": "blue_origin",
-      "company_name": "Blue Origin",
-      "event_type": "other",
-      "item_id": "03d5a1fdbc8c2208",
-      "published_at": "2026-12-20T02:05:00Z",
-      "source_name": "bing.com",
-      "title": "SpaceX Tried to Buy Tesla and Failed. Jeff Bezos Has a Better Idea for Amazon and Blue Origin.",
-      "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b283f86a13b4de88454aa0c323552d9&url=https%3A%2F%2Fwww.fool.com%2Finvesting%2F2026%2F12%2F20%2Fspacex-buy-tesla-failed-jeff-bezos-better-idea-amazon-blue-origin%2F&c=7894180160673116714&mkt=en-us"
-    },
-    {
-      "company_id": "landspace",
-      "company_name": "蓝箭航天",
-      "event_type": "other",
-      "item_id": "09b24bda2153f007",
-      "published_at": "2026-12-20T10:29:45Z",
-      "source_name": "证券之星",
-      "title": "红杉等十余家机构，组团投了蓝箭航天旗下公司 - 证券之星",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBLM3lLNk5tdVJEN29kbDY0LW93cm52TUU1RDBWRzcxQlp4ekxJVmJXeW5oa0FOUnNMOURjY2xsNWprMTVMNWNjUkN6bUhsc3B4YklLU2NsNE5wT0R5dElNMHBB?oc=5"
-    },
-    {
-      "company_id": "landspace",
-      "company_name": "蓝箭航天",
-      "event_type": "other",
-      "item_id": "ce7789250ed642e9",
-      "published_at": "2026-12-20T10:29:00Z",
-      "source_name": "证券之星",
-      "title": "红杉等十余家机构，组团投了蓝箭航天旗下公司 - 证券之星",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE40VU1Tc3c2SFhZUllLNGYzbVhiZTUwV1Q5aEE5c0RLc0xaTGNUQjFFRVRtRjRKaWZFbHdSamx1cUFWZ0U4X1BUVDhBc2NMYUtFSWhUZDBiRmRWQlM5cG1CYw?oc=5"
-    },
-    {
-      "company_id": "blue_origin",
-      "company_name": "Blue Origin",
-      "event_type": "other",
-      "item_id": "b2f83e525fc81b31",
-      "published_at": "2026-12-19T21:50:00Z",
-      "source_name": "Everything-PR",
-      "title": "Blue Origin Crisis Communications: The New Glenn Response - Everything-PR",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9RUlZJRHJmTEtEcWpOQVE0eDZTZkpsMUNDRlVOQTdjMFdtMW15RHdEVUkxSFBBcTFjM3VQMUI2N042WFU3RmVHUDE3Yi1VQVRjWWpra2Z6d1BHR0pBVThobjFtZ3hKQmZRRGtB?oc=5"
+      "company_id": "cas_space",
+      "company_name": "中科宇航",
+      "event_types": {
+        "launch": 2,
+        "other": 1
+      },
+      "item_count": 3,
+      "latest_title": "12:31:04【中科宇航：力箭一号近期将首次海上发射 执行一箭3星】 - 财联社"
     },
     {
       "company_id": "galaxyspace",
       "company_name": "银河航天",
-      "event_type": "product",
-      "item_id": "1e5c8d7b045c2759",
-      "published_at": "2026-12-19T18:01:58Z",
-      "source_name": "东方财富",
-      "title": "银河航天入股北京昇帆科技，后者为卫星柔性太阳翼研发商 - 东方财富",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9oYlhSM3lha3pTdlE1YXV6enJDNVU1cl9RSjFoNzdDS0oySzYwM2JSbG1aeHp3M3NTcUFPdkpEVGpFYUNHQ0JIVzdoOVpOXzJaMHFTd0VtMGdnYnpoQldwWg?oc=5"
+      "event_types": {
+        "launch": 1,
+        "other": 2
+      },
+      "item_count": 3,
+      "latest_title": "GalaxySpace's low-orbit satellite internet satellites launched - China Daily"
     },
     {
       "company_id": "landspace",
       "company_name": "蓝箭航天",
-      "event_type": "funding",
-      "item_id": "ab39b750bc54d633",
-      "published_at": "2026-12-19T16:11:20Z",
-      "source_name": "新浪财经",
-      "title": "蓝箭航天旗下蓝塔光传增资至2.42亿元 IDG、红杉等18家机构进场 - 新浪财经",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5MbndJX19rT2ZwVm42RXNoWUk4c1RXTy1DR3lhdHRvZkQ5VUlQdE45OUpjYkp6ODhuNTZabXlTNnh2WmlWTjcwVWNhZ1lBZUd1aENPUVVvZWlkZkRSM0dXVGNHMTZuUXBrdk5wS21Qak16RXdPS05ybw?oc=5"
+      "event_types": {
+        "market": 1,
+        "other": 1
+      },
+      "item_count": 2,
+      "latest_title": "智神星一号可重复使用火箭完成垂直起降技术验证，航空航天ETF天弘(159241)标的指数大涨近5% - 新浪财经"
     },
     {
-      "company_id": "landspace",
-      "company_name": "蓝箭航天",
-      "event_type": "funding",
-      "item_id": "93152e11bef0305f",
-      "published_at": "2026-12-19T16:11:20Z",
-      "source_name": "新浪财经",
-      "title": "蓝箭航天旗下蓝塔光传增资至2.42亿元 IDG、红杉等18家机构进场 - 新浪财经",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPclhkV0w5cUw5YUhWdUVwbTVUZ0RPUWxFTHBYeHR0WXg2bWJvcE5fbW9MM3hReGtTa3dWb1N3WTRCMDVOXzZRbW44VW5qckluSEpNQmJ5bklBeHExNlNpdlFYeU91bGN3dHlwYWN0OHFYRWRMY0pvNnBqRERfMW1BQTRxWlZiTFU?oc=5"
+      "company_id": "hongqing_technology",
+      "company_name": "蓝箭鸿擎",
+      "event_types": {
+        "other": 1
+      },
+      "item_count": 1,
+      "latest_title": "鸿擎科技鸿鹄03星完成天基智算载荷1.0在轨测试 - 经济观察网"
     }
   ],
-  "total_items": 21
+  "company_count": 9,
+  "document_type": "previous_day_daily_report",
+  "event_type_counts": {
+    "launch": 26,
+    "market": 4,
+    "other": 18,
+    "product": 3
+  },
+  "generated_at": "2026-12-22T07:33:08.132345Z",
+  "period_end": "2026-12-21",
+  "period_start": "2026-12-21",
+  "report_date": "2026-12-21",
+  "schema_version": "daily_document.v1",
+  "source_count": 20,
+  "source_counts": {
+    "CNBC": 1,
+    "China Daily": 1,
+    "Coinpaper": 1,
+    "FlipItMoney": 1,
+    "Global Times": 1,
+    "Jiemian.com": 2,
+    "ThePaper.cn": 1,
+    "Ventura County Star": 1,
+    "azcentral.com and The Arizona Republic": 1,
+    "bing.com": 21,
+    "mediasat.info": 1,
+    "satnews.com": 1,
+    "space.com": 1,
+    "www.itsdw.cn": 1,
+    "手机新浪网": 1,
+    "承德市政府": 1,
+    "搜狐网": 1,
+    "新浪财经": 5,
+    "经济观察网": 1,
+    "财联社": 7
+  },
+  "summary": "2026-12-21 共归档 51 条新闻，覆盖 9 家公司、20 个信息来源。 新闻量较多的公司包括 SpaceX、垣信卫星、Blue Origin、星河动力。",
+  "top_items": [
+    {
+      "company_id": "galactic_energy",
+      "company_name": "星河动力",
+      "event_type": "market",
+      "item_id": "c042c356addb7265",
+      "published_at": "2026-12-21T06:27:41Z",
+      "source_name": "Jiemian.com",
+      "title": "智神星一号可重复使用火箭完成垂直起降技术验证，航空航天ETF天弘(159241)标的指数大涨近5% - Jiemian.com",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5Fa2pGVWY0SVIyRkp6U1RGSFk4dWx1WElOcVlZczNITHQtNFpBd1B4alhuVEhFVU9fY2g0Yy1PQXZqVHNDRll3MF9iM0g1ekNuY0s5Zi15Y0w?oc=5"
+    },
+    {
+      "company_id": "landspace",
+      "company_name": "蓝箭航天",
+      "event_type": "market",
+      "item_id": "45a6c23f7965b287",
+      "published_at": "2026-12-21T06:23:08Z",
+      "source_name": "新浪财经",
+      "title": "智神星一号可重复使用火箭完成垂直起降技术验证，航空航天ETF天弘(159241)标的指数大涨近5% - 新浪财经",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBTb1BKWVp5LWl3YWl6ZWJwNTFPRU9udkJKUlJzdDBaVDdTeDN4cmRwUXV0a2dkU3dfdHhleVNVMXFQNkFxR0dlT0FfenVXQzQxejRkYmRFNDNzTEtrdEpqeTlPbzhTUzBVblZMOE1DY0tUSHBPT0FxeA?oc=5"
+    },
+    {
+      "company_id": "spacex",
+      "company_name": "SpaceX",
+      "event_type": "market",
+      "item_id": "e1fd2e2d6cdcc856",
+      "published_at": "2026-12-21T05:04:00Z",
+      "source_name": "bing.com",
+      "title": "SpaceX is taking another shot at an elusive move that could unlock rocketry’s biggest prize",
+      "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b292bf50c554f1fa3d22d2dddddd1be&url=https%3A%2F%2Fwww.msn.com%2Fen-us%2Fnews%2Fother%2Fspacex-is-taking-another-shot-at-an-elusive-move-that-could-unlock-rocketry-s-biggest-prize%2Far-AA2jSvKW&c=9613295859942680681&mkt=en-us"
+    },
+    {
+      "company_id": "spacex",
+      "company_name": "SpaceX",
+      "event_type": "market",
+      "item_id": "4863955bf3a87316",
+      "published_at": "2026-12-20T21:30:00Z",
+      "source_name": "bing.com",
+      "title": "SpaceX stock rises: Starship's 16th flight test could be attempted again today",
+      "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b292bf50c554f1fa3d22d2dddddd1be&url=https%3A%2F%2Finvezz.com%2Fnews%2F2026%2F12%2F21%2Fspacex-stock-rises-starships-16th-flight-test-could-be-attempted-again-today%2F&c=17218144073641618485&mkt=en-us"
+    },
+    {
+      "company_id": "spacex",
+      "company_name": "SpaceX",
+      "event_type": "launch",
+      "item_id": "f87e3da00b48548a",
+      "published_at": "2026-12-21T15:42:07Z",
+      "source_name": "satnews.com",
+      "title": "SpaceX Falcon 9 Launches 24 Amazon Leo Satellites to Close 2026 Manifest",
+      "url": "https://satnews.com/2026/12/21/spacex-falcon-9-launches-24-amazon-leo-satellites-to-close-2026-manifest"
+    },
+    {
+      "company_id": "spacex",
+      "company_name": "SpaceX",
+      "event_type": "launch",
+      "item_id": "44886c356da33701",
+      "published_at": "2026-12-21T14:01:00Z",
+      "source_name": "Ventura County Star",
+      "title": "SpaceX eyes 2 California rocket launches around Christmas. Here's when - Ventura County Star",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQOG4tbEhwQkhIUWRJcm9veXBaU2NyU2laRjlmb0VjUWg5eWZFbzNBaTZ0X18zTktSOHc1YXJGbHA5aF9vTkVPLTgyTHdCLVdMZGZRZDFYa291X1Vlcll0MWpObDd3cHRHUllGcDh1TER4eTE0WUVjLXM3dFdwTHZCMktNWXU3VldhMzdrYVNOdS1mcVJBeUR2b014d3lCaEM1ZE1xcTBhb1NNTm5walBVS1RqeXRaVGJ6SUs2bXJGT2F0OTAwX3dxV05Scw?oc=5"
+    },
+    {
+      "company_id": "spacex",
+      "company_name": "SpaceX",
+      "event_type": "launch",
+      "item_id": "17206adf30fe5c2a",
+      "published_at": "2026-12-21T14:01:00Z",
+      "source_name": "azcentral.com and The Arizona Republic",
+      "title": "Arizonans could see these 2 SpaceX rocket launches around Christmas - azcentral.com and The Arizona Republic",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZXJPS25IQ2xKUlkwT2MwR3daTFV1U0R3MkFpVFZ2V3RxcHRCYVdoNnR3cWlSTEVpOV9PMVBtaVJTVUNUcnd4cE1mRzIyclcyZHJ6RE10VkZIcFZyY01YbTBqR0lVVk85Ujl0azdabHlMTlVOSjh3dW5yOVhOeWFWWHNTNzJVSUlfbVRsSlRvWndjWWdfR3E0dS1paU1nRjQyRFZnZ0JMWS02Ym5JeVJyN3RFS1hGOHo5bEROYy01bjZ1dXktaEhpdUUxYUpVQQ?oc=5"
+    },
+    {
+      "company_id": "china_satnet",
+      "company_name": "中国星网",
+      "event_type": "launch",
+      "item_id": "31cbdefcd6755322",
+      "published_at": "2026-12-21T12:21:00Z",
+      "source_name": "mediasat.info",
+      "title": "China sends 32nd group of GuoWang internet satellites into orbit - mediasat.info",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRFJmNmtlNlpJeTZ0VWdtQktQTGZmZmpPc1ZOdEt6YndiUE9GVlhnMEMxLWFwZ2RCN3pfeU53Y0FiSzVOY1pxOG9uMDFfVXdING51LTBqM2Q2aFBZeVJDU3ZGZG5GZXNwR2EzRnJvM1h6NFd5X3dpZkwzTDluNUJzNEhFd0Frc0lEZFRDemp4OGdTaV8wOHNNN3R4OWtxR2Jkdkh3?oc=5"
+    },
+    {
+      "company_id": "yuanxin_satellite",
+      "company_name": "垣信卫星",
+      "event_type": "other",
+      "item_id": "af85d5565e591b46",
+      "published_at": "2026-12-21T10:37:00Z",
+      "source_name": "bing.com",
+      "title": "China’s Qianfan satellites constellation likely to take initial shape in 2027: Shanghai official",
+      "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b29fce15e6a44cf9e2ec96116e821ff&url=https%3A%2F%2Fwww.globaltimes.cn%2Fpage%2F202612%2F1376641.shtml&c=16316937275153713659&mkt=en-us"
+    },
+    {
+      "company_id": "yuanxin_satellite",
+      "company_name": "垣信卫星",
+      "event_type": "other",
+      "item_id": "572ab635225c55fe",
+      "published_at": "2026-12-21T10:37:00Z",
+      "source_name": "bing.com",
+      "title": "China’s Qianfan satellites constellation likely to take initial shape in 2027: Shanghai official",
+      "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b29bbb0c7b94fa0a93bceacef5a2418&url=https%3A%2F%2Fwww.globaltimes.cn%2Fpage%2F202612%2F1376641.shtml&c=16316937275153713659&mkt=en-us"
+    },
+    {
+      "company_id": "yuanxin_satellite",
+      "company_name": "垣信卫星",
+      "event_type": "other",
+      "item_id": "b0e9bdd2a28be062",
+      "published_at": "2026-12-21T10:36:00Z",
+      "source_name": "Global Times",
+      "title": "China’s Qianfan satellites constellation likely to take initial shape in 2027: Shanghai official - Global Times",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9kYWo5SDJGRnNqMXY0R19pRmNyZzhMN3VEc09GUVdtT0FyTHA2dnVJTkViZXZTZzl3R3lueGlHM1FMa3pnWndfN0IxbTRIQmNWU1ROc3RtM1RjSUxIbUtUQklR?oc=5"
+    },
+    {
+      "company_id": "yuanxin_satellite",
+      "company_name": "垣信卫星",
+      "event_type": "launch",
+      "item_id": "9ad225b53dcbb3c0",
+      "published_at": "2026-12-21T10:34:29Z",
+      "source_name": "www.itsdw.cn",
+      "title": "千帆星座已发射274颗卫星 明年上半年完成初步组网 - www.itsdw.cn",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5IOWtuTDBpTTFpQXFBSkRoSmlLSk5YR2dKODBUcDdaZ3E5UW9lSzBncGRDc0NEOEpYZTdhejZCdFJ3aG56T0g5d0tFSTM?oc=5"
+    },
+    {
+      "company_id": "yuanxin_satellite",
+      "company_name": "垣信卫星",
+      "event_type": "launch",
+      "item_id": "9612b28c5aa2711b",
+      "published_at": "2026-12-21T09:48:18Z",
+      "source_name": "搜狐网",
+      "title": "千帆星座预计明年初步组网：打造中国的低轨卫星互联网，累计成功发射 274 颗 - 搜狐网",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVVpwdUZOZGlpSGx4X1V4WDhHYTNyMVdrWW9lUDhHQ2Y5b1pmQVExcnJxdGgybzlqdEVocEJBbUZBR19xdmIyd1c4WkxwNk1EdEJ0WU5RQU1FYnV0dnRkdHZLR1I0N2VjdHlwd2hoVzg3ZWZpRk1JSFJhWW82NjlEWjYxWk5FR1BZ?oc=5"
+    },
+    {
+      "company_id": "galaxyspace",
+      "company_name": "银河航天",
+      "event_type": "launch",
+      "item_id": "ccf98e9e9b9e38de",
+      "published_at": "2026-12-21T09:20:54Z",
+      "source_name": "China Daily",
+      "title": "GalaxySpace's low-orbit satellite internet satellites launched - China Daily",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBmYi1vTmNlNHZjUV9RcW9JLVlfekhrRzNVU1VleDhyTTFlSVVEd0xNejR5UU14NEl2b1AzSzVjUzc5QkR1TURZVzBETFF0UDlrM2N4elVsQkl5NG1YcHhKLVR1SkFzVlJRbTQ5TVlVVTNoazJQeHZhWllXWEhnUQ?oc=5"
+    },
+    {
+      "company_id": "galactic_energy",
+      "company_name": "星河动力",
+      "event_type": "other",
+      "item_id": "cff4e77a00a80924",
+      "published_at": "2026-12-21T07:44:54Z",
+      "source_name": "ThePaper.cn",
+      "title": "星河动力智神星一号火箭垂直起降技术验证飞行试验影像纪实：平稳着陆，落点精度达1.72米 - ThePaper.cn",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAxSzY0Q3NHNXBQWUJxSHZwUl81ekNMMk1kR21xUFczck5WMXhYMWlOSnB0OXRlSEJvSUZrelRVSDF5Wkx4VENUS3JRa1dOMFQ0RHk2Z3h3OWNpRTVVYW1tbQ?oc=5"
+    },
+    {
+      "company_id": "blue_origin",
+      "company_name": "Blue Origin",
+      "event_type": "launch",
+      "item_id": "b3674bd08937a509",
+      "published_at": "2026-12-21T05:52:06Z",
+      "source_name": "bing.com",
+      "title": "New Glenn sent Blue Ring Pathfinder toward a six-hour data mission",
+      "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b29fcd8722145acb43fef9f8fd891dd&url=https%3A%2F%2Fwww.msn.com%2Fen-us%2Fscience%2Faeronautics%2Fnew-glenn-sent-blue-ring-pathfinder-toward-a-six-hour-data-mission%2Fvi-AA2k32Bo&c=11932836764535537287&mkt=en-us"
+    },
+    {
+      "company_id": "blue_origin",
+      "company_name": "Blue Origin",
+      "event_type": "launch",
+      "item_id": "82cf05795093a5ae",
+      "published_at": "2026-12-21T05:52:06Z",
+      "source_name": "bing.com",
+      "title": "New Glenn sent Blue Ring Pathfinder toward a six-hour data mission",
+      "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b29bba711f2442eb73cd168bce83062&url=https%3A%2F%2Fwww.msn.com%2Fen-us%2Fscience%2Faeronautics%2Fnew-glenn-sent-blue-ring-pathfinder-toward-a-six-hour-data-mission%2Fvi-AA2k32Bo&c=11932836764535537287&mkt=en-us"
+    },
+    {
+      "company_id": "cas_space",
+      "company_name": "中科宇航",
+      "event_type": "launch",
+      "item_id": "51ae42e65029c9c6",
+      "published_at": "2026-12-21T05:20:00Z",
+      "source_name": "财联社",
+      "title": "12:31:04【中科宇航：力箭一号近期将首次海上发射 执行一箭3星】 - 财联社",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFB3Y0dFVjNLazI3TVV6aGJibjZxQTMzU3VkRmZUa3ZseUZaQUg4ekEwS1NvYkV3UGlVTnFSS1dCQWg2cWFTVFExag?oc=5"
+    },
+    {
+      "company_id": "blue_origin",
+      "company_name": "Blue Origin",
+      "event_type": "launch",
+      "item_id": "c77d525a3592992b",
+      "published_at": "2026-12-21T03:02:39Z",
+      "source_name": "bing.com",
+      "title": "Amazon orders 120 New Glenn missions after just three rocket flights",
+      "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b29fcd8722145acb43fef9f8fd891dd&url=https%3A%2F%2Fwww.msn.com%2Fen-us%2Ftechnology%2Fspace-exploration%2Famazon-orders-120-new-glenn-missions-after-just-three-rocket-flights%2Far-AA2k1FiW&c=17731705473513653949&mkt=en-us"
+    },
+    {
+      "company_id": "blue_origin",
+      "company_name": "Blue Origin",
+      "event_type": "launch",
+      "item_id": "37b2f466fe61669b",
+      "published_at": "2026-12-21T03:02:39Z",
+      "source_name": "bing.com",
+      "title": "Amazon orders 120 New Glenn missions after just three rocket flights",
+      "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b29bba711f2442eb73cd168bce83062&url=https%3A%2F%2Fwww.msn.com%2Fen-us%2Ftechnology%2Fspace-exploration%2Famazon-orders-120-new-glenn-missions-after-just-three-rocket-flights%2Far-AA2k1FiW&c=17731705473513653949&mkt=en-us"
+    },
+    {
+      "company_id": "blue_origin",
+      "company_name": "Blue Origin",
+      "event_type": "launch",
+      "item_id": "19d67394b7436d67",
+      "published_at": "2026-12-21T03:02:39Z",
+      "source_name": "bing.com",
+      "title": "Amazon orders 120 New Glenn missions after just three rocket flights",
+      "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b292bfc5e524c61968486cfbf52e595&url=https%3A%2F%2Fwww.msn.com%2Fen-us%2Fnews%2Fother%2Famazon-orders-120-new-glenn-missions-after-just-three-rocket-flights%2Far-AA2k1FiW&c=15304826114494827732&mkt=en-us"
+    },
+    {
+      "company_id": "cas_space",
+      "company_name": "中科宇航",
+      "event_type": "launch",
+      "item_id": "56045089b6544877",
+      "published_at": "2026-12-21T02:37:00Z",
+      "source_name": "财联社",
+      "title": "【闯闯财经】发射成功！现场直击中科宇航“力箭二号”首飞 - 财联社",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5oRzRwclJTZkJENmR0M1I4S0ZjWkRvSHc0enpfNl92bkRDUkctcDlkc2c5el90elBrRDZFaDUzVXF5MHdDR19hSg?oc=5"
+    },
+    {
+      "company_id": "china_satnet",
+      "company_name": "中国星网",
+      "event_type": "product",
+      "item_id": "0c86d99a58992604",
+      "published_at": "2026-12-21T02:37:00Z",
+      "source_name": "财联社",
+      "title": "16:36:16【久之洋：公司自主研发的星载光纤放大器已应用于中国星网 暂未用于千帆星座】 - 财联社",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1wREJYbzdOOUV0YUZtN1ROMjFaaEtIRDhWQ2p0enB3TGtZeGVPRXllZFVCN0RxMkotNmJWb1pxck1vNnV0OE5OeQ?oc=5"
+    },
+    {
+      "company_id": "galactic_energy",
+      "company_name": "星河动力",
+      "event_type": "other",
+      "item_id": "4e0f143f83e2b900",
+      "published_at": "2026-12-21T01:16:00Z",
+      "source_name": "承德市政府",
+      "title": "星河动力圆满完成火箭垂直起降技术验证飞行试验 - 承德市政府",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4tY1pPWGROS1cwdHZvbnRmOE5CV1FiRlg5ekZaSkF1SjdUOW1Wa2pVTkhVTGcwMDV2bTZ0Y0F0U1VXdkI4MXAzZ2xlX1NHTW9sdkp6YTRBNndWY2hnSEVUbXk4MU1GNmxtY1hoa2dOY09tUE9x?oc=5"
+    },
+    {
+      "company_id": "galactic_energy",
+      "company_name": "星河动力",
+      "event_type": "product",
+      "item_id": "d53c47943400f169",
+      "published_at": "2026-12-20T23:49:33Z",
+      "source_name": "新浪财经",
+      "title": "落点精度1.72米：星河动力智神星一号火箭垂直起降技术验证飞行试验影像纪实发布 - 新浪财经",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5iTHV2TmFpOGdtSW5qQ1lPc0VnMi00a3dFcXE0N3gxa3FFM2tOQkQtMGxjbDc5S1MzQ1dkWEt5clQwWk1najVhdW5ZczVtWHB5LTEzRWxGOHFra0xGQkxPeFR3X01tZmtMN25lakc5NEl5RHhHRXF1cl9sekc?oc=5"
+    },
+    {
+      "company_id": "galactic_energy",
+      "company_name": "星河动力",
+      "event_type": "product",
+      "item_id": "be8ff43c18fd0fc7",
+      "published_at": "2026-12-20T23:26:21Z",
+      "source_name": "新浪财经",
+      "title": "落点精度 1.72 米：星河动力智神星一号火箭垂直起降技术验证飞行试验影像纪实发布 - 新浪财经",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB0SFllNFhDNE45YzhVQ1lENG12VWNSUi10MUZKNlFoYmF3YmVUUS0yN1BoTEZuLVFjd21jZUxaVjExSmc0TE0xUUZmbW11ZF9mYjZmS09xNVVtb1lHYnl0QTVoSDZJRUtUMkRhRjRUSDZpMXBSUlc0SnJKZmZmN3M?oc=5"
+    },
+    {
+      "company_id": "china_satnet",
+      "company_name": "中国星网",
+      "event_type": "launch",
+      "item_id": "628ca9792b80d3bf",
+      "published_at": "2026-12-20T16:00:00Z",
+      "source_name": "bing.com",
+      "title": "China Launches 32nd Batch of Guowang Internet Satellites in Orbit",
+      "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b292c11709e4f759032918370653ff7&url=https%3A%2F%2Fthesiliconreview.com%2F2026%2F12%2Fchina%2Fchina-launches-32nd-batch-of-guowang-internet-satellite-in-orbit&c=8305616348332535598&mkt=en-us"
+    },
+    {
+      "company_id": "china_satnet",
+      "company_name": "中国星网",
+      "event_type": "launch",
+      "item_id": "5a696471161cb934",
+      "published_at": "2026-12-20T16:00:00Z",
+      "source_name": "bing.com",
+      "title": "China Launches 32nd Batch of Guowang Internet Satellites in Orbit",
+      "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b29bbbb53d74c87b977d3919ea1a45b&url=https%3A%2F%2Fthesiliconreview.com%2F2026%2F12%2Fchina%2Fchina-launches-32nd-batch-of-guowang-internet-satellite-in-orbit&c=8305616348332535598&mkt=en-us"
+    },
+    {
+      "company_id": "china_satnet",
+      "company_name": "中国星网",
+      "event_type": "launch",
+      "item_id": "00fbb2c902dd2d4f",
+      "published_at": "2026-12-20T16:00:00Z",
+      "source_name": "bing.com",
+      "title": "China Launches 32nd Batch of Guowang Internet Satellites in Orbit",
+      "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b29fcec586f4cedab07ad84e7d42a4e&url=https%3A%2F%2Fthesiliconreview.com%2F2026%2F12%2Fchina%2Fchina-launches-32nd-batch-of-guowang-internet-satellite-in-orbit&c=8305616348332535598&mkt=en-us"
+    },
+    {
+      "company_id": "cas_space",
+      "company_name": "中科宇航",
+      "event_type": "other",
+      "item_id": "f7da1945af12845c",
+      "published_at": "2026-12-21T09:03:00Z",
+      "source_name": "财联社",
+      "title": "19:26:03【中科宇航力擎系列发动机完成关键试车考核】 - 财联社",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE04R0tWVk5jN3hoVTF4N28yOVUzNkhueW9GTDNYbFF0eXlJaTAwZTdubkhQaXlPVWxEYUlfSzRoaEs4QU01YUtYWQ?oc=5"
+    },
+    {
+      "company_id": "hongqing_technology",
+      "company_name": "蓝箭鸿擎",
+      "event_type": "other",
+      "item_id": "021f0ca946cbdf30",
+      "published_at": "2026-12-21T04:09:00Z",
+      "source_name": "经济观察网",
+      "title": "鸿擎科技鸿鹄03星完成天基智算载荷1.0在轨测试 - 经济观察网",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8xbDB1N282ZUpNMEc1OURsRlMzYVNZcUtXa0JkWnVEcUM5NjNBMzVpYjA1clZhMlpxejlPVEVjeFM1RFRsOWxEVFhQOEcxUDA0OVloYTJoN1Y?oc=5"
+    },
+    {
+      "company_id": "landspace",
+      "company_name": "蓝箭航天",
+      "event_type": "other",
+      "item_id": "ba8a0bddd65d9ba5",
+      "published_at": "2026-12-21T15:41:00Z",
+      "source_name": "财联社",
+      "title": "15:11:43【广东建工：公司未持有蓝箭航天股份】 - 财联社",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9xRjE0d29mQTBoVVZZLTBjSUJZZVpERzNOanZHbklMdVpDbWFnVm11UWZqWXEzRmdENzBCNGNaVzlHbENTd0VESg?oc=5"
+    },
+    {
+      "company_id": "galaxyspace",
+      "company_name": "银河航天",
+      "event_type": "other",
+      "item_id": "2631de1bd73cf61b",
+      "published_at": "2026-12-21T11:52:00Z",
+      "source_name": "财联社",
+      "title": "11:28:34【银河航天在上海成立智算网络科技公司】 - 财联社",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBLb3ZnWlR4SnNsVmRzQXNLQ3gyd1I3OEt6UFRsMVFZa2FKTmxUUWgwN2JmUWE3VXd3eFQwclpEU3RROHgwUVVsOQ?oc=5"
+    },
+    {
+      "company_id": "galaxyspace",
+      "company_name": "银河航天",
+      "event_type": "other",
+      "item_id": "6e16ce74f08d1e7c",
+      "published_at": "2026-12-21T02:50:00Z",
+      "source_name": "手机新浪网",
+      "title": "火箭升空瞬间，32 颗低轨卫星正编织新的天地网络|银河航天|卫星互联网|低轨_新浪新闻 - 手机新浪网",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5XQjQwOWRCQTAwTnc0UG1mUGpNb0V3cjdSME5rM2ZaaVc1S3g2QTZlcU8zUDdyaG55LUtSYjhpdFdyMjJlNjBWMTBlRHp1TkwzMnItTmJZQkcyUmw4ejRlblNocw?oc=5"
+    }
+  ],
+  "total_items": 51
 }
