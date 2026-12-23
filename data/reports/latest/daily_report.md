@@ -1,14 +1,14 @@
-# 每日新闻情报日报 - 2026-12-22
+# 每日新闻情报日报 - 2026-12-23
 
-- Report ID: daily-2026-12-23-eb594733
-- Source run: 2e8ef0c6-fc57-4d31-9b0d-66fb3387cdd5
+- Report ID: daily-2026-12-23-07a43a0c
+- Source run: d8a5803d-f800-4860-a583-804bc6c29d99
 - Generation status: skipped_no_secret
 - Companies covered: 2
-- Total items: 5
+- Total items: 11
 
 ## Executive Summary
 
-2026-12-23 共收录 5 条新闻，覆盖 2 家公司。新闻量靠前的公司包括 SpaceX、中科宇航。
+2026-12-23 共收录 11 条新闻，覆盖 2 家公司。新闻量靠前的公司包括 SpaceX、中科宇航。
 
 ## Industry Chain Sections
 
@@ -32,15 +32,15 @@ No LLM summary.
 
 No LLM summary.
 
-- [SpaceX just seized the "holy grail" of rocketry on the mudflats of South Texas](https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas) SpaceX
-- [SpaceX Falcon 9 launch scheduled Wednesday from Vandenberg Space Force Base - KSBY News](https://news.google.com/rss/articles/CBMitwFBVV95cUxQZGx4NXpwcTZPd3VoVVhHM2Nnd3VnWlhWWnFwNjJjS0lnWUEzTS1zXzZYQ2RpMmVkQUpmd0pFSGQyU3REeVVtRnhvYzJlMzNQbW1Mb0t0dWhFTVNveV9ELTM4TEJhTklzTnB2NlM5Y1hoZG5NT1pNUXZ3WXZVX1VERk42UE9JSkh6SGVwSy1EM1YybDBGNE8xdjlHRnJ0UWQ1SmF5Y1B0MF9zdU5GblFiTEhkdjNiek0?oc=5) SpaceX
-- [Starship Demonstrates Full Reusability on Flight 16](https://spacepolicyonline.com/news/starship-demonstrates-full-reusability-on-flight-16) SpaceX
+- [SpaceX Scores its First Double Catch of Starship in Elon Musk's Drive for Full Rocket Reusability - Broadband Breakfast](https://news.google.com/rss/articles/CBMixwFBVV95cUxOTVFmMEJWd0ZtVEFsMFRVUF80UUpRdW0zazhFc0FIRHVFQUdFV2lvTlJFNlE3SndQeXdoNkw5SzVnQjlxWnhjeHh5UnBKcU1IbDhoT3d4dzVLV08yaEFKZHkzUkhGcDJVbGNuSWk2SlFnYmt4S2dhVTJfbWgxSlYzR0RDSTUwbVUybzI1M1pEazhvWkoySEhONHdkRVRiRlViWEs2cWJXNTFVdEtqZXM1Nkh0SmduZGtWbzFkcnREQmktTTVrSDZn?oc=5) SpaceX
+- [SpaceX's Starship lands in Texas, completing first full recovery of an orbital rocket - Reuters](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNekJFazJQc0xVRzBPSW1kbWtzaUxGNDkzNWl5NFF1VDlhSmgwYW1aeEFZOTNhRGdEaXpXTUhIUmdEdlV6dTllRDNHanBRM1pVXzVOVVFncHQybFJPM1k5bS0xR1NFOWhlWl9zcVE5b1YydXV6c1JYcXh3djEyR3k3RkJFZjRwVS0tOW9XQzZVNkY1cGxPZnNVaGFYMEE2T3lqcUNSTEdyaUFvdDlCVENKYW11RGVrWXVVb2Q2Wmk1QWxwakE?oc=5) SpaceX
+- [SpaceX Falcon 9 launch scheduled for Wednesday, Dec. 23 - Lompoc Record](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPQnBIWHhJb0gydzNkUEM0R3lWY1R1RWQ2RjMwRkM3cEZWU0VqTFdhX1J2SU10c3hJLUdZRnBBdEg3SHdJaWNtZkY5NHllaF9peUczdEpsT0d1a3EybjFsbS1KMmRidHFxNDA0eXVNYVN5ZFNTUXVjZGpYdVZOUnluQ3ZjclpvQWl1cVdQM0ZVaTRhQy1iOVprSmJiN1hwMDRZQ3RnMVBQTVgwQ0djSXdDeGdlV2RQYVQyeWxsUWw4ZlhRZkFrZF9MUURzbElRWDRLUmc2N2dweW1KUXFsMTBjZE0wQVo3cHNjVHAzMjJqU3I?oc=5) SpaceX
 
 ## Top News
 
-- [SpaceX just seized the "holy grail" of rocketry on the mudflats of South Texas](https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas) SpaceX
-- [SpaceX Falcon 9 launch scheduled Wednesday from Vandenberg Space Force Base - KSBY News](https://news.google.com/rss/articles/CBMitwFBVV95cUxQZGx4NXpwcTZPd3VoVVhHM2Nnd3VnWlhWWnFwNjJjS0lnWUEzTS1zXzZYQ2RpMmVkQUpmd0pFSGQyU3REeVVtRnhvYzJlMzNQbW1Mb0t0dWhFTVNveV9ELTM4TEJhTklzTnB2NlM5Y1hoZG5NT1pNUXZ3WXZVX1VERk42UE9JSkh6SGVwSy1EM1YybDBGNE8xdjlHRnJ0UWQ1SmF5Y1B0MF9zdU5GblFiTEhkdjNiek0?oc=5) SpaceX
-- [Starship Demonstrates Full Reusability on Flight 16](https://spacepolicyonline.com/news/starship-demonstrates-full-reusability-on-flight-16) SpaceX
+- [SpaceX Scores its First Double Catch of Starship in Elon Musk's Drive for Full Rocket Reusability - Broadband Breakfast](https://news.google.com/rss/articles/CBMixwFBVV95cUxOTVFmMEJWd0ZtVEFsMFRVUF80UUpRdW0zazhFc0FIRHVFQUdFV2lvTlJFNlE3SndQeXdoNkw5SzVnQjlxWnhjeHh5UnBKcU1IbDhoT3d4dzVLV08yaEFKZHkzUkhGcDJVbGNuSWk2SlFnYmt4S2dhVTJfbWgxSlYzR0RDSTUwbVUybzI1M1pEazhvWkoySEhONHdkRVRiRlViWEs2cWJXNTFVdEtqZXM1Nkh0SmduZGtWbzFkcnREQmktTTVrSDZn?oc=5) SpaceX
+- [SpaceX's Starship lands in Texas, completing first full recovery of an orbital rocket - Reuters](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNekJFazJQc0xVRzBPSW1kbWtzaUxGNDkzNWl5NFF1VDlhSmgwYW1aeEFZOTNhRGdEaXpXTUhIUmdEdlV6dTllRDNHanBRM1pVXzVOVVFncHQybFJPM1k5bS0xR1NFOWhlWl9zcVE5b1YydXV6c1JYcXh3djEyR3k3RkJFZjRwVS0tOW9XQzZVNkY1cGxPZnNVaGFYMEE2T3lqcUNSTEdyaUFvdDlCVENKYW11RGVrWXVVb2Q2Wmk1QWxwakE?oc=5) SpaceX
+- [SpaceX Falcon 9 launch scheduled for Wednesday, Dec. 23 - Lompoc Record](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPQnBIWHhJb0gydzNkUEM0R3lWY1R1RWQ2RjMwRkM3cEZWU0VqTFdhX1J2SU10c3hJLUdZRnBBdEg3SHdJaWNtZkY5NHllaF9peUczdEpsT0d1a3EybjFsbS1KMmRidHFxNDA0eXVNYVN5ZFNTUXVjZGpYdVZOUnluQ3ZjclpvQWl1cVdQM0ZVaTRhQy1iOVprSmJiN1hwMDRZQ3RnMVBQTVgwQ0djSXdDeGdlV2RQYVQyeWxsUWw4ZlhRZkFrZF9MUURzbElRWDRLUmc2N2dweW1KUXFsMTBjZE0wQVo3cHNjVHAzMjJqU3I?oc=5) SpaceX
 - [【闯闯财经】发射成功！现场直击中科宇航“力箭二号”首飞 - 财联社](https://news.google.com/rss/articles/CBMiSEFVX3lxTE5oRzRwclJTZkJENmR0M1I4S0ZjWkRvSHc0enpfNl92bkRDUkctcDlkc2c5el90elBrRDZFaDUzVXF5MHdDR19hSg?oc=5) 中科宇航
 
 ## Risks And Watchpoints
