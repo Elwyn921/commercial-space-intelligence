@@ -1,7 +1,7 @@
 # 每日新闻情报日报 - 2026-12-26
 
-- Report ID: daily-2026-12-27-8926e701
-- Source run: 1d693632-2427-4570-9ad8-f7b0834e2267
+- Report ID: daily-2026-12-27-95d0c0aa
+- Source run: 600678d3-dbf9-44e3-a996-654ddf5fdb25
 - Generation status: skipped_no_secret
 - Companies covered: 1
 - Total items: 2
@@ -31,12 +31,12 @@ No LLM summary.
 
 No LLM summary.
 
-- [Falcon 9 Starlink Launch: 27 Satellites From Vandenberg - shattered.io](https://news.google.com/rss/articles/CBMilgFBVV95cUxOUWx2ZWpSS3lIWUlVTDE0TXVTcnYtb1FCUlJkZG02QlFJSnNjc1ZiUFhlLThieXk1ai1NZHFlclVvS2ZiOEJvT2Z2R2xHZnFtOHJPb21YNU83UVdPaXRmMWdJUkQ0VXBqVWxyZTRzRmlCdGx6ZVNmcDk3VmRHdmlVcTV4Z2J1d05nUXlha19KWnZUNzgtVkE?oc=5) SpaceX
+- [Falcon 9 Targets 27 Starlink Satellites After Dec. 23 Abort - shattered.io](https://news.google.com/rss/articles/CBMilgFBVV95cUxOUWx2ZWpSS3lIWUlVTDE0TXVTcnYtb1FCUlJkZG02QlFJSnNjc1ZiUFhlLThieXk1ai1NZHFlclVvS2ZiOEJvT2Z2R2xHZnFtOHJPb21YNU83UVdPaXRmMWdJUkQ0VXBqVWxyZTRzRmlCdGx6ZVNmcDk3VmRHdmlVcTV4Z2J1d05nUXlha19KWnZUNzgtVkE?oc=5) SpaceX
 - [Live coverage: Falcon 9 to launch 27 Starlink satellites from the West Coast after delays](https://spaceflightnow.com/2026/12/26/live-coverage-falcon-9-to-launch-27-starlink-satellites-from-the-west-coast-after-delays) SpaceX
 
 ## Top News
 
-- [Falcon 9 Starlink Launch: 27 Satellites From Vandenberg - shattered.io](https://news.google.com/rss/articles/CBMilgFBVV95cUxOUWx2ZWpSS3lIWUlVTDE0TXVTcnYtb1FCUlJkZG02QlFJSnNjc1ZiUFhlLThieXk1ai1NZHFlclVvS2ZiOEJvT2Z2R2xHZnFtOHJPb21YNU83UVdPaXRmMWdJUkQ0VXBqVWxyZTRzRmlCdGx6ZVNmcDk3VmRHdmlVcTV4Z2J1d05nUXlha19KWnZUNzgtVkE?oc=5) SpaceX
+- [Falcon 9 Targets 27 Starlink Satellites After Dec. 23 Abort - shattered.io](https://news.google.com/rss/articles/CBMilgFBVV95cUxOUWx2ZWpSS3lIWUlVTDE0TXVTcnYtb1FCUlJkZG02QlFJSnNjc1ZiUFhlLThieXk1ai1NZHFlclVvS2ZiOEJvT2Z2R2xHZnFtOHJPb21YNU83UVdPaXRmMWdJUkQ0VXBqVWxyZTRzRmlCdGx6ZVNmcDk3VmRHdmlVcTV4Z2J1d05nUXlha19KWnZUNzgtVkE?oc=5) SpaceX
 - [Live coverage: Falcon 9 to launch 27 Starlink satellites from the West Coast after delays](https://spaceflightnow.com/2026/12/26/live-coverage-falcon-9-to-launch-27-starlink-satellites-from-the-west-coast-after-delays) SpaceX
 
 ## Risks And Watchpoints
