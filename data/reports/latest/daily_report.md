@@ -1,14 +1,14 @@
 # 每日新闻情报日报 - 2026-12-29
 
-- Report ID: daily-2026-12-29-adcb81c8
-- Source run: ef611007-330d-455a-96bc-70f797dbaba8
+- Report ID: daily-2026-12-30-475755e6
+- Source run: cef83177-9bfd-457d-af3d-92eb360832d3
 - Generation status: skipped_no_secret
 - Companies covered: 1
-- Total items: 4
+- Total items: 2
 
 ## Executive Summary
 
-2026-12-29 共收录 4 条新闻，覆盖 1 家公司。新闻量靠前的公司包括 SpaceX。
+2026-12-30 共收录 2 条新闻，覆盖 1 家公司。新闻量靠前的公司包括 SpaceX。
 
 ## Industry Chain Sections
 
@@ -31,15 +31,13 @@ No LLM summary.
 
 No LLM summary.
 
-- [What has SpaceX become? How Elon Musk's company changed in a transformative 2026](https://www.space.com/space-exploration/launches-spacecraft/what-has-spacex-become-how-elon-musks-company-changed-in-a-transformative-2026) SpaceX
-- [SpaceX drops request to delay Telesat’s FCC approval](https://spaceq.ca/telesat-fcc-approval-spacex-lightspeed) SpaceX
-- [Born of Starlink, Die of Starlink: The Rise, Risks, and Controversial Fate of SpaceX’s Satellite Internet Constellation - 36Kr](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBrTktQWmpsNE1oMHdIZ1BJSGVJWE1lQmpjMzY4aDNCMi1jem0xXzBOR2FncTBkMFRLeFkzbTNwaHkwbm1DQlJvR1hUR1l0WEFINW40?oc=5) SpaceX
+- [SpaceX unveils 605-satellite Lunarlink network for Moon and cislunar space](https://www.nasaspaceflight.com/2026/12/spacex-605-satellite-lunarlink-network-moon-space) SpaceX
+- [Live coverage: SpaceX Falcon 9 to launch data satellite for U.S. Space Force](https://spaceflightnow.com/2026/12/29/live-coverage-spacex-falcon-9-to-launch-data-satellite-for-u-s-space-force) SpaceX
 
 ## Top News
 
-- [What has SpaceX become? How Elon Musk's company changed in a transformative 2026](https://www.space.com/space-exploration/launches-spacecraft/what-has-spacex-become-how-elon-musks-company-changed-in-a-transformative-2026) SpaceX
-- [SpaceX drops request to delay Telesat’s FCC approval](https://spaceq.ca/telesat-fcc-approval-spacex-lightspeed) SpaceX
-- [Born of Starlink, Die of Starlink: The Rise, Risks, and Controversial Fate of SpaceX’s Satellite Internet Constellation - 36Kr](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBrTktQWmpsNE1oMHdIZ1BJSGVJWE1lQmpjMzY4aDNCMi1jem0xXzBOR2FncTBkMFRLeFkzbTNwaHkwbm1DQlJvR1hUR1l0WEFINW40?oc=5) SpaceX
+- [SpaceX unveils 605-satellite Lunarlink network for Moon and cislunar space](https://www.nasaspaceflight.com/2026/12/spacex-605-satellite-lunarlink-network-moon-space) SpaceX
+- [Live coverage: SpaceX Falcon 9 to launch data satellite for U.S. Space Force](https://spaceflightnow.com/2026/12/29/live-coverage-spacex-falcon-9-to-launch-data-satellite-for-u-s-space-force) SpaceX
 
 ## Risks And Watchpoints
 
