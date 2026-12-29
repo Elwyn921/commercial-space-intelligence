@@ -1,141 +1,238 @@
 {
   "as_of_date": "2026-12-29",
-  "generated_at": "2026-12-29T01:21:37.825249Z",
+  "generated_at": "2026-12-29T08:20:43.136701Z",
   "market_data_source": {
     "delay_notice": "中国航天航空指数来自东方财富；美国板块为等权篮子。行情可能延迟，不构成投资建议。",
-    "errors": {
-      "industry_index": "HTTPError: HTTP Error 502: Bad Gateway"
-    },
     "expected_instruments": 21,
-    "quoted_instruments": 10,
+    "quoted_instruments": 21,
     "request_count": 2,
     "source_id": "multi_source_market_data",
     "source_name": "新浪财经 + 东方财富",
     "sources": [
       {
         "expected_instruments": 20,
-        "quoted_instruments": 10,
+        "quoted_instruments": 20,
         "source_id": "sina_finance",
         "source_name": "新浪财经行情"
       },
       {
         "expected_instruments": 1,
-        "quoted_instruments": 0,
+        "quoted_instruments": 1,
         "source_id": "eastmoney",
         "source_name": "东方财富行情"
       }
     ],
-    "status": "partial"
+    "status": "current"
   },
   "markets": {
     "china": {
-      "advancers": 0,
-      "basket_change_pct": null,
+      "advancers": 9,
+      "basket_change_pct": 0.803,
       "basket_name": "中国航空航天板块等权篮子",
-      "change_pct": null,
+      "change_pct": 0.803,
       "currency": "CNY",
-      "decliners": 0,
+      "decliners": 1,
       "display_name": "中国航空航天板块",
       "expected_instrument_count": 11,
-      "index_change_amount": 613.34,
-      "index_change_pct": 1.5,
+      "index_change_amount": 772.04,
+      "index_change_pct": 1.86,
       "index_code": "BK0480",
       "index_name": "航天航空指数",
-      "index_previous_close": 40929.98,
+      "index_previous_close": 41543.32,
       "index_source_name": "东方财富",
-      "index_source_timestamp": "2026-12-28 15:39:57",
+      "index_source_timestamp": "2026-12-29 15:39:57",
       "index_source_url": "https://quote.eastmoney.com/bk/90.BK0480.html",
-      "index_status": "stale_previous",
-      "index_value": 41543.32,
+      "index_status": "current",
+      "index_value": 42315.36,
       "industry_index": {
-        "change_amount": 613.34,
-        "change_pct": 1.5,
-        "high": 42079.69,
+        "change_amount": 772.04,
+        "change_pct": 1.86,
+        "high": 42494.36,
         "instrument_type": "industry_index",
-        "low": 40586.51,
+        "low": 41478.69,
         "name": "航天航空指数",
-        "open": 40684.75,
-        "previous_close": 40929.98,
-        "price": 41543.32,
+        "open": 41768.56,
+        "previous_close": 41543.32,
+        "price": 42315.36,
         "provider_id": "eastmoney",
         "provider_name": "东方财富",
         "secid": "90.BK0480",
         "source_name": "航天航空",
-        "source_timestamp": "2026-12-28 15:39:57",
+        "source_timestamp": "2026-12-29 15:39:57",
         "source_url": "https://quote.eastmoney.com/bk/90.BK0480.html",
-        "status": "stale_previous",
+        "status": "current",
         "symbol": "BK0480",
         "ticker": "BK0480",
-        "turnover": 15447707897.0,
-        "volume": 7404319.0
+        "turnover": 14594038861.0,
+        "volume": 8025629.0
       },
       "member_count": 10,
       "members": [
         {
+          "change_amount": 0.43,
+          "change_pct": 0.944,
+          "high": 46.66,
+          "low": 45.28,
           "name": "中国卫星",
-          "status": "unavailable",
+          "open": 45.58,
+          "previous_close": 45.53,
+          "price": 45.96,
+          "source_name": "中国卫星",
+          "source_timestamp": "2026-12-29 15:34:59",
+          "status": "current",
           "symbol": "sh600118",
-          "ticker": "600118.SH"
+          "ticker": "600118.SH",
+          "volume": 11786732.0
         },
         {
+          "change_amount": -0.21,
+          "change_pct": -0.993,
+          "high": 21.24,
+          "low": 20.82,
           "name": "中航西飞",
-          "status": "unavailable",
+          "open": 21.1,
+          "previous_close": 21.14,
+          "price": 20.93,
+          "source_name": "中航西飞",
+          "source_timestamp": "2026-12-29 15:35:45",
+          "status": "current",
           "symbol": "sz000768",
-          "ticker": "000768.SZ"
+          "ticker": "000768.SZ",
+          "volume": 15304687.0
         },
         {
+          "change_amount": 0.11,
+          "change_pct": 0.25,
+          "high": 44.39,
+          "low": 43.49,
           "name": "中航沈飞",
-          "status": "unavailable",
+          "open": 43.93,
+          "previous_close": 43.93,
+          "price": 44.04,
+          "source_name": "中航沈飞",
+          "source_timestamp": "2026-12-29 15:34:59",
+          "status": "current",
           "symbol": "sh600760",
-          "ticker": "600760.SH"
+          "ticker": "600760.SH",
+          "volume": 11562030.0
         },
         {
+          "change_amount": 0.17,
+          "change_pct": 0.501,
+          "high": 34.38,
+          "low": 33.5,
           "name": "航发动力",
-          "status": "unavailable",
+          "open": 33.84,
+          "previous_close": 33.93,
+          "price": 34.1,
+          "source_name": "航发动力",
+          "source_timestamp": "2026-12-29 15:34:59",
+          "status": "current",
           "symbol": "sh600893",
-          "ticker": "600893.SH"
+          "ticker": "600893.SH",
+          "volume": 18132642.0
         },
         {
+          "change_amount": 0.03,
+          "change_pct": 0.278,
+          "high": 10.88,
+          "low": 10.67,
           "name": "中航机载",
-          "status": "unavailable",
+          "open": 10.78,
+          "previous_close": 10.81,
+          "price": 10.84,
+          "source_name": "中航机载",
+          "source_timestamp": "2026-12-29 15:34:59",
+          "status": "current",
           "symbol": "sh600372",
-          "ticker": "600372.SH"
+          "ticker": "600372.SH",
+          "volume": 23814003.0
         },
         {
+          "change_amount": 0.27,
+          "change_pct": 2.493,
+          "high": 11.2,
+          "low": 10.8,
           "name": "航天电子",
-          "status": "unavailable",
+          "open": 10.86,
+          "previous_close": 10.83,
+          "price": 11.1,
+          "source_name": "航天电子",
+          "source_timestamp": "2026-12-29 15:34:59",
+          "status": "current",
           "symbol": "sh600879",
-          "ticker": "600879.SH"
+          "ticker": "600879.SH",
+          "volume": 48001192.0
         },
         {
+          "change_amount": 0.2,
+          "change_pct": 2.064,
+          "high": 10.05,
+          "low": 9.63,
           "name": "航天发展",
-          "status": "unavailable",
+          "open": 9.68,
+          "previous_close": 9.69,
+          "price": 9.89,
+          "source_name": "航天发展",
+          "source_timestamp": "2026-12-29 15:35:45",
+          "status": "current",
           "symbol": "sz000547",
-          "ticker": "000547.SZ"
+          "ticker": "000547.SZ",
+          "volume": 39596971.0
         },
         {
+          "change_amount": 0.12,
+          "change_pct": 0.687,
+          "high": 17.68,
+          "low": 17.28,
           "name": "航天彩虹",
-          "status": "unavailable",
+          "open": 17.46,
+          "previous_close": 17.46,
+          "price": 17.58,
+          "source_name": "航天彩虹",
+          "source_timestamp": "2026-12-29 15:36:00",
+          "status": "current",
           "symbol": "sz002389",
-          "ticker": "002389.SZ"
+          "ticker": "002389.SZ",
+          "volume": 12687953.0
         },
         {
+          "change_amount": 0.15,
+          "change_pct": 0.909,
+          "high": 17.05,
+          "low": 16.32,
           "name": "广联航空",
-          "status": "unavailable",
+          "open": 17.05,
+          "previous_close": 16.5,
+          "price": 16.65,
+          "source_name": "广联航空",
+          "source_timestamp": "2026-12-29 15:35:30",
+          "status": "current",
           "symbol": "sz300900",
-          "ticker": "300900.SZ"
+          "ticker": "300900.SZ",
+          "volume": 10965456.0
         },
         {
+          "change_amount": 0.3,
+          "change_pct": 0.9,
+          "high": 33.84,
+          "low": 32.8,
           "name": "中无人机",
-          "status": "unavailable",
+          "open": 33.5,
+          "previous_close": 33.32,
+          "price": 33.62,
+          "source_name": "中无人机",
+          "source_timestamp": "2026-12-29 15:34:59",
+          "status": "current",
           "symbol": "sh688297",
-          "ticker": "688297.SH"
+          "ticker": "688297.SH",
+          "volume": 7842235.0
         }
       ],
-      "quoted_instrument_count": 0,
-      "quoted_member_count": 0,
+      "quoted_instrument_count": 11,
+      "quoted_member_count": 10,
       "sector_id": "china",
-      "status": "unavailable",
+      "status": "current",
       "unchanged": 0
     },
     "united_states": {
@@ -170,11 +267,11 @@
           "previous_close": 162.22,
           "price": 161.74,
           "source_name": "波音",
-          "source_timestamp": "2026-12-29 09:19:11",
+          "source_timestamp": "2026-12-29 16:19:33",
           "status": "current",
           "symbol": "gb_ba",
           "ticker": "BA",
-          "volume": 5292191.0
+          "volume": 5292126.0
         },
         {
           "change_amount": -1.18,
@@ -186,11 +283,11 @@
           "previous_close": 624.79,
           "price": 623.61,
           "source_name": "洛克希德马丁",
-          "source_timestamp": "2026-12-29 09:18:42",
+          "source_timestamp": "2026-12-29 16:16:23",
           "status": "current",
           "symbol": "gb_lmt",
           "ticker": "LMT",
-          "volume": 583690.0
+          "volume": 583641.0
         },
         {
           "change_amount": -1.13,
@@ -202,11 +299,11 @@
           "previous_close": 211.38,
           "price": 210.25,
           "source_name": "RTX",
-          "source_timestamp": "2026-12-29 09:15:01",
+          "source_timestamp": "2026-12-29 16:17:27",
           "status": "current",
           "symbol": "gb_rtx",
           "ticker": "RTX",
-          "volume": 2579182.0
+          "volume": 2578960.0
         },
         {
           "change_amount": -1.98,
@@ -218,11 +315,11 @@
           "previous_close": 582.24,
           "price": 580.26,
           "source_name": "诺斯洛普",
-          "source_timestamp": "2026-12-29 09:15:01",
+          "source_timestamp": "2026-12-29 16:14:14",
           "status": "current",
           "symbol": "gb_noc",
           "ticker": "NOC",
-          "volume": 402302.0
+          "volume": 402252.0
         },
         {
           "change_amount": -0.71,
@@ -234,11 +331,11 @@
           "previous_close": 381.32,
           "price": 380.61,
           "source_name": "通用动力",
-          "source_timestamp": "2026-12-29 09:16:26",
+          "source_timestamp": "2026-12-29 16:17:57",
           "status": "current",
           "symbol": "gb_gd",
           "ticker": "GD",
-          "volume": 590617.0
+          "volume": 590600.0
         },
         {
           "change_amount": -1.44,
@@ -250,7 +347,7 @@
           "previous_close": 274.75,
           "price": 273.31,
           "source_name": "L3 HARRIS TECHNOLOGIES INC",
-          "source_timestamp": "2026-12-29 09:18:40",
+          "source_timestamp": "2026-12-29 16:20:11",
           "status": "current",
           "symbol": "gb_lhx",
           "ticker": "LHX",
@@ -266,11 +363,11 @@
           "previous_close": 249.84,
           "price": 249.42,
           "source_name": "HWM",
-          "source_timestamp": "2026-12-29 09:17:30",
+          "source_timestamp": "2026-12-29 16:19:00",
           "status": "current",
           "symbol": "gb_hwm",
           "ticker": "HWM",
-          "volume": 1171640.0
+          "volume": 1171382.0
         },
         {
           "change_amount": 5.9,
@@ -282,11 +379,11 @@
           "previous_close": 1298.29,
           "price": 1304.19,
           "source_name": "TransDigm",
-          "source_timestamp": "2026-12-29 09:15:50",
+          "source_timestamp": "2026-12-29 16:17:44",
           "status": "current",
           "symbol": "gb_tdg",
           "ticker": "TDG",
-          "volume": 202037.0
+          "volume": 202027.0
         },
         {
           "change_amount": -2.235,
@@ -298,7 +395,7 @@
           "previous_close": 56.44,
           "price": 54.205,
           "source_name": "RKLB",
-          "source_timestamp": "2026-12-29 09:17:01",
+          "source_timestamp": "2026-12-29 16:20:31",
           "status": "current",
           "symbol": "gb_rklb",
           "ticker": "RKLB",
@@ -314,11 +411,11 @@
           "previous_close": 27.83,
           "price": 26.5,
           "source_name": "ASTS",
-          "source_timestamp": "2026-12-29 09:10:08",
+          "source_timestamp": "2026-12-29 16:20:20",
           "status": "current",
           "symbol": "gb_asts",
           "ticker": "ASTS",
-          "volume": 15322956.0
+          "volume": 15322734.0
         }
       ],
       "quoted_instrument_count": 10,
