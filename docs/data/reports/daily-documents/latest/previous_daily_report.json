@@ -1,5 +1,5 @@
 {
-  "as_of_date": "2026-12-30",
+  "as_of_date": "2026-12-31",
   "companies": [
     {
       "company_id": "spacex",
@@ -7,87 +7,144 @@
       "event_types": {
         "launch": 7,
         "order": 1,
-        "other": 4
+        "other": 10,
+        "product": 1,
+        "regulation": 4
       },
-      "item_count": 12,
-      "latest_title": "What has SpaceX become? How Elon Musk's company changed in a transformative 2026"
+      "item_count": 23,
+      "latest_title": "SpaceX unveils 605-satellite Lunarlink network for Moon and cislunar space"
+    },
+    {
+      "company_id": "blue_origin",
+      "company_name": "Blue Origin",
+      "event_types": {
+        "launch": 4
+      },
+      "item_count": 4,
+      "latest_title": "Rocket Lab Loses Protest On NASA’s Mars Orbiter Award To Blue Origin"
     }
   ],
-  "company_count": 1,
+  "company_count": 2,
   "document_type": "previous_day_daily_report",
   "event_type_counts": {
-    "launch": 7,
+    "launch": 11,
     "order": 1,
-    "other": 4
+    "other": 10,
+    "product": 1,
+    "regulation": 4
   },
-  "generated_at": "2026-12-30T07:55:14.323197Z",
-  "period_end": "2026-12-29",
-  "period_start": "2026-12-29",
-  "report_date": "2026-12-29",
+  "generated_at": "2026-12-31T07:58:06.019963Z",
+  "period_end": "2026-12-30",
+  "period_start": "2026-12-30",
+  "report_date": "2026-12-30",
   "schema_version": "daily_document.v1",
-  "source_count": 8,
+  "source_count": 12,
   "source_counts": {
-    "36Kr": 1,
-    "BigGo Finance": 1,
-    "Tesla North": 1,
-    "bing.com": 5,
-    "satnews.com": 1,
-    "shattered.io": 1,
-    "space.com": 1,
-    "spaceq.ca": 1
+    "Honolulu Star-Advertiser": 1,
+    "KeepTrack": 1,
+    "NASASpaceflight": 1,
+    "New York Post": 1,
+    "Spaceflight Now": 2,
+    "The Independent": 1,
+    "bing.com": 14,
+    "cbs8.com": 1,
+    "europeanspaceflight.com": 1,
+    "satnews.com": 2,
+    "spaceq.ca": 1,
+    "spacewatch.global": 1
   },
-  "summary": "2026-12-29 共归档 12 条新闻，覆盖 1 家公司、8 个信息来源。 新闻量较多的公司包括 SpaceX。",
+  "summary": "2026-12-30 共归档 27 条新闻，覆盖 2 家公司、12 个信息来源。 新闻量较多的公司包括 SpaceX、Blue Origin。",
   "top_items": [
     {
       "company_id": "spacex",
       "company_name": "SpaceX",
-      "event_type": "other",
-      "item_id": "4288e8f8ac4c09d4",
-      "published_at": "2026-12-29T13:00:00Z",
-      "source_name": "space.com",
-      "title": "What has SpaceX become? How Elon Musk's company changed in a transformative 2026",
-      "url": "https://www.space.com/space-exploration/launches-spacecraft/what-has-spacex-become-how-elon-musks-company-changed-in-a-transformative-2026"
+      "event_type": "product",
+      "item_id": "434196cf719d182e",
+      "published_at": "2026-12-29T22:41:56Z",
+      "source_name": "NASASpaceflight",
+      "title": "SpaceX unveils 605-satellite Lunarlink network for Moon and cislunar space",
+      "url": "https://www.nasaspaceflight.com/2026/12/spacex-605-satellite-lunarlink-network-moon-space"
     },
     {
       "company_id": "spacex",
       "company_name": "SpaceX",
       "event_type": "launch",
-      "item_id": "7ed99ee94150c2ca",
-      "published_at": "2026-12-29T12:11:00Z",
-      "source_name": "spaceq.ca",
-      "title": "SpaceX drops request to delay Telesat’s FCC approval",
-      "url": "https://spaceq.ca/telesat-fcc-approval-spacex-lightspeed"
+      "item_id": "28af92abe3ddcceb",
+      "published_at": "2026-12-29T17:56:06Z",
+      "source_name": "Spaceflight Now",
+      "title": "Live coverage: SpaceX Falcon 9 to launch data satellite for U.S. Space Force",
+      "url": "https://spaceflightnow.com/2026/12/29/live-coverage-spacex-falcon-9-to-launch-data-satellite-for-u-s-space-force"
+    },
+    {
+      "company_id": "spacex",
+      "company_name": "SpaceX",
+      "event_type": "regulation",
+      "item_id": "d55b6b4c0da6c03a",
+      "published_at": "2026-12-30T15:55:29Z",
+      "source_name": "satnews.com",
+      "title": "SpaceX Files With FCC for 605-Satellite Lunarlink Communications Network",
+      "url": "https://satnews.com/2026/12/30/spacex-files-with-fcc-for-605-satellite-lunarlink-communications-network"
     },
     {
       "company_id": "spacex",
       "company_name": "SpaceX",
       "event_type": "other",
-      "item_id": "c8e59ef363c9ae8c",
-      "published_at": "2026-12-29T11:44:14Z",
-      "source_name": "shattered.io",
-      "title": "Starlink Passes 9,600 Satellites as Risks Mount - shattered.io",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTDM0VFFjZlBpLUpNbmsyMWhBWFUxRHdsZ0ZDdENiZ29SR211a1Yxanc0SkVCVWNRY0lHZE85anNrdEtQcXMzQURqZjl1R2VZM2FMenZXV3FIWGJiZ3RaT0RvbjFJVi0zR3BEXzN3R0xvckxvczVZUGkzNnA4UDFucHpR?oc=5"
+      "item_id": "d614bde2ceeaacbb",
+      "published_at": "2026-12-30T14:58:00Z",
+      "source_name": "New York Post",
+      "title": "Russia warned Elon Musk that SpaceX satellites could become targets over Ukraine’s use of Starlink: report - New York Post",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQbEtRSGdsRERyUlV1S19Vcl9qTDZJcE56NW1WbnRJTnhXWWstX3dGSTNLNHNvSlNrR01vZ0g3ampDQjEtSVJnN0ZCaFJsRmozWmhmM0NEMmc2MkxXUTE4MWhRVndEQ1NvUmhJTUozbFlhZG5SMzhSblJRM2gxSHYyZTVkbGs3VFBNbjk2V1ZPaG5uQ3ZTVjVSYWxZVEgwRWJHTEM0bHdwVVd0VmFHam9vaUVwbHZPU2lQaS1ReVFoU0Q2WjFGWnMyb0dlcG4wZmU2Wnc0M3hlS1pQc3JS?oc=5"
     },
     {
-      "company_id": "spacex",
-      "company_name": "SpaceX",
+      "company_id": "blue_origin",
+      "company_name": "Blue Origin",
       "event_type": "launch",
-      "item_id": "c39707afe8a7a481",
-      "published_at": "2026-12-29T11:40:32Z",
+      "item_id": "72333eebe5dea70e",
+      "published_at": "2026-12-30T14:54:00Z",
       "source_name": "bing.com",
-      "title": "Falcon 9 reuse costs and SpaceX Starlink goals",
-      "url": "https://www.msn.com/en-us/news/other/falcon-9-reuse-costs-and-spacex-starlink-goals/vi-AA2i2gvq?ocid=BingNewsVerp"
+      "title": "Rocket Lab Loses Protest On NASA’s Mars Orbiter Award To Blue Origin",
+      "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b35d300070c4ebfaf7f91ca5c7f5db6&url=https%3A%2F%2Fwww.forbes.com%2Fsites%2Fkevinholdenplatt%2F2026%2F12%2F30%2Frocket-lab-loses-protest-on-nasas-mars-orbiter-award-to-blue-origin%2F&c=8893686282143336807&mkt=en-us"
     },
     {
       "company_id": "spacex",
       "company_name": "SpaceX",
       "event_type": "other",
-      "item_id": "77ce104b4b52283b",
-      "published_at": "2026-12-29T10:43:13Z",
-      "source_name": "36Kr",
-      "title": "Born of Starlink, Die of Starlink: The Rise, Risks, and Controversial Fate of SpaceX’s Satellite Internet Constellation - 36Kr",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBrTktQWmpsNE1oMHdIZ1BJSGVJWE1lQmpjMzY4aDNCMi1jem0xXzBOR2FncTBkMFRLeFkzbTNwaHkwbm1DQlJvR1hUR1l0WEFINW40?oc=5"
+      "item_id": "5a8ac0e9a231a5f1",
+      "published_at": "2026-12-30T13:04:00Z",
+      "source_name": "The Independent",
+      "title": "Russia threatened Musk with strikes on Starlink satellites being used by Ukraine, says report - The Independent",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSmJxblJNMGdUeEhYbFBEeUlZcllGQmlYcGt4amJFRlhMMThlR2h0dThWTHZaRmlIaTg3aDFPNVRsbXZjZndURWZyYWVta0JqdXBINzA1YXdtNVpRSy02Z3F5bkNPZklVc2NWRWN2d0dZUl9QZzZUbkM5a3hCRlNmWHNMVFE3REJ4TDZvTXoyalVOODZ4dmVmNXVuNVU?oc=5"
+    },
+    {
+      "company_id": "blue_origin",
+      "company_name": "Blue Origin",
+      "event_type": "launch",
+      "item_id": "5130dffe79d295fe",
+      "published_at": "2026-12-30T08:00:00Z",
+      "source_name": "bing.com",
+      "title": "New Glenn’s maiden mission carried Blue Origin’s bet on reusable rockets",
+      "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b35d300070c4ebfaf7f91ca5c7f5db6&url=https%3A%2F%2Fwww.msn.com%2Fen-us%2Ftechnology%2Fspace-exploration%2Fnew-glenn-s-maiden-mission-carried-blue-origin-s-bet-on-reusable-rockets%2Fvi-AA2kCON5&c=924997209611190133&mkt=en-us"
+    },
+    {
+      "company_id": "blue_origin",
+      "company_name": "Blue Origin",
+      "event_type": "launch",
+      "item_id": "38da29640e76b954",
+      "published_at": "2026-12-30T08:00:00Z",
+      "source_name": "bing.com",
+      "title": "New Glenn’s maiden mission carried Blue Origin’s bet on reusable rockets",
+      "url": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b35999fe3404416b5b7219fb3ae063a&url=https%3A%2F%2Fwww.msn.com%2Fen-us%2Ftechnology%2Fspace-exploration%2Fnew-glenn-s-maiden-mission-carried-blue-origin-s-bet-on-reusable-rockets%2Fvi-AA2kCON5&c=924997209611190133&mkt=en-us"
+    },
+    {
+      "company_id": "blue_origin",
+      "company_name": "Blue Origin",
+      "event_type": "launch",
+      "item_id": "ccf23269771d3b8b",
+      "published_at": "2026-12-29T23:39:36Z",
+      "source_name": "satnews.com",
+      "title": "Blue Origin’s TeraWave Constellation Targets Enterprise and Government Backbone Markets",
+      "url": "https://satnews.com/2026/12/29/blue-origins-terawave-constellation-targets-enterprise-and-government-backbone-markets"
     }
   ],
-  "total_items": 12
+  "total_items": 27
 }
